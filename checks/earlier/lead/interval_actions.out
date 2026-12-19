@@ -1,0 +1,33 @@
+A1 {'systems': 1, 'singleton_strings': 2, 'strict': 1}
+A2 {'systems': 1, 'singleton_strings': 18, 'strict': 1}
+A3 {'systems': 1, 'singleton_strings': 74, 'strict': 3}
+A4 {'systems': 1, 'singleton_strings': 218, 'strict': 3}
+A5 {'systems': 1, 'singleton_strings': 524, 'strict': 6}
+A6 {'systems': 1, 'singleton_strings': 1100, 'strict': 6}
+A7 {'systems': 1, 'singleton_strings': 2092, 'strict': 10}
+A8 {'systems': 1, 'singleton_strings': 3692, 'strict': 10}
+B2 {'systems': 1, 'singleton_strings': 34, 'strict': 5, 'higher_singleton_terms': 4, 'middle_in_intervals': 2, 'negated_shift_tests': 4}
+B3 {'systems': 1, 'singleton_strings': 180, 'strict': 9, 'higher_singleton_terms': 12, 'middle_in_intervals': 8, 'negated_shift_tests': 12, 'shift_strings': 16, 'nonconstant_shifts': 8, 'fixed_root_tests': 2}
+B4 {'systems': 1, 'singleton_strings': 674, 'strict': 17, 'higher_singleton_terms': 32, 'middle_in_intervals': 20, 'negated_shift_tests': 28, 'shift_strings': 72, 'nonconstant_shifts': 24, 'fixed_root_tests': 8}
+B5 {'systems': 1, 'singleton_strings': 1928, 'strict': 24, 'higher_singleton_terms': 64, 'middle_in_intervals': 40, 'negated_shift_tests': 52, 'shift_strings': 208, 'nonconstant_shifts': 56, 'fixed_root_tests': 22}
+B6 {'systems': 1, 'singleton_strings': 4676, 'strict': 36, 'higher_singleton_terms': 116, 'middle_in_intervals': 70, 'negated_shift_tests': 88, 'shift_strings': 472, 'nonconstant_shifts': 104, 'fixed_root_tests': 48}
+B7 {'systems': 1, 'singleton_strings': 9938, 'strict': 46, 'higher_singleton_terms': 188, 'middle_in_intervals': 112, 'negated_shift_tests': 136, 'shift_strings': 928, 'nonconstant_shifts': 176, 'fixed_root_tests': 92}
+B8 {'systems': 1, 'singleton_strings': 19244, 'strict': 62, 'higher_singleton_terms': 288, 'middle_in_intervals': 168, 'negated_shift_tests': 200, 'shift_strings': 1648, 'nonconstant_shifts': 272, 'fixed_root_tests': 160}
+C2 {'systems': 1, 'singleton_strings': 34, 'strict': 5, 'higher_singleton_terms': 4, 'middle_in_intervals': 2, 'negated_shift_tests': 4}
+C3 {'systems': 1, 'singleton_strings': 198, 'strict': 9, 'higher_singleton_terms': 16, 'middle_in_intervals': 4, 'negated_shift_tests': 8, 'shift_strings': 4}
+C4 {'systems': 1, 'singleton_strings': 740, 'strict': 17, 'higher_singleton_terms': 44, 'middle_in_intervals': 12, 'negated_shift_tests': 20, 'shift_strings': 16, 'fixed_root_tests': 2}
+C5 {'systems': 1, 'singleton_strings': 2122, 'strict': 24, 'higher_singleton_terms': 92, 'middle_in_intervals': 18, 'negated_shift_tests': 32, 'shift_strings': 44, 'fixed_root_tests': 2}
+C6 {'systems': 1, 'singleton_strings': 5094, 'strict': 36, 'higher_singleton_terms': 168, 'middle_in_intervals': 36, 'negated_shift_tests': 56, 'shift_strings': 96, 'fixed_root_tests': 10}
+C7 {'systems': 1, 'singleton_strings': 10766, 'strict': 46, 'higher_singleton_terms': 276, 'middle_in_intervals': 48, 'negated_shift_tests': 80, 'shift_strings': 184, 'fixed_root_tests': 10}
+C8 {'systems': 1, 'singleton_strings': 20680, 'strict': 62, 'higher_singleton_terms': 424, 'middle_in_intervals': 80, 'negated_shift_tests': 120, 'shift_strings': 320, 'fixed_root_tests': 30}
+D4 {'systems': 1, 'singleton_strings': 330, 'strict': 12}
+D5 {'systems': 1, 'singleton_strings': 978, 'strict': 9}
+D6 {'systems': 1, 'singleton_strings': 2502, 'strict': 22}
+D7 {'systems': 1, 'singleton_strings': 5428, 'strict': 18}
+D8 {'systems': 1, 'singleton_strings': 10796, 'strict': 35}
+E6 {'systems': 1, 'singleton_strings': 3114, 'strict': 6}
+E7 {'systems': 1, 'singleton_strings': 10382, 'strict': 14}
+E8 {'systems': 1, 'singleton_strings': 38826, 'strict': 10}
+F4 {'systems': 1, 'singleton_strings': 1418, 'strict': 9, 'higher_singleton_terms': 88, 'middle_in_intervals': 12, 'negated_shift_tests': 16, 'shift_strings': 72, 'nonconstant_shifts': 24, 'fixed_root_tests': 4}
+G2 {'systems': 1, 'singleton_strings': 74, 'strict': 3, 'higher_singleton_terms': 18}
+TOTAL {'systems': 32, 'singleton_strings': 157876, 'strict': 576, 'higher_singleton_terms': 1834, 'middle_in_intervals': 632, 'negated_shift_tests': 856, 'shift_strings': 4080, 'nonconstant_shifts': 664, 'fixed_root_tests': 390}

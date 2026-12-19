@@ -1,0 +1,40 @@
+A1 N,D 1 2 eta (1,) -4 0 chamber tests,open,intervals 2 2 3
+A2 N,D 3 4 eta (1, 1) -4 0 chamber tests,open,intervals 2 2 3
+A3 N,D 6 8 eta (1, 2, 1) -4 0 chamber tests,open,intervals 3 3 6
+A4 N,D 10 12 eta (1, 2, 2, 1) -4 0 chamber tests,open,intervals 3 3 6
+A5 N,D 15 18 eta (1, 2, 3, 2, 1) -4 0 chamber tests,open,intervals 4 4 10
+A6 N,D 21 24 eta (1, 2, 3, 3, 2, 1) -4 0 chamber tests,open,intervals 4 4 10
+A7 N,D 28 32 eta (1, 2, 3, 4, 3, 2, 1) -4 0 chamber tests,open,intervals 5 5 15
+A8 N,D 36 40 eta (1, 2, 3, 4, 4, 3, 2, 1) -4 0 chamber tests,open,intervals 5 5 15
+B2 N,D 4 6 eta (2, 1) -4 0 chamber tests,open,intervals 4 4 9
+B3 N,D 9 12 eta (2, 2, 2) -4 1 chamber tests,open,intervals 7 5 14
+B4 N,D 16 20 eta (2, 2, 4, 2) -4 1 chamber tests,open,intervals 12 7 24
+B5 N,D 25 30 eta (2, 2, 4, 4, 3) -4 3 chamber tests,open,intervals 20 8 32
+B6 N,D 36 42 eta (2, 2, 4, 4, 6, 3) -4 3 chamber tests,open,intervals 33 10 46
+B7 N,D 49 56 eta (2, 2, 4, 4, 6, 6, 4) -4 6 chamber tests,open,intervals 54 11 57
+B8 N,D 64 72 eta (2, 2, 4, 4, 6, 6, 8, 4) -4 6 chamber tests,open,intervals 88 13 75
+  (p,l,a,Omega,dim,drank) = [(3, 1, 0, 0, 4, 3), (3, 1, 1, 0, 4, 4), (4, 2, 0, 0, 6, 4)]
+C2 N,D 4 6 eta (1, 2) -4 0 chamber tests,open,intervals 4 4 9
+C3 N,D 9 12 eta (1, 2, 3) -4 0 chamber tests,open,intervals 7 5 14
+C4 N,D 16 20 eta (1, 2, 3, 4) -4 0 chamber tests,open,intervals 12 7 24
+C5 N,D 25 30 eta (1, 2, 3, 4, 5) -4 0 chamber tests,open,intervals 20 8 32
+C6 N,D 36 42 eta (1, 2, 3, 4, 5, 6) -4 0 chamber tests,open,intervals 33 10 46
+C7 N,D 49 56 eta (1, 2, 3, 4, 5, 6, 7) -4 0 chamber tests,open,intervals 54 11 57
+C8 N,D 64 72 eta (1, 2, 3, 4, 5, 6, 7, 8) -4 0 chamber tests,open,intervals 88 13 75
+D4 N,D 12 16 eta (2, 2, 2, 2) -4 1 chamber tests,open,intervals 10 6 18
+D5 N,D 20 24 eta (2, 2, 4, 2, 2) -4 1 chamber tests,open,intervals 8 5 14
+D6 N,D 30 36 eta (2, 2, 4, 4, 3, 3) -4 3 chamber tests,open,intervals 26 8 30
+D7 N,D 42 48 eta (2, 2, 4, 4, 6, 3, 3) -4 3 chamber tests,open,intervals 21 7 25
+D8 N,D 56 64 eta (2, 2, 4, 4, 6, 6, 4, 4) -4 6 chamber tests,open,intervals 68 10 45
+E6 N,D 36 40 eta (2, 2, 4, 6, 4, 2) -4 1 chamber tests,open,intervals 6 4 10
+  coroots: 122321,101111,001110,000100
+E7 N,D 63 70 eta (2, 5, 6, 8, 7, 4, 3) -4 7 chamber tests,open,intervals 40 6 20
+  coroots: 2234321,0112221,0112100,0100000,0010000,0000100,0000001
+E8 N,D 120 128 eta (4, 8, 10, 14, 12, 8, 6, 2) -4 14 chamber tests,open,intervals 64 5 15
+  coroots: 23465432,22343210,01122210,01121000,01000000,00100000,00001000,00000010
+F4 N,D 24 28 eta (2, 6, 4, 2) -4 1 chamber tests,open,intervals 12 5 14
+  coroots: 2321,0111,0110,0100
+  (p,l,a,Omega,dim,drank) = [(5, 1, 1, 0, 6, 6), (5, 1, 1, 2, 8, 6), (6, 2, 0, 0, 8, 6)]
+G2 N,D 6 8 eta (2, 2) -4 1 chamber tests,open,intervals 4 3 6
+  coroots: 12,10
+TOTAL 32 723 203 779

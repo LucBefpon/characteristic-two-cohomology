@@ -1,0 +1,209 @@
+{
+  "invariant": [
+    {
+      "n": 1,
+      "max_p_degree": 2,
+      "tested": 4,
+      "both_sides_nonempty": 1,
+      "positive_scalar_degree_at_least_two": 0,
+      "nonzero_before_matrix_equations": 3,
+      "odd_before_matrix_equations": 2,
+      "tested_ideal_blocks": 3,
+      "relation_multiples": 3,
+      "relation_rank": 3
+    },
+    {
+      "n": 2,
+      "max_p_degree": 4,
+      "tested": 32,
+      "both_sides_nonempty": 8,
+      "positive_scalar_degree_at_least_two": 16,
+      "nonzero_before_matrix_equations": 30,
+      "odd_before_matrix_equations": 16,
+      "tested_ideal_blocks": 23,
+      "relation_multiples": 196,
+      "relation_rank": 131
+    },
+    {
+      "n": 3,
+      "max_p_degree": 6,
+      "tested": 192,
+      "both_sides_nonempty": 48,
+      "positive_scalar_degree_at_least_two": 128,
+      "nonzero_before_matrix_equations": 189,
+      "odd_before_matrix_equations": 96,
+      "tested_ideal_blocks": 107,
+      "relation_multiples": 22410,
+      "relation_rank": 12948
+    },
+    {
+      "n": 4,
+      "max_p_degree": 4,
+      "tested": 576,
+      "both_sides_nonempty": 256,
+      "positive_scalar_degree_at_least_two": 321,
+      "nonzero_before_matrix_equations": 572,
+      "odd_before_matrix_equations": 320,
+      "tested_ideal_blocks": 235,
+      "relation_multiples": 53540,
+      "relation_rank": 42730
+    },
+    {
+      "n": 5,
+      "max_p_degree": 3,
+      "tested": 825,
+      "both_sides_nonempty": 793,
+      "positive_scalar_degree_at_least_two": 187,
+      "nonzero_before_matrix_equations": 822,
+      "odd_before_matrix_equations": 522,
+      "tested_ideal_blocks": 384,
+      "relation_multiples": 18940,
+      "relation_rank": 17775
+    }
+  ],
+  "ordinary": [
+    {
+      "n": 1,
+      "surviving_monomials_by_b": [
+        2
+      ]
+    },
+    {
+      "n": 2,
+      "surviving_monomials_by_b": [
+        4,
+        24
+      ]
+    },
+    {
+      "n": 3,
+      "surviving_monomials_by_b": [
+        6,
+        72,
+        720
+      ]
+    },
+    {
+      "n": 4,
+      "surviving_monomials_by_b": [
+        8,
+        144,
+        2880,
+        40320
+      ]
+    },
+    {
+      "n": 5,
+      "surviving_monomials_by_b": [
+        10,
+        240,
+        7200,
+        201600
+      ]
+    }
+  ],
+  "order": [
+    {
+      "remaining_pairs": 0,
+      "inadmissible_pivots": 0,
+      "admissible": 1,
+      "columns": 1
+    },
+    {
+      "remaining_pairs": 1,
+      "inadmissible_pivots": 1,
+      "admissible": 1,
+      "columns": 2,
+      "divided_rows": 1,
+      "rank_without_higher": 1
+    },
+    {
+      "remaining_pairs": 2,
+      "inadmissible_pivots": 2,
+      "admissible": 2,
+      "columns": 4,
+      "divided_rows": 4,
+      "rank_without_higher": 2
+    },
+    {
+      "remaining_pairs": 3,
+      "inadmissible_pivots": 5,
+      "admissible": 3,
+      "columns": 8,
+      "divided_rows": 12,
+      "rank_without_higher": 4
+    },
+    {
+      "remaining_pairs": 4,
+      "inadmissible_pivots": 10,
+      "admissible": 6,
+      "columns": 16,
+      "divided_rows": 32,
+      "rank_without_higher": 8
+    },
+    {
+      "remaining_pairs": 5,
+      "inadmissible_pivots": 22,
+      "admissible": 10,
+      "columns": 32,
+      "divided_rows": 80,
+      "rank_without_higher": 16
+    },
+    {
+      "remaining_pairs": 6,
+      "inadmissible_pivots": 44,
+      "admissible": 20,
+      "columns": 64,
+      "divided_rows": 192,
+      "rank_without_higher": 32
+    },
+    {
+      "remaining_pairs": 7,
+      "inadmissible_pivots": 93,
+      "admissible": 35,
+      "columns": 128,
+      "divided_rows": 448,
+      "rank_without_higher": 64
+    },
+    {
+      "remaining_pairs": 8,
+      "inadmissible_pivots": 186,
+      "admissible": 70,
+      "columns": 256,
+      "divided_rows": 1024,
+      "rank_without_higher": 128
+    },
+    {
+      "remaining_pairs": 9,
+      "inadmissible_pivots": 386,
+      "admissible": 126,
+      "columns": 512,
+      "divided_rows": 2304,
+      "rank_without_higher": 256
+    },
+    {
+      "remaining_pairs": 10,
+      "inadmissible_pivots": 772,
+      "admissible": 252,
+      "columns": 1024,
+      "divided_rows": 5120,
+      "rank_without_higher": 512
+    },
+    {
+      "remaining_pairs": 11,
+      "inadmissible_pivots": 1586,
+      "admissible": 462,
+      "columns": 2048,
+      "divided_rows": 11264,
+      "rank_without_higher": 1024
+    },
+    {
+      "remaining_pairs": 12,
+      "inadmissible_pivots": 3172,
+      "admissible": 924,
+      "columns": 4096,
+      "divided_rows": 24576,
+      "rank_without_higher": 2048
+    }
+  ]
+}

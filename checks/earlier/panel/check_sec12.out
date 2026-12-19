@@ -1,0 +1,21 @@
+Pf(R_{I',I'}) == det(Z_{I,I}) verified for all 4 subsets at 2n=2!
+Pf(R_{I',I'}) == det(Z_{I,I}) verified for all 16 subsets at 2n=4!
+Pf(R_{I',I'}) == det(Z_{I,I}) verified for all 64 subsets at 2n=6!
+Sp_2 deg 0: presentation dim = 1, character dim = 1
+Sp_2 deg 1: presentation dim = 2, character dim = 2
+Sp_2 deg 2: presentation dim = 3, character dim = 3
+Sp_2 deg 3: presentation dim = 4, character dim = 4
+Sp_2 deg 4: presentation dim = 5, character dim = 5
+Sp_2 deg 5: presentation dim = 6, character dim = 6
+Sp_4 deg 0: presentation dim = 1, character dim = 1
+Sp_4 deg 1: presentation dim = 4, character dim = 4
+Sp_4 deg 2: presentation dim = 15, character dim = 15
+Sp_4 deg 3: presentation dim = 36, character dim = 36
+Sp_4 deg 4: presentation dim = 84, character dim = 84
+Sp_4 deg 5: presentation dim = 160, character dim = 160
+Sp_6 deg 0: presentation dim = 1, character dim = 1
+Sp_6 deg 1: presentation dim = 6, character dim = 6
+Sp_6 deg 2: presentation dim = 35, character dim = 35
+Sp_6 deg 3: presentation dim = 134, character dim = 134
+Sp_6 deg 4: presentation dim = 475, character dim = 475
+Sp_6: Minimality of all retained relations in bidegrees (1,1) and (0,2) modulo C_1 VERIFIED!

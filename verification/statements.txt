@@ -1,0 +1,167 @@
+def Article.ringProperties : (K R : Type) → [inst : Field K] → [inst_1 : CommRing R] → [Algebra K R] → Prop :=
+fun K R [Field K] [CommRing R] [Algebra K R] =>
+  Algebra.FiniteType K R ∧ IsDomain R ∧ IsIntegrallyClosed R ∧ IsNoetherianRing R ∧ ∃ n, CharTwo.InjDimLE R n R
+def Article.factors : {K A : Type} →
+  [inst : Field K] →
+    [CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          (G : CharTwo.AffineGroup K A) →
+            {R : Type} → [inst_4 : CommRing R] → [inst_5 : Algebra K R] → G.AlgebraAction R → Prop :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] G {R} [CommRing R] [Algebra K R] X =>
+  ∃! Y, X.Over Y G.relativeFrobenius (AlgHom.id K R)
+def Article.evaluation : {K A : Type} →
+  [inst : Field K] →
+    [CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] → [Algebra.FiniteType K A] → (G : CharTwo.AffineGroup K A) → G.Smooth → Prop :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] G s =>
+  (G.coneAction ⋯).firstInvariants = (G.coneAction ⋯).lieInvariants ∧
+    (G.involutionAction ⋯).firstInvariants = (G.involutionAction ⋯).lieInvariants ∧
+      (∃ c t b C T Y,
+          C.Equivariant (G.coneAction ⋯) (G.coneAction ⋯).firstInvariants.val ∧
+            T.Equivariant (G.involutionAction ⋯) (G.involutionAction ⋯).firstInvariants.val ∧
+              G.InducedGrAction Y ∧
+                CharTwo.AffineGroup.RationalIso G.extAction C c ∧
+                  CharTwo.AffineGroup.RationalIso G.tateAction T t ∧
+                    CharTwo.AffineGroup.RationalIso Y G.extAction b ∧
+                      (∀ (z : ↥G.polyD.cycles), ↑(c (G.extComparison.symm (G.polyD.cls z))) = G.polyD.restrict ↑z) ∧
+                        (∀ (a : ↥(Frontier.Tate.fixedRing G.σ.toRingHom)),
+                            ↑(t ((CharTwo.Symbol.cls G.σ.toRingHom) a)) = (CharTwo.Inversion.restrict G.σ) ↑a) ∧
+                          (∀ (q : ℕ) (a : ↥(Frontier.Tate.fixedRing G.σ.toRingHom)) (ha : ↑a ∈ G.m ^ q),
+                              G.extComparison (b (G.fixedSymbol a ha)) = G.polyD.cls (G.initialCycle ⋯ a ha)) ∧
+                            (∀ (q : ℕ) (x : G.FirstExt), ↑(c x) ∈ G.coneDegree q ↔ x ∈ G.FirstExtq q) ∧
+                              ∀ (q : ℕ) (x : G.GrT), b x ∈ G.FirstExtq q ↔ x ∈ CharTwo.Symbol.grade K G.F q) ∧
+        (∀ (j : ℤ) (x : G.T), x ∈ G.orderAt j ↔ ∃ a, ↑a ∈ G.m ^ j.toNat ∧ (CharTwo.Symbol.cls G.σ.toRingHom) a = x) ∧
+          (∀ j ≤ 0, G.orderAt j = ⊤) ∧
+            ⨅ j, G.orderAt j = ⊥ ∧
+              (∀ (i j : ℤ), G.orderAt i * G.orderAt j ≤ G.orderAt (i + j)) ∧
+                (∀ (j : ℤ),
+                    ∀ x ∈ G.orderAt j,
+                      ∀ (u : G.Dual), ((CharTwo.Bar.FiniteGroup.Comodule.action G.tateAction.rep) u) x ∈ G.orderAt j) ∧
+                  Article.ringProperties K G.FirstExt ∧
+                    Article.ringProperties K G.T ∧ Article.factors G G.extAction ∧ Article.factors G G.tateAction
+Article.main_A : ∀ (k : Type) [inst : Field k] [inst_1 : CharP k 2] [IsAlgClosed k] {R : Type} [inst_3 : CommRing R]
+  [inst_4 : Algebra k R] [inst_5 : Algebra.FiniteType k R] (H : CharTwo.AffineGroup k R) (h : H.Reductive),
+  Article.evaluation H ⋯
+@Article.A_fields : ∀ {K A : Type} [inst : Field K] [inst_1 : CharP K 2] [inst_2 : CommRing A] [inst_3 : Algebra K A]
+  [inst_4 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} (h : G.Reductive), Article.evaluation G ⋯
+@Article.natural : ∀ {K A B : Type} [inst : Field K] [inst_1 : CharP K 2] [inst_2 : CommRing A] [inst_3 : Algebra K A]
+  [inst_4 : Algebra.FiniteType K A] [inst_5 : CommRing B] [inst_6 : Algebra K B] [inst_7 : Algebra.FiniteType K B]
+  {G : CharTwo.AffineGroup K A} {J : CharTwo.AffineGroup K B} (h : G.Reductive) (k : J.Reductive) (f : G.Hom J),
+  (∃! x, True) ∧
+    (∃! x, True) ∧
+      ∀ (e : G.DerivedMaps ⋯) (d : J.DerivedMaps ⋯),
+        (∀ (x : J.FirstExt), e.cup (f.pullExt x) = (CharTwo.AffineGroup.Hom.pullNFirst ⋯ f ⋯) (d.cup x)) ∧
+          (∀ (x : J.T), e.tate (f.pullT x) = (CharTwo.AffineGroup.Hom.pullIFirst ⋯ f ⋯) (d.tate x)) ∧
+            ∀ (x : J.GrT), e.symbol (f.pullGrT x) = f.pullExt (d.symbol x)
+@Article.intrinsic : ∀ {K A : Type} [inst : Field K] [inst_1 : CharP K 2] [inst_2 : CommRing A] [inst_3 : Algebra K A]
+  [inst_4 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} (L : Type) [inst_5 : Field L] [inst_6 : Algebra K L]
+  [Algebra.IsAlgebraic K L] [IsAlgClosed L],
+  (G.extendField L).IntrinsicCriterion → ∃ (s : G.Smooth), Article.evaluation G ⋯
+def Article.algebra : {K A : Type} →
+  [inst : Field K] →
+    [CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [Algebra.FiniteType K A] →
+            {G : CharTwo.AffineGroup K A} →
+              [IsAlgClosed K] →
+                {F : G.Flag} →
+                  G.Reductive →
+                    F.Data → {R : Type} → [inst_6 : CommRing R] → [inst_7 : Algebra K R] → G.AlgebraAction R → Prop :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} [IsAlgClosed K] {F} h d {R}
+    [CommRing R] [Algebra K R] X =>
+  (∃ e,
+      ∀ (a : F.P) (x : ↥(d.upperInvariants X)),
+        ↑x ∈ d.schemeWeight X.rep a ↔ ∀ (i : ↥d.Λ), ↑i ≠ a → (e x).coeff i = 0) ∧
+    (∀ (m : ℤ), IsGreatest (d.belowHeight X.rep m) (d.W X.rep m)) ∧
+      (∃ e Y Z,
+          (d.heightFiltration X).Induced X Y ∧
+            d.Translates Z ∧
+              CharTwo.AffineGroup.RationalIso Y Z e ∧
+                ∀ (m : ℤ) (z : d.GrW X), e z ∈ d.cartanPiece d.height m ↔ z ∈ (d.heightFiltration X).grade m) ∧
+        ∃ J, J.Rational ⋯
+def Article.placement : {K A : Type} →
+  [inst : Field K] →
+    [CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [Algebra.FiniteType K A] →
+            {G : CharTwo.AffineGroup K A} → [IsAlgClosed K] → {F : G.Flag} → G.Reductive → F.Data → Prop :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} [IsAlgClosed K] {F} h d =>
+  let X := G.extUntwist ⋯;
+  ∃ e Y Z,
+    (d.heightFiltration X).Induced X Y ∧
+      d.Translates Z ∧
+        CharTwo.AffineGroup.RationalIso Y Z e ∧
+          (∀ (m : ℤ) (z : d.GrW X), e z ∈ d.cartanPiece d.height m ↔ z ∈ (d.heightFiltration X).grade m) ∧
+            ∀ (q : ℕ) (z : d.GrW X),
+              e z ∈ d.cartanPiece d.degree ↑q ↔ d.inducedPiece X (CharTwo.Untwist.sub (G.FirstExtq q)) z
+def Article.canonical : {K A : Type} →
+  [inst : Field K] →
+    [CharP K 2] →
+      [inst_2 : CommRing A] → [inst_3 : Algebra K A] → [Algebra.FiniteType K A] → CharTwo.AffineGroup K A → ℕ → Prop :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] G D =>
+  ∃ w M,
+    ∃ (x : IsScalarTower K G.FirstExt ↥(CharTwo.Canonical.sections G.extGrading D)),
+      ∃ e Y,
+        CharTwo.Canonical.Generates w ∧
+          CharTwo.Canonical.SectionMultiplication M ∧
+            (∀ (x : G.FirstExt) (i : ℤ),
+                ↑(e x) (i + ↑D) = CharTwo.Canonical.omegaMul ((G.extInternal.projection i) x) w) ∧
+              ↑(e 1) ↑D = w ∧
+                (∀ (j : ℤ), j ≠ ↑D → ↑(e 1) j = 0) ∧
+                  (∀ (g : G.Point K) (z : ↥(CharTwo.Canonical.sections G.extGrading D)) (j : ℤ),
+                      ↑((Y.onPoints g) z) j = ((⋯.omegaAction D j) g) (↑z j)) ∧
+                    Y.coact (e 1) = e 1 ⊗ₜ[K] 1 ∧
+                      G.extAction.rep.TestMap Y ↑(LinearEquiv.restrictScalars K e) ∧
+                        Y.TestMap G.extAction.rep ↑(LinearEquiv.restrictScalars K e).symm
+def Article.weights : {K A : Type} →
+  [inst : Field K] →
+    [CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [Algebra.FiniteType K A] →
+            {G : CharTwo.AffineGroup K A} → [IsAlgClosed K] → {F : G.Flag} → G.Reductive → F.Data → Prop :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} [IsAlgClosed K] {F} h d =>
+  ringKrullDim G.FirstExt = ↑(d.N + d.r) ∧
+    ringKrullDim G.T = ↑(d.N + d.r) ∧
+      Article.algebra h d (G.tateUntwist ⋯) ∧
+        Article.algebra h d (G.extUntwist ⋯) ∧
+          Article.placement h d ∧
+            (∀ (i : ↥d.Λ), ↑(d.charDegree i) = CharTwo.Lattice.pair (↑i) (∑ b ∈ d.cascade, d.coroot b)) ∧
+              (∀ (i : ↥d.Λ), Module.Finite K ↥(d.nabla ↑i)) ∧
+                (∀ (q : ℕ), Module.Finite K ↥(CharTwo.Untwist.sub (G.FirstExtq q))) ∧
+                  CharTwo.Formal.sum (d.extChar h) id CharTwo.Formal.locallyFinite_id =
+                      CharTwo.Formal.sum (d.nablaChar h) d.charDegree ⋯ ∧
+                    Article.canonical G d.D
+@Article.main_B : ∀ {K A : Type} [inst : Field K] [inst_1 : CharP K 2] [inst_2 : CommRing A] [inst_3 : Algebra K A]
+  [inst_4 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} [inst_5 : IsAlgClosed K] {F : G.Flag}
+  (h : G.Reductive) (d : F.Data), Article.weights h d
+@Article.at_pair : ∀ {K A : Type} [inst : Field K] [inst_1 : CharP K 2] [inst_2 : CommRing A] [inst_3 : Algebra K A]
+  [inst_4 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} [inst_5 : IsAlgClosed K] (h : G.SchemeCriterion),
+  (∃ r, Nonempty (G.SchemePairs r)) ∧
+    ∀ {r : ℕ} (f : G.SplitMap r) (hf : f.ClosedImmersion) (hm : f.Maximal) (U : G.SubgroupEquations)
+      (hu : U.SchemeBorel),
+      f.InSubgroup U →
+        ∃! V,
+          ∃ (hv : V.SchemeBorel) (e : f.Opposite U V),
+            let H := CharTwo.AffineGroup.SplitMap.flag hf ⋯ hu hv ⋯;
+            U.ideal ⊔ V.ideal = RingHom.ker f.pull.toRingHom ∧
+              Nonempty H.Data ∧ ∀ (d : H.Data), d.IndexConventions ⋯ ∧ d.InputTests ⋯ f ∧ Article.weights ⋯ d
+@Article.choices : ∀ {K A : Type} [inst : Field K] [inst_1 : CharP K 2] [inst_2 : CommRing A] [inst_3 : Algebra K A]
+  [inst_4 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} [inst_5 : IsAlgClosed K] (h : G.Reductive),
+  Nonempty G.Flag ∧
+    ∀ (H : G.Flag),
+      Nonempty H.Data ∧
+        ∀ (d : H.Data),
+          Article.weights h d ∧
+            ∀ (a : H.P), d.RationalInduction h a (CharTwo.AffineGroup.Hull.incl H.minus) (d.lowerCharacter h a)
+'Article.main_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Article.A_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Article.natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Article.intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Article.main_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Article.at_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Article.choices' depends on axioms: [propext, Classical.choice, Quot.sound]

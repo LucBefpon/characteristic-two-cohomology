@@ -1,0 +1,362 @@
+{
+  "totals": {
+    "systems": 32,
+    "Levis": 2490,
+    "rays": 6653,
+    "Levi_weight_pairs": 51098,
+    "chambers_tested": 102196,
+    "reflection_steps": 2136387,
+    "outside_initial_ambient_chamber": 43254,
+    "nonzero_on_Levi_wall": 41790,
+    "unequal_positive_labels": 30363
+  },
+  "by_type": {
+    "A1": {
+      "systems": 1,
+      "Levis": 2,
+      "rays": 1,
+      "Levi_weight_pairs": 3,
+      "chambers_tested": 6,
+      "reflection_steps": 1
+    },
+    "A2": {
+      "systems": 1,
+      "Levis": 4,
+      "rays": 3,
+      "Levi_weight_pairs": 7,
+      "chambers_tested": 14,
+      "reflection_steps": 11,
+      "outside_initial_ambient_chamber": 2
+    },
+    "A3": {
+      "systems": 1,
+      "Levis": 8,
+      "rays": 9,
+      "Levi_weight_pairs": 23,
+      "chambers_tested": 46,
+      "reflection_steps": 72,
+      "outside_initial_ambient_chamber": 10,
+      "nonzero_on_Levi_wall": 4,
+      "unequal_positive_labels": 4
+    },
+    "A4": {
+      "systems": 1,
+      "Levis": 16,
+      "rays": 23,
+      "Levi_weight_pairs": 63,
+      "chambers_tested": 126,
+      "reflection_steps": 388,
+      "outside_initial_ambient_chamber": 42,
+      "nonzero_on_Levi_wall": 16,
+      "unequal_positive_labels": 16
+    },
+    "A5": {
+      "systems": 1,
+      "Levis": 32,
+      "rays": 57,
+      "Levi_weight_pairs": 191,
+      "chambers_tested": 382,
+      "reflection_steps": 1839,
+      "outside_initial_ambient_chamber": 144,
+      "nonzero_on_Levi_wall": 84,
+      "unequal_positive_labels": 71
+    },
+    "A6": {
+      "systems": 1,
+      "Levis": 64,
+      "rays": 135,
+      "Levi_weight_pairs": 535,
+      "chambers_tested": 1070,
+      "reflection_steps": 7793,
+      "outside_initial_ambient_chamber": 456,
+      "nonzero_on_Levi_wall": 304,
+      "unequal_positive_labels": 239
+    },
+    "A7": {
+      "systems": 1,
+      "Levis": 128,
+      "rays": 313,
+      "Levi_weight_pairs": 1527,
+      "chambers_tested": 3054,
+      "reflection_steps": 30762,
+      "outside_initial_ambient_chamber": 1362,
+      "nonzero_on_Levi_wall": 1044,
+      "unequal_positive_labels": 797
+    },
+    "A8": {
+      "systems": 1,
+      "Levis": 256,
+      "rays": 711,
+      "Levi_weight_pairs": 4207,
+      "chambers_tested": 8414,
+      "reflection_steps": 113666,
+      "outside_initial_ambient_chamber": 3914,
+      "nonzero_on_Levi_wall": 3216,
+      "unequal_positive_labels": 2436
+    },
+    "B2": {
+      "systems": 1,
+      "Levis": 4,
+      "rays": 4,
+      "Levi_weight_pairs": 11,
+      "chambers_tested": 22,
+      "reflection_steps": 16,
+      "outside_initial_ambient_chamber": 2,
+      "nonzero_on_Levi_wall": 2,
+      "unequal_positive_labels": 2
+    },
+    "B3": {
+      "systems": 1,
+      "Levis": 8,
+      "rays": 11,
+      "Levi_weight_pairs": 37,
+      "chambers_tested": 74,
+      "reflection_steps": 141,
+      "outside_initial_ambient_chamber": 14,
+      "nonzero_on_Levi_wall": 16,
+      "unequal_positive_labels": 12
+    },
+    "B4": {
+      "systems": 1,
+      "Levis": 16,
+      "rays": 28,
+      "Levi_weight_pairs": 119,
+      "chambers_tested": 238,
+      "reflection_steps": 932,
+      "outside_initial_ambient_chamber": 66,
+      "nonzero_on_Levi_wall": 70,
+      "unequal_positive_labels": 50
+    },
+    "B5": {
+      "systems": 1,
+      "Levis": 32,
+      "rays": 67,
+      "Levi_weight_pairs": 357,
+      "chambers_tested": 714,
+      "reflection_steps": 4909,
+      "outside_initial_ambient_chamber": 242,
+      "nonzero_on_Levi_wall": 248,
+      "unequal_positive_labels": 174
+    },
+    "B6": {
+      "systems": 1,
+      "Levis": 64,
+      "rays": 156,
+      "Levi_weight_pairs": 1039,
+      "chambers_tested": 2078,
+      "reflection_steps": 22552,
+      "outside_initial_ambient_chamber": 798,
+      "nonzero_on_Levi_wall": 806,
+      "unequal_positive_labels": 564
+    },
+    "B7": {
+      "systems": 1,
+      "Levis": 128,
+      "rays": 355,
+      "Levi_weight_pairs": 2925,
+      "chambers_tested": 5850,
+      "reflection_steps": 92917,
+      "outside_initial_ambient_chamber": 2430,
+      "nonzero_on_Levi_wall": 2440,
+      "unequal_positive_labels": 1722
+    },
+    "B8": {
+      "systems": 1,
+      "Levis": 256,
+      "rays": 796,
+      "Levi_weight_pairs": 8087,
+      "chambers_tested": 16174,
+      "reflection_steps": 355404,
+      "outside_initial_ambient_chamber": 7082,
+      "nonzero_on_Levi_wall": 7094,
+      "unequal_positive_labels": 5092
+    },
+    "C2": {
+      "systems": 1,
+      "Levis": 4,
+      "rays": 4,
+      "Levi_weight_pairs": 11,
+      "chambers_tested": 22,
+      "reflection_steps": 16,
+      "outside_initial_ambient_chamber": 2,
+      "nonzero_on_Levi_wall": 2,
+      "unequal_positive_labels": 2
+    },
+    "C3": {
+      "systems": 1,
+      "Levis": 8,
+      "rays": 11,
+      "Levi_weight_pairs": 37,
+      "chambers_tested": 74,
+      "reflection_steps": 141,
+      "outside_initial_ambient_chamber": 14,
+      "nonzero_on_Levi_wall": 16,
+      "unequal_positive_labels": 12
+    },
+    "C4": {
+      "systems": 1,
+      "Levis": 16,
+      "rays": 28,
+      "Levi_weight_pairs": 119,
+      "chambers_tested": 238,
+      "reflection_steps": 932,
+      "outside_initial_ambient_chamber": 66,
+      "nonzero_on_Levi_wall": 70,
+      "unequal_positive_labels": 50
+    },
+    "C5": {
+      "systems": 1,
+      "Levis": 32,
+      "rays": 67,
+      "Levi_weight_pairs": 357,
+      "chambers_tested": 714,
+      "reflection_steps": 4909,
+      "outside_initial_ambient_chamber": 242,
+      "nonzero_on_Levi_wall": 248,
+      "unequal_positive_labels": 174
+    },
+    "C6": {
+      "systems": 1,
+      "Levis": 64,
+      "rays": 156,
+      "Levi_weight_pairs": 1039,
+      "chambers_tested": 2078,
+      "reflection_steps": 22552,
+      "outside_initial_ambient_chamber": 798,
+      "nonzero_on_Levi_wall": 806,
+      "unequal_positive_labels": 564
+    },
+    "C7": {
+      "systems": 1,
+      "Levis": 128,
+      "rays": 355,
+      "Levi_weight_pairs": 2925,
+      "chambers_tested": 5850,
+      "reflection_steps": 92917,
+      "outside_initial_ambient_chamber": 2430,
+      "nonzero_on_Levi_wall": 2440,
+      "unequal_positive_labels": 1722
+    },
+    "C8": {
+      "systems": 1,
+      "Levis": 256,
+      "rays": 796,
+      "Levi_weight_pairs": 8087,
+      "chambers_tested": 16174,
+      "reflection_steps": 355404,
+      "outside_initial_ambient_chamber": 7082,
+      "nonzero_on_Levi_wall": 7094,
+      "unequal_positive_labels": 5092
+    },
+    "D4": {
+      "systems": 1,
+      "Levis": 16,
+      "rays": 26,
+      "Levi_weight_pairs": 105,
+      "chambers_tested": 210,
+      "reflection_steps": 586,
+      "outside_initial_ambient_chamber": 52,
+      "nonzero_on_Levi_wall": 58,
+      "unequal_positive_labels": 42
+    },
+    "D5": {
+      "systems": 1,
+      "Levis": 32,
+      "rays": 61,
+      "Levi_weight_pairs": 255,
+      "chambers_tested": 510,
+      "reflection_steps": 3130,
+      "outside_initial_ambient_chamber": 186,
+      "nonzero_on_Levi_wall": 148,
+      "unequal_positive_labels": 114
+    },
+    "D6": {
+      "systems": 1,
+      "Levis": 64,
+      "rays": 146,
+      "Levi_weight_pairs": 873,
+      "chambers_tested": 1746,
+      "reflection_steps": 15556,
+      "outside_initial_ambient_chamber": 632,
+      "nonzero_on_Levi_wall": 642,
+      "unequal_positive_labels": 461
+    },
+    "D7": {
+      "systems": 1,
+      "Levis": 128,
+      "rays": 333,
+      "Levi_weight_pairs": 2231,
+      "chambers_tested": 4462,
+      "reflection_steps": 64764,
+      "outside_initial_ambient_chamber": 1926,
+      "nonzero_on_Levi_wall": 1748,
+      "unequal_positive_labels": 1297
+    },
+    "D8": {
+      "systems": 1,
+      "Levis": 256,
+      "rays": 754,
+      "Levi_weight_pairs": 6689,
+      "chambers_tested": 13378,
+      "reflection_steps": 257198,
+      "outside_initial_ambient_chamber": 5684,
+      "nonzero_on_Levi_wall": 5698,
+      "unequal_positive_labels": 4167
+    },
+    "E6": {
+      "systems": 1,
+      "Levis": 64,
+      "rays": 141,
+      "Levi_weight_pairs": 643,
+      "chambers_tested": 1286,
+      "reflection_steps": 17154,
+      "outside_initial_ambient_chamber": 542,
+      "nonzero_on_Levi_wall": 412,
+      "unequal_positive_labels": 318
+    },
+    "E7": {
+      "systems": 1,
+      "Levis": 128,
+      "rays": 330,
+      "Levi_weight_pairs": 2285,
+      "chambers_tested": 4570,
+      "reflection_steps": 99845,
+      "outside_initial_ambient_chamber": 1790,
+      "nonzero_on_Levi_wall": 1802,
+      "unequal_positive_labels": 1305
+    },
+    "E8": {
+      "systems": 1,
+      "Levis": 256,
+      "rays": 744,
+      "Levi_weight_pairs": 6181,
+      "chambers_tested": 12362,
+      "reflection_steps": 568326,
+      "outside_initial_ambient_chamber": 5176,
+      "nonzero_on_Levi_wall": 5190,
+      "unequal_positive_labels": 3812
+    },
+    "F4": {
+      "systems": 1,
+      "Levis": 16,
+      "rays": 28,
+      "Levi_weight_pairs": 119,
+      "chambers_tested": 238,
+      "reflection_steps": 1528,
+      "outside_initial_ambient_chamber": 66,
+      "nonzero_on_Levi_wall": 70,
+      "unequal_positive_labels": 50
+    },
+    "G2": {
+      "systems": 1,
+      "Levis": 4,
+      "rays": 4,
+      "Levi_weight_pairs": 11,
+      "chambers_tested": 22,
+      "reflection_steps": 26,
+      "outside_initial_ambient_chamber": 2,
+      "nonzero_on_Levi_wall": 2,
+      "unequal_positive_labels": 2
+    }
+  }
+}

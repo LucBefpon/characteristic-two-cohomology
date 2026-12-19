@@ -1,0 +1,3727 @@
+[
+ {
+  "types": [],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 2,
+  "levi_max": 2,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    0
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 1,
+   "source_highest_vectors": 1,
+   "lifted_highest_vectors": 1,
+   "levi_degree_blocks": 3,
+   "nonzero_kernels": 0
+  }
+ },
+ {
+  "types": [],
+  "torus": 2,
+  "quotient": [],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    0
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    0,
+    0
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 1,
+   "source_highest_vectors": 1,
+   "lifted_highest_vectors": 1,
+   "levi_degree_blocks": 5,
+   "nonzero_kernels": 0
+  }
+ },
+ {
+  "types": [
+   "A1"
+  ],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 7,
+  "levi_max": 7,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    2,
+    1
+   ],
+   [
+    2,
+    3,
+    1
+   ],
+   [
+    3,
+    4,
+    1
+   ],
+   [
+    4,
+    5,
+    1
+   ],
+   [
+    5,
+    6,
+    1
+   ],
+   [
+    6,
+    7,
+    1
+   ],
+   [
+    7,
+    8,
+    1
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 36,
+   "root_actions": 36,
+   "source_highest_vectors": 44,
+   "lifted_highest_vectors": 9,
+   "levi_degree_blocks": 16,
+   "nonzero_kernels": 7,
+   "coefficients": 66,
+   "nonzero_higher_actions": 54,
+   "highest_products": 12
+  }
+ },
+ {
+  "types": [
+   "A1"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    1
+   ]
+  ],
+  "max_degree": 7,
+  "levi_max": 7,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    3,
+    1
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    5,
+    1
+   ],
+   [
+    5,
+    0,
+    0
+   ],
+   [
+    6,
+    7,
+    1
+   ],
+   [
+    7,
+    0,
+    0
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 16,
+   "root_actions": 16,
+   "source_highest_vectors": 20,
+   "lifted_highest_vectors": 5,
+   "levi_degree_blocks": 16,
+   "nonzero_kernels": 3,
+   "coefficients": 42,
+   "odd_coefficients": 12,
+   "nonzero_higher_actions": 20,
+   "highest_products": 2
+  }
+ },
+ {
+  "types": [
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [],
+  "max_degree": 5,
+  "levi_max": 5,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    2,
+    1
+   ],
+   [
+    2,
+    3,
+    1
+   ],
+   [
+    3,
+    4,
+    1
+   ],
+   [
+    4,
+    5,
+    1
+   ],
+   [
+    5,
+    6,
+    1
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 21,
+   "root_actions": 21,
+   "source_highest_vectors": 27,
+   "lifted_highest_vectors": 7,
+   "levi_degree_blocks": 12,
+   "nonzero_kernels": 5,
+   "coefficients": 27,
+   "nonzero_higher_actions": 23,
+   "highest_products": 6
+  }
+ },
+ {
+  "types": [
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    1
+   ]
+  ],
+  "max_degree": 5,
+  "levi_max": 5,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    3,
+    1
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    5,
+    1
+   ],
+   [
+    5,
+    0,
+    0
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 9,
+   "root_actions": 9,
+   "source_highest_vectors": 12,
+   "lifted_highest_vectors": 4,
+   "levi_degree_blocks": 12,
+   "nonzero_kernels": 2,
+   "coefficients": 16,
+   "nonzero_higher_actions": 8,
+   "odd_coefficients": 5,
+   "highest_products": 1
+  }
+ },
+ {
+  "types": [
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    2
+   ]
+  ],
+  "max_degree": 5,
+  "levi_max": 5,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    2,
+    1
+   ],
+   [
+    2,
+    3,
+    1
+   ],
+   [
+    3,
+    4,
+    1
+   ],
+   [
+    4,
+    5,
+    1
+   ],
+   [
+    5,
+    6,
+    1
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 21,
+   "root_actions": 21,
+   "source_highest_vectors": 27,
+   "lifted_highest_vectors": 7,
+   "levi_degree_blocks": 12,
+   "nonzero_kernels": 5,
+   "coefficients": 27,
+   "nonzero_higher_actions": 23,
+   "highest_products": 6
+  }
+ },
+ {
+  "types": [
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    3
+   ]
+  ],
+  "max_degree": 5,
+  "levi_max": 5,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    3,
+    1
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    5,
+    1
+   ],
+   [
+    5,
+    0,
+    0
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 9,
+   "root_actions": 9,
+   "source_highest_vectors": 12,
+   "lifted_highest_vectors": 4,
+   "levi_degree_blocks": 12,
+   "nonzero_kernels": 2,
+   "coefficients": 10,
+   "nonzero_higher_actions": 8,
+   "highest_products": 1
+  }
+ },
+ {
+  "types": [
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    1,
+    2
+   ]
+  ],
+  "max_degree": 5,
+  "levi_max": 5,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    3,
+    1
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    5,
+    1
+   ],
+   [
+    5,
+    0,
+    0
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 9,
+   "root_actions": 9,
+   "source_highest_vectors": 12,
+   "lifted_highest_vectors": 4,
+   "levi_degree_blocks": 12,
+   "nonzero_kernels": 2,
+   "coefficients": 16,
+   "nonzero_higher_actions": 8,
+   "odd_coefficients": 5,
+   "highest_products": 1
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 5,
+  "levi_max": 5,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    4,
+    2
+   ],
+   [
+    2,
+    10,
+    3
+   ],
+   [
+    3,
+    20,
+    4
+   ],
+   [
+    4,
+    35,
+    5
+   ],
+   [
+    5,
+    56,
+    6
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 126,
+   "root_actions": 294,
+   "source_highest_vectors": 259,
+   "lifted_highest_vectors": 34,
+   "levi_degree_blocks": 24,
+   "nonzero_kernels": 15,
+   "coefficients": 256,
+   "nonzero_higher_actions": 230,
+   "highest_products": 49
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    1
+   ]
+  ],
+  "max_degree": 5,
+  "levi_max": 5,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    2,
+    1
+   ],
+   [
+    2,
+    6,
+    2
+   ],
+   [
+    3,
+    10,
+    2
+   ],
+   [
+    4,
+    19,
+    3
+   ],
+   [
+    5,
+    28,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 66,
+   "root_actions": 162,
+   "source_highest_vectors": 140,
+   "lifted_highest_vectors": 22,
+   "levi_degree_blocks": 24,
+   "nonzero_kernels": 14,
+   "coefficients": 178,
+   "nonzero_higher_actions": 121,
+   "odd_coefficients": 27,
+   "highest_products": 16
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    2
+   ]
+  ],
+  "max_degree": 5,
+  "levi_max": 5,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    2,
+    1
+   ],
+   [
+    2,
+    6,
+    2
+   ],
+   [
+    3,
+    10,
+    2
+   ],
+   [
+    4,
+    19,
+    3
+   ],
+   [
+    5,
+    28,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 66,
+   "root_actions": 162,
+   "source_highest_vectors": 140,
+   "lifted_highest_vectors": 22,
+   "levi_degree_blocks": 24,
+   "nonzero_kernels": 14,
+   "coefficients": 178,
+   "nonzero_higher_actions": 121,
+   "odd_coefficients": 27,
+   "highest_products": 16
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    3
+   ]
+  ],
+  "max_degree": 5,
+  "levi_max": 5,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    10,
+    3
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    35,
+    5
+   ],
+   [
+    5,
+    0,
+    0
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 46,
+   "root_actions": 110,
+   "source_highest_vectors": 99,
+   "lifted_highest_vectors": 16,
+   "levi_degree_blocks": 24,
+   "nonzero_kernels": 6,
+   "coefficients": 147,
+   "nonzero_higher_actions": 90,
+   "odd_coefficients": 41,
+   "highest_products": 9
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    1,
+    2
+   ]
+  ],
+  "max_degree": 5,
+  "levi_max": 5,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    6,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    19,
+    3
+   ],
+   [
+    5,
+    0,
+    0
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 26,
+   "root_actions": 70,
+   "source_highest_vectors": 60,
+   "lifted_highest_vectors": 13,
+   "levi_degree_blocks": 24,
+   "nonzero_kernels": 6,
+   "coefficients": 88,
+   "nonzero_higher_actions": 44,
+   "odd_coefficients": 26,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    4,
+    2
+   ],
+   [
+    2,
+    10,
+    3
+   ],
+   [
+    3,
+    20,
+    4
+   ],
+   [
+    4,
+    35,
+    5
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 70,
+   "root_actions": 170,
+   "source_highest_vectors": 155,
+   "lifted_highest_vectors": 26,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 12,
+   "coefficients": 122,
+   "nonzero_higher_actions": 114,
+   "highest_products": 27
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    1
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    2,
+    1
+   ],
+   [
+    2,
+    6,
+    2
+   ],
+   [
+    3,
+    10,
+    2
+   ],
+   [
+    4,
+    19,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 38,
+   "root_actions": 100,
+   "source_highest_vectors": 88,
+   "lifted_highest_vectors": 18,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 11,
+   "coefficients": 91,
+   "nonzero_higher_actions": 63,
+   "odd_coefficients": 15,
+   "highest_products": 9
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    2
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    2,
+    1
+   ],
+   [
+    2,
+    6,
+    2
+   ],
+   [
+    3,
+    10,
+    2
+   ],
+   [
+    4,
+    19,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 38,
+   "root_actions": 100,
+   "source_highest_vectors": 88,
+   "lifted_highest_vectors": 18,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 11,
+   "coefficients": 91,
+   "nonzero_higher_actions": 63,
+   "odd_coefficients": 15,
+   "highest_products": 9
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    3
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    10,
+    3
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    35,
+    5
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 46,
+   "root_actions": 110,
+   "source_highest_vectors": 99,
+   "lifted_highest_vectors": 16,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 6,
+   "coefficients": 147,
+   "nonzero_higher_actions": 90,
+   "odd_coefficients": 41,
+   "highest_products": 9
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    4
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    4,
+    2
+   ],
+   [
+    2,
+    10,
+    3
+   ],
+   [
+    3,
+    20,
+    4
+   ],
+   [
+    4,
+    35,
+    5
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 70,
+   "root_actions": 170,
+   "source_highest_vectors": 155,
+   "lifted_highest_vectors": 26,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 12,
+   "coefficients": 122,
+   "nonzero_higher_actions": 114,
+   "highest_products": 27
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    5
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    2,
+    1
+   ],
+   [
+    2,
+    6,
+    2
+   ],
+   [
+    3,
+    10,
+    2
+   ],
+   [
+    4,
+    19,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 38,
+   "root_actions": 100,
+   "source_highest_vectors": 88,
+   "lifted_highest_vectors": 18,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 11,
+   "coefficients": 74,
+   "nonzero_higher_actions": 63,
+   "highest_products": 9
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    6
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    2,
+    1
+   ],
+   [
+    2,
+    6,
+    2
+   ],
+   [
+    3,
+    10,
+    2
+   ],
+   [
+    4,
+    19,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 38,
+   "root_actions": 100,
+   "source_highest_vectors": 88,
+   "lifted_highest_vectors": 18,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 11,
+   "coefficients": 74,
+   "nonzero_higher_actions": 63,
+   "highest_products": 9
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    7
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    10,
+    3
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    35,
+    5
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 46,
+   "root_actions": 110,
+   "source_highest_vectors": 99,
+   "lifted_highest_vectors": 16,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 6,
+   "coefficients": 126,
+   "nonzero_higher_actions": 76,
+   "odd_coefficients": 32,
+   "highest_products": 9
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    1,
+    2
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    6,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    19,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 26,
+   "root_actions": 70,
+   "source_highest_vectors": 60,
+   "lifted_highest_vectors": 13,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 6,
+   "coefficients": 88,
+   "odd_coefficients": 26,
+   "nonzero_higher_actions": 44,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    1,
+    4
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    2,
+    1
+   ],
+   [
+    2,
+    6,
+    2
+   ],
+   [
+    3,
+    10,
+    2
+   ],
+   [
+    4,
+    19,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 38,
+   "root_actions": 100,
+   "source_highest_vectors": 88,
+   "lifted_highest_vectors": 18,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 11,
+   "coefficients": 91,
+   "nonzero_higher_actions": 63,
+   "odd_coefficients": 15,
+   "highest_products": 9
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    1,
+    6
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    6,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    19,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 26,
+   "root_actions": 70,
+   "source_highest_vectors": 60,
+   "lifted_highest_vectors": 13,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 6,
+   "coefficients": 73,
+   "odd_coefficients": 13,
+   "nonzero_higher_actions": 44,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    2,
+    4
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    2,
+    1
+   ],
+   [
+    2,
+    6,
+    2
+   ],
+   [
+    3,
+    10,
+    2
+   ],
+   [
+    4,
+    19,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 38,
+   "root_actions": 100,
+   "source_highest_vectors": 88,
+   "lifted_highest_vectors": 18,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 11,
+   "coefficients": 91,
+   "nonzero_higher_actions": 63,
+   "odd_coefficients": 15,
+   "highest_products": 9
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    2,
+    5
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    6,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    19,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 26,
+   "root_actions": 70,
+   "source_highest_vectors": 60,
+   "lifted_highest_vectors": 13,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 6,
+   "coefficients": 73,
+   "nonzero_higher_actions": 44,
+   "odd_coefficients": 13,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    3,
+    4
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    10,
+    3
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    35,
+    5
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 46,
+   "root_actions": 110,
+   "source_highest_vectors": 99,
+   "lifted_highest_vectors": 16,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 6,
+   "coefficients": 147,
+   "nonzero_higher_actions": 90,
+   "odd_coefficients": 41,
+   "highest_products": 9
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    3,
+    5
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    6,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    19,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 26,
+   "root_actions": 70,
+   "source_highest_vectors": 60,
+   "lifted_highest_vectors": 13,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 6,
+   "coefficients": 75,
+   "nonzero_higher_actions": 52,
+   "odd_coefficients": 9,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    1,
+    2,
+    4
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    6,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    19,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 26,
+   "root_actions": 70,
+   "source_highest_vectors": 60,
+   "lifted_highest_vectors": 13,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 6,
+   "coefficients": 88,
+   "odd_coefficients": 26,
+   "nonzero_higher_actions": 44,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "A2"
+  ],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 5,
+  "levi_max": 5,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    8,
+    1
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    27,
+    1
+   ],
+   [
+    5,
+    0,
+    0
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 36,
+   "root_actions": 126,
+   "source_highest_vectors": 67,
+   "lifted_highest_vectors": 10,
+   "levi_degree_blocks": 24,
+   "nonzero_kernels": 6,
+   "coefficients": 128,
+   "nonzero_higher_actions": 120,
+   "highest_products": 1
+  }
+ },
+ {
+  "types": [
+   "A3"
+  ],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    21,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    168,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 190,
+   "root_actions": 1475,
+   "source_highest_vectors": 563,
+   "lifted_highest_vectors": 31,
+   "levi_degree_blocks": 40,
+   "nonzero_kernels": 14,
+   "coefficients": 1554,
+   "nonzero_higher_actions": 1270,
+   "odd_coefficients": 256,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "A3"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    5
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    21,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    168,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 190,
+   "root_actions": 1475,
+   "source_highest_vectors": 563,
+   "lifted_highest_vectors": 31,
+   "levi_degree_blocks": 40,
+   "nonzero_kernels": 14,
+   "coefficients": 1660,
+   "nonzero_higher_actions": 1301,
+   "odd_coefficients": 333,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "A3"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    5
+   ],
+   [
+    7
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    15,
+    1
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    104,
+    2
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 120,
+   "root_actions": 1015,
+   "source_highest_vectors": 352,
+   "lifted_highest_vectors": 26,
+   "levi_degree_blocks": 40,
+   "nonzero_kernels": 14,
+   "coefficients": 1019,
+   "nonzero_higher_actions": 919,
+   "odd_coefficients": 76,
+   "highest_products": 1
+  }
+ },
+ {
+  "types": [
+   "A3"
+  ],
+  "torus": 1,
+  "quotient": [],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    21,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    168,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 190,
+   "root_actions": 1475,
+   "source_highest_vectors": 563,
+   "lifted_highest_vectors": 31,
+   "levi_degree_blocks": 40,
+   "nonzero_kernels": 14,
+   "coefficients": 1554,
+   "nonzero_higher_actions": 1270,
+   "odd_coefficients": 256,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "A3"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    5
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    21,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    168,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 190,
+   "root_actions": 1475,
+   "source_highest_vectors": 563,
+   "lifted_highest_vectors": 31,
+   "levi_degree_blocks": 40,
+   "nonzero_kernels": 14,
+   "coefficients": 1660,
+   "nonzero_higher_actions": 1301,
+   "odd_coefficients": 333,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "A3"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    8
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    21,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    168,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 190,
+   "root_actions": 1475,
+   "source_highest_vectors": 563,
+   "lifted_highest_vectors": 31,
+   "levi_degree_blocks": 40,
+   "nonzero_kernels": 14,
+   "coefficients": 1554,
+   "nonzero_higher_actions": 1270,
+   "odd_coefficients": 256,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "A3"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    13
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    21,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    168,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 190,
+   "root_actions": 1475,
+   "source_highest_vectors": 563,
+   "lifted_highest_vectors": 31,
+   "levi_degree_blocks": 40,
+   "nonzero_kernels": 14,
+   "coefficients": 1554,
+   "nonzero_higher_actions": 1270,
+   "odd_coefficients": 256,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "A3"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    5,
+    8
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    21,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    168,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 190,
+   "root_actions": 1475,
+   "source_highest_vectors": 563,
+   "lifted_highest_vectors": 31,
+   "levi_degree_blocks": 40,
+   "nonzero_kernels": 14,
+   "coefficients": 1660,
+   "nonzero_higher_actions": 1301,
+   "odd_coefficients": 333,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "A4"
+  ],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    24,
+    1
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    275,
+    2
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 300,
+   "root_actions": 5500,
+   "source_highest_vectors": 1453,
+   "lifted_highest_vectors": 64,
+   "levi_degree_blocks": 80,
+   "nonzero_kernels": 30,
+   "coefficients": 4438,
+   "nonzero_higher_actions": 4360,
+   "highest_products": 1
+  }
+ },
+ {
+  "types": [
+   "B2"
+  ],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 5,
+  "levi_max": 5,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    4,
+    1
+   ],
+   [
+    2,
+    15,
+    2
+   ],
+   [
+    3,
+    36,
+    2
+   ],
+   [
+    4,
+    84,
+    3
+   ],
+   [
+    5,
+    160,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 300,
+   "root_actions": 1230,
+   "source_highest_vectors": 527,
+   "lifted_highest_vectors": 22,
+   "levi_degree_blocks": 24,
+   "nonzero_kernels": 15,
+   "coefficients": 1695,
+   "nonzero_higher_actions": 1689,
+   "highest_products": 16
+  }
+ },
+ {
+  "types": [
+   "B2"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    2
+   ]
+  ],
+  "max_degree": 5,
+  "levi_max": 5,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    15,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    84,
+    3
+   ],
+   [
+    5,
+    0,
+    0
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 100,
+   "root_actions": 418,
+   "source_highest_vectors": 186,
+   "lifted_highest_vectors": 13,
+   "levi_degree_blocks": 24,
+   "nonzero_kernels": 6,
+   "coefficients": 592,
+   "nonzero_higher_actions": 472,
+   "odd_coefficients": 100,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "C2"
+  ],
+  "torus": 1,
+  "quotient": [],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    4,
+    1
+   ],
+   [
+    2,
+    15,
+    2
+   ],
+   [
+    3,
+    36,
+    2
+   ],
+   [
+    4,
+    84,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 140,
+   "root_actions": 584,
+   "source_highest_vectors": 264,
+   "lifted_highest_vectors": 18,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 12,
+   "coefficients": 644,
+   "nonzero_higher_actions": 641,
+   "highest_products": 9
+  }
+ },
+ {
+  "types": [
+   "C2"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    1
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    15,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    84,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 100,
+   "root_actions": 418,
+   "source_highest_vectors": 186,
+   "lifted_highest_vectors": 13,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 6,
+   "coefficients": 592,
+   "nonzero_higher_actions": 472,
+   "odd_coefficients": 100,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "C2"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    4
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    4,
+    1
+   ],
+   [
+    2,
+    15,
+    2
+   ],
+   [
+    3,
+    36,
+    2
+   ],
+   [
+    4,
+    84,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 140,
+   "root_actions": 584,
+   "source_highest_vectors": 264,
+   "lifted_highest_vectors": 18,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 12,
+   "coefficients": 644,
+   "nonzero_higher_actions": 641,
+   "highest_products": 9
+  }
+ },
+ {
+  "types": [
+   "C2"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    5
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    15,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    84,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 100,
+   "root_actions": 418,
+   "source_highest_vectors": 186,
+   "lifted_highest_vectors": 13,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 6,
+   "coefficients": 565,
+   "nonzero_higher_actions": 482,
+   "odd_coefficients": 66,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "C2"
+  ],
+  "torus": 1,
+  "quotient": [
+   [
+    1,
+    4
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    15,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    84,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 100,
+   "root_actions": 418,
+   "source_highest_vectors": 186,
+   "lifted_highest_vectors": 13,
+   "levi_degree_blocks": 20,
+   "nonzero_kernels": 6,
+   "coefficients": 592,
+   "nonzero_higher_actions": 472,
+   "odd_coefficients": 100,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "C2"
+  ],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    6,
+    2
+   ],
+   [
+    2,
+    26,
+    4
+   ],
+   [
+    3,
+    82,
+    6
+   ],
+   [
+    4,
+    222,
+    9
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 337,
+   "root_actions": 2500,
+   "source_highest_vectors": 1155,
+   "lifted_highest_vectors": 69,
+   "levi_degree_blocks": 40,
+   "nonzero_kernels": 28,
+   "coefficients": 2089,
+   "nonzero_higher_actions": 2066,
+   "highest_products": 40
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "C2"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    1
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    4,
+    1
+   ],
+   [
+    2,
+    18,
+    3
+   ],
+   [
+    3,
+    48,
+    3
+   ],
+   [
+    4,
+    134,
+    6
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 205,
+   "root_actions": 1746,
+   "source_highest_vectors": 740,
+   "lifted_highest_vectors": 50,
+   "levi_degree_blocks": 40,
+   "nonzero_kernels": 27,
+   "coefficients": 1610,
+   "nonzero_higher_actions": 1515,
+   "odd_coefficients": 47,
+   "highest_products": 16
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "C2"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    2
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    2,
+    1
+   ],
+   [
+    2,
+    18,
+    3
+   ],
+   [
+    3,
+    34,
+    3
+   ],
+   [
+    4,
+    134,
+    6
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 189,
+   "root_actions": 1530,
+   "source_highest_vectors": 675,
+   "lifted_highest_vectors": 50,
+   "levi_degree_blocks": 40,
+   "nonzero_kernels": 25,
+   "coefficients": 1572,
+   "nonzero_higher_actions": 1268,
+   "odd_coefficients": 240,
+   "highest_products": 16
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "C2"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    3
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    26,
+    4
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    222,
+    9
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 249,
+   "root_actions": 1816,
+   "source_highest_vectors": 828,
+   "lifted_highest_vectors": 45,
+   "levi_degree_blocks": 40,
+   "nonzero_kernels": 14,
+   "coefficients": 2056,
+   "nonzero_higher_actions": 1622,
+   "odd_coefficients": 341,
+   "highest_products": 16
+  }
+ },
+ {
+  "types": [
+   "A1",
+   "C2"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    1,
+    2
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    18,
+    3
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    134,
+    6
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 153,
+   "root_actions": 1296,
+   "source_highest_vectors": 544,
+   "lifted_highest_vectors": 38,
+   "levi_degree_blocks": 40,
+   "nonzero_kernels": 14,
+   "coefficients": 1491,
+   "odd_coefficients": 265,
+   "nonzero_higher_actions": 1141,
+   "highest_products": 9
+  }
+ },
+ {
+  "types": [
+   "B3"
+  ],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    36,
+    3
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    495,
+    6
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 532,
+   "root_actions": 5415,
+   "source_highest_vectors": 1575,
+   "lifted_highest_vectors": 38,
+   "levi_degree_blocks": 40,
+   "nonzero_kernels": 14,
+   "coefficients": 6595,
+   "nonzero_higher_actions": 5099,
+   "odd_coefficients": 1456,
+   "highest_products": 9
+  }
+ },
+ {
+  "types": [
+   "B3"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    4
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    28,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    335,
+    4
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 364,
+   "root_actions": 3863,
+   "source_highest_vectors": 1069,
+   "lifted_highest_vectors": 32,
+   "levi_degree_blocks": 40,
+   "nonzero_kernels": 14,
+   "coefficients": 4435,
+   "nonzero_higher_actions": 3714,
+   "odd_coefficients": 683,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "C3"
+  ],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    6,
+    1
+   ],
+   [
+    2,
+    35,
+    2
+   ],
+   [
+    3,
+    134,
+    3
+   ],
+   [
+    4,
+    475,
+    4
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 651,
+   "root_actions": 6636,
+   "source_highest_vectors": 1913,
+   "lifted_highest_vectors": 44,
+   "levi_degree_blocks": 40,
+   "nonzero_kernels": 28,
+   "coefficients": 6282,
+   "nonzero_higher_actions": 6265,
+   "highest_products": 10
+  }
+ },
+ {
+  "types": [
+   "C3"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    5
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    35,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    475,
+    4
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 511,
+   "root_actions": 5186,
+   "source_highest_vectors": 1462,
+   "lifted_highest_vectors": 32,
+   "levi_degree_blocks": 40,
+   "nonzero_kernels": 14,
+   "coefficients": 5967,
+   "nonzero_higher_actions": 5217,
+   "odd_coefficients": 650,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "G2"
+  ],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 5,
+  "levi_max": 5,
+  "all_weights": true,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    21,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    168,
+    3
+   ],
+   [
+    5,
+    0,
+    0
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 190,
+   "root_actions": 1158,
+   "source_highest_vectors": 344,
+   "lifted_highest_vectors": 13,
+   "levi_degree_blocks": 24,
+   "nonzero_kernels": 6,
+   "coefficients": 1959,
+   "nonzero_higher_actions": 1627,
+   "odd_coefficients": 328,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "D4"
+  ],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    52,
+    4
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    1053,
+    10
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 1106,
+   "root_actions": 17772,
+   "source_highest_vectors": 5664,
+   "lifted_highest_vectors": 104,
+   "levi_degree_blocks": 80,
+   "nonzero_kernels": 30,
+   "coefficients": 17712,
+   "nonzero_higher_actions": 13113,
+   "odd_coefficients": 4487,
+   "highest_products": 16
+  }
+ },
+ {
+  "types": [
+   "D4"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    5
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    36,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    621,
+    6
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 658,
+   "root_actions": 11284,
+   "source_highest_vectors": 3292,
+   "lifted_highest_vectors": 80,
+   "levi_degree_blocks": 80,
+   "nonzero_kernels": 30,
+   "coefficients": 10780,
+   "nonzero_higher_actions": 8737,
+   "odd_coefficients": 1954,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "D4"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    9
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    36,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    621,
+    6
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 658,
+   "root_actions": 11284,
+   "source_highest_vectors": 3292,
+   "lifted_highest_vectors": 80,
+   "levi_degree_blocks": 80,
+   "nonzero_kernels": 30,
+   "coefficients": 10816,
+   "nonzero_higher_actions": 8758,
+   "odd_coefficients": 1970,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "D4"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    12
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    36,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    621,
+    6
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 658,
+   "root_actions": 11284,
+   "source_highest_vectors": 3292,
+   "lifted_highest_vectors": 80,
+   "levi_degree_blocks": 80,
+   "nonzero_kernels": 30,
+   "coefficients": 10835,
+   "nonzero_higher_actions": 8781,
+   "odd_coefficients": 1967,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "D4"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    5,
+    9
+   ]
+  ],
+  "max_degree": 4,
+  "levi_max": 4,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    28,
+    1
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    405,
+    4
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 434,
+   "root_actions": 8040,
+   "source_highest_vectors": 2106,
+   "lifted_highest_vectors": 68,
+   "levi_degree_blocks": 80,
+   "nonzero_kernels": 30,
+   "coefficients": 7663,
+   "nonzero_higher_actions": 6660,
+   "odd_coefficients": 929,
+   "highest_products": 1
+  }
+ },
+ {
+  "types": [
+   "A5"
+  ],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 3,
+  "levi_max": 3,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    35,
+    1
+   ],
+   [
+    3,
+    20,
+    1
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 56,
+   "root_actions": 2718,
+   "source_highest_vectors": 732,
+   "lifted_highest_vectors": 84,
+   "levi_degree_blocks": 128,
+   "nonzero_kernels": 62,
+   "coefficients": 1215,
+   "nonzero_higher_actions": 1025,
+   "odd_coefficients": 162
+  }
+ },
+ {
+  "types": [
+   "A5"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    21
+   ]
+  ],
+  "max_degree": 3,
+  "levi_max": 3,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    35,
+    1
+   ],
+   [
+    3,
+    0,
+    0
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 36,
+   "root_actions": 2226,
+   "source_highest_vectors": 480,
+   "lifted_highest_vectors": 80,
+   "levi_degree_blocks": 128,
+   "nonzero_kernels": 31,
+   "coefficients": 920,
+   "nonzero_higher_actions": 882,
+   "odd_coefficients": 10
+  }
+ },
+ {
+  "types": [
+   "C4"
+  ],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 3,
+  "levi_max": 3,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    8,
+    1
+   ],
+   [
+    2,
+    63,
+    2
+   ],
+   [
+    3,
+    328,
+    3
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 400,
+   "root_actions": 8961,
+   "source_highest_vectors": 2278,
+   "lifted_highest_vectors": 66,
+   "levi_degree_blocks": 64,
+   "nonzero_kernels": 45,
+   "coefficients": 5477,
+   "nonzero_higher_actions": 5457,
+   "highest_products": 3
+  }
+ },
+ {
+  "types": [
+   "C4"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    5
+   ]
+  ],
+  "max_degree": 3,
+  "levi_max": 3,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    63,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 64,
+   "root_actions": 1763,
+   "source_highest_vectors": 436,
+   "lifted_highest_vectors": 40,
+   "levi_degree_blocks": 64,
+   "nonzero_kernels": 15,
+   "coefficients": 856,
+   "nonzero_higher_actions": 771,
+   "odd_coefficients": 62
+  }
+ },
+ {
+  "types": [
+   "F4"
+  ],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 4,
+  "levi_max": 3,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    78,
+    2
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    2703,
+    4
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 2782,
+   "root_actions": 67625,
+   "source_highest_vectors": 536,
+   "lifted_highest_vectors": 44,
+   "levi_degree_blocks": 65,
+   "nonzero_kernels": 15,
+   "coefficients": 65578,
+   "nonzero_higher_actions": 57716,
+   "odd_coefficients": 7776,
+   "highest_products": 4
+  }
+ },
+ {
+  "types": [
+   "E6"
+  ],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 3,
+  "levi_max": 2,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    78,
+    1
+   ],
+   [
+    3,
+    0,
+    0
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 79,
+   "root_actions": 9746,
+   "source_highest_vectors": 1792,
+   "lifted_highest_vectors": 176,
+   "levi_degree_blocks": 193,
+   "nonzero_kernels": 63,
+   "coefficients": 3501,
+   "nonzero_higher_actions": 3433
+  }
+ },
+ {
+  "types": [
+   "E7"
+  ],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 3,
+  "levi_max": 2,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    133,
+    1
+   ],
+   [
+    3,
+    56,
+    1
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 190,
+   "root_actions": 33968,
+   "source_highest_vectors": 5633,
+   "lifted_highest_vectors": 385,
+   "levi_degree_blocks": 385,
+   "nonzero_kernels": 127,
+   "coefficients": 11305,
+   "nonzero_higher_actions": 10397,
+   "odd_coefficients": 756
+  }
+ },
+ {
+  "types": [
+   "E7"
+  ],
+  "torus": 0,
+  "quotient": [
+   [
+    82
+   ]
+  ],
+  "max_degree": 3,
+  "levi_max": 2,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    133,
+    1
+   ],
+   [
+    3,
+    0,
+    0
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 134,
+   "root_actions": 30440,
+   "source_highest_vectors": 5632,
+   "lifted_highest_vectors": 384,
+   "levi_degree_blocks": 385,
+   "nonzero_kernels": 127,
+   "coefficients": 9967,
+   "nonzero_higher_actions": 9725,
+   "odd_coefficients": 90
+  }
+ },
+ {
+  "types": [
+   "E8"
+  ],
+  "torus": 0,
+  "quotient": [],
+  "max_degree": 3,
+  "levi_max": 2,
+  "all_weights": false,
+  "dims": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    248,
+    1
+   ],
+   [
+    3,
+    0,
+    0
+   ]
+  ],
+  "counts": {
+   "full_cohomology_dimension": 249,
+   "root_actions": 94774,
+   "source_highest_vectors": 19584,
+   "lifted_highest_vectors": 832,
+   "levi_degree_blocks": 769,
+   "nonzero_kernels": 255,
+   "coefficients": 27322,
+   "nonzero_higher_actions": 26986
+  }
+ }
+]

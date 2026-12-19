@@ -1,0 +1,7 @@
+SL2 at E21, coordinates c,u: off-diagonals (1+c)(u^2,1), one square, one identity.
+Cleared gauge f=t*R, R terms [(0, 0, 0)] ambient Jacobian I3, spectrum rows (1, 0, 0) (0, 0, 1)
+Cleared gauge f=t*R, R terms [(0, 0, 0), (0, 1, 0), (1, 0, 0)] ambient Jacobian I3, spectrum rows (1, 0, 0) (1, 0, 1)
+Cleared gauge f=t*R, R terms [(0, 0, 0), (0, 0, 1), (1, 1, 0)] ambient Jacobian I3, spectrum rows (1, 0, 0) (0, 0, 1)
+GL2/central toral line: Euler complex homology test x^2,xy,y^2 through exponent 12.
+PGL2 x SL2 at the cone vertex: five independent line directions, all kill d(c/b).
+Chart tests passed.

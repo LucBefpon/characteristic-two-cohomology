@@ -1,0 +1,72 @@
+A1 3 {'spaces': 11, 'survivors': 5}
+A1ad 3 {'spaces': 5}
+A2 3 {'spaces': 21}
+A2ad 3 {'spaces': 21}
+B2 3 {'spaces': 67, 'survivors': 39, 'double': 17}
+B2ad 3 {'spaces': 26}
+G2 3 {'spaces': 49}
+A3 3 {'spaces': 130}
+A3ad 3 {'spaces': 73}
+B3 3 {'spaces': 254}
+B3ad 3 {'spaces': 128}
+C3 3 {'spaces': 303, 'survivors': 200, 'double': 97}
+C3ad 3 {'spaces': 101}
+D4 3 {'spaces': 1100}
+D4ad 3 {'spaces': 260}
+F4 3 {'spaces': 1018}
+A4 3 {'spaces': 225}
+B4 3 {'spaces': 1061}
+C4 3 {'spaces': 1149, 'survivors': 815, 'double': 375}
+A5 3 {'spaces': 923, 'survivors': 282}
+B5 3 {'spaces': 2359, 'survivors': 468}
+C5 3 {'spaces': 3889, 'survivors': 2900, 'double': 1264}
+D5 3 {'spaces': 1935}
+A1 4 {'spaces': 14, 'survivors': 6}
+A1ad 4 {'spaces': 8, 'survivors': 6}
+A2 4 {'spaces': 52, 'survivors': 48, 'double': 6}
+A2ad 4 {'spaces': 52, 'survivors': 48, 'double': 6}
+B2 4 {'spaces': 108, 'survivors': 63, 'double': 21}
+B2ad 4 {'spaces': 67, 'survivors': 63, 'double': 21}
+G2 4 {'spaces': 110, 'survivors': 106, 'double': 30}
+A3 4 {'spaces': 425, 'survivors': 417, 'double': 65}
+A3ad 4 {'spaces': 269, 'survivors': 263, 'double': 39}
+B3 4 {'spaces': 665, 'survivors': 657, 'double': 151}
+B3ad 4 {'spaces': 431, 'survivors': 425, 'double': 108}
+C3 4 {'spaces': 606, 'survivors': 398, 'double': 109}
+C3ad 4 {'spaces': 404, 'survivors': 398, 'double': 109}
+D4 4 {'spaces': 3505, 'survivors': 3491, 'double': 450}
+D4ad 4 {'spaces': 1468, 'survivors': 1460, 'double': 102}
+F4 4 {'spaces': 3512, 'survivors': 3504, 'double': 1051}
+A4 4 {'spaces': 1179, 'survivors': 1171, 'double': 213}
+B4 4 {'spaces': 3478, 'survivors': 3466, 'double': 553}
+C4 4 {'spaces': 2783, 'survivors': 1958, 'double': 463}
+A1 5 {'spaces': 17, 'survivors': 7}
+A1ad 5 {'spaces': 8}
+A2 5 {'spaces': 52}
+A2ad 5 {'spaces': 52}
+B2 5 {'spaces': 157, 'survivors': 84, 'double': 23}
+B2ad 5 {'spaces': 67}
+G2 5 {'spaces': 136}
+A3 5 {'spaces': 515}
+A3ad 5 {'spaces': 269}
+B3 5 {'spaces': 1043}
+B3ad 5 {'spaces': 512}
+C3 5 {'spaces': 1043, 'survivors': 630, 'double': 141}
+C3ad 5 {'spaces': 404}
+D4 5 {'spaces': 6550}
+D4ad 5 {'spaces': 1468}
+A4 5 {'spaces': 1179}
+A1 6 {'spaces': 20, 'survivors': 8}
+A1ad 6 {'spaces': 11, 'survivors': 8}
+A2 6 {'spaces': 97, 'survivors': 88, 'double': 12}
+A2ad 6 {'spaces': 97, 'survivors': 88, 'double': 12}
+B2 6 {'spaces': 217, 'survivors': 118, 'double': 27}
+B2ad 6 {'spaces': 127, 'survivors': 118, 'double': 27}
+G2 6 {'spaces': 226, 'survivors': 217, 'double': 48}
+A3 6 {'spaces': 1133, 'survivors': 1106, 'double': 238}
+A3ad 6 {'spaces': 671, 'survivors': 653, 'double': 134}
+B3 6 {'spaces': 1898, 'survivors': 1871, 'double': 316}
+B3ad 6 {'spaces': 1151, 'survivors': 1133, 'double': 212}
+C3 6 {'spaces': 1682, 'survivors': 1025, 'double': 144}
+C3ad 6 {'spaces': 1043, 'survivors': 1025, 'double': 144}
+No failure of restriction in this sample.

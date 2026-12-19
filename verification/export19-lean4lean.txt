@@ -1,0 +1,14 @@
+[anonymous]:thmDecl CharTwo.AffineGroup.localAd_mul: lean4lean took 43181
+[anonymous]:thmDecl IntermediateField.algHomAdjoinIntegralEquiv_symm_apply_gen: lean4lean took 35958
+[anonymous]:thmDecl _private.CharTwo.DegreeTableE7.0.CharTwo.DegreeTable.checkRootsE7: lean4lean took 1732
+[anonymous]:thmDecl CharTwo.G2SL4.g2_brackets_match_psl4_bool: lean4lean took 4263
+[anonymous]:thmDecl _private.CharTwo.ExampleSpinE7Dim.0.CharTwo.Spin.e7Orbit56_closed: lean4lean took 1685
+[anonymous]:thmDecl _private.CharTwo.DegreeTableE8.0.CharTwo.DegreeTable.checkRootsE8: lean4lean took 4882
+[anonymous]:thmDecl CharTwo.Sp4.oppData_degree_comb: lean4lean took 27124
+[anonymous]:thmDecl _private.CharTwo.ExampleSpinE7Cubic.0.CharTwo.Spin.e7BFSWord_hits_all: lean4lean took 1848
+[anonymous]:defnDecl CharTwo.CentralDescentStatement.casesOn: lean4lean took 1016
+[anonymous]:thmDecl CharTwo.Sp4.oppData_height_comb: lean4lean took 26521
+[anonymous]:thmDecl CharTwo.BarFunctor.chartNaturality: lean4lean took 1151
+checked 82767 declarations
+
+exit 0

@@ -1,0 +1,97 @@
+=== EXCEPTIONAL TYPES ===
+E6:
+  cascade roots:   ['122321', '101111', '001110', '000100']
+  cascade coroots: ['122321', '101111', '001110', '000100']
+  d(omega_i):      (2, 2, 4, 6, 4, 2)
+E7:
+  cascade roots:   ['2234321', '0112221', '0000001', '0112100', '0000100', '0010000', '0100000']
+  cascade coroots: ['2234321', '0112221', '0000001', '0112100', '0000100', '0010000', '0100000']
+  d(omega_i):      (2, 5, 6, 8, 7, 4, 3)
+E8:
+  cascade roots:   ['23465432', '22343210', '01122210', '00000010', '01121000', '00001000', '00100000', '01000000']
+  cascade coroots: ['23465432', '22343210', '01122210', '00000010', '01121000', '00001000', '00100000', '01000000']
+  d(omega_i):      (4, 8, 10, 14, 12, 8, 6, 2)
+F4:
+  cascade roots:   ['2342', '0122', '0120', '0100']
+  cascade coroots: ['2321', '0111', '0110', '0100']
+  d(omega_i):      (2, 6, 4, 2)
+G2:
+  cascade roots:   ['32', '10']
+  cascade coroots: ['12', '10']
+  d(omega_i):      (2, 2)
+
+=== CLASSICAL TYPES ===
+A1: d(omega)=(1,)
+A2: d(omega)=(1, 1)
+A3: d(omega)=(1, 2, 1)
+A4: d(omega)=(1, 2, 2, 1)
+A5: d(omega)=(1, 2, 3, 2, 1)
+A6: d(omega)=(1, 2, 3, 3, 2, 1)
+B2: d(omega)=(2, 1)
+B3: d(omega)=(2, 2, 2)
+B4: d(omega)=(2, 2, 4, 2)
+B5: d(omega)=(2, 2, 4, 4, 3)
+B6: d(omega)=(2, 2, 4, 4, 6, 3)
+C2: d(omega)=(1, 2)
+C3: d(omega)=(1, 2, 3)
+C4: d(omega)=(1, 2, 3, 4)
+D4: d(omega)=(2, 2, 2, 2)
+D5: d(omega)=(2, 2, 4, 2, 2)
+D6: d(omega)=(2, 2, 4, 4, 3, 3)
+D7: d(omega)=(2, 2, 4, 4, 6, 3, 3)
+D8: d(omega)=(2, 2, 4, 4, 6, 6, 4, 4)
+=== TESTING PROPOSITION 11.8 ACROSS TYPES & PARABOLICS ===
+A2 J=(): OK (3 nonzero 2*lam weights in H^2, mult=2 count=0)
+A2 J=(0,): OK (4 nonzero 2*lam weights in H^2, mult=2 count=0)
+A3 J=(): OK (8 nonzero 2*lam weights in H^2, mult=2 count=0)
+A3 J=(0,): OK (10 nonzero 2*lam weights in H^2, mult=2 count=0)
+A3 J=(0, 2): OK (13 nonzero 2*lam weights in H^2, mult=2 count=0)
+A3 J=(0, 1): OK (12 nonzero 2*lam weights in H^2, mult=2 count=0)
+B2 J=(): OK (4 nonzero 2*lam weights in H^2, mult=2 count=1)
+B2 J=(0,): OK (5 nonzero 2*lam weights in H^2, mult=2 count=2)
+B2 J=(1,): OK (5 nonzero 2*lam weights in H^2, mult=2 count=1)
+B3 J=(): OK (12 nonzero 2*lam weights in H^2, mult=2 count=2)
+B3 J=(0, 1): OK (16 nonzero 2*lam weights in H^2, mult=2 count=3)
+B3 J=(1, 2): OK (17 nonzero 2*lam weights in H^2, mult=2 count=5)
+B4 J=(): OK (22 nonzero 2*lam weights in H^2, mult=2 count=3)
+C3 J=(): OK (9 nonzero 2*lam weights in H^2, mult=2 count=3)
+C3 J=(0, 1): OK (12 nonzero 2*lam weights in H^2, mult=2 count=3)
+C3 J=(1, 2): OK (13 nonzero 2*lam weights in H^2, mult=2 count=8)
+C4 J=(): OK (16 nonzero 2*lam weights in H^2, mult=2 count=6)
+D4 J=(): OK (21 nonzero 2*lam weights in H^2, mult=2 count=0)
+D4 J=(1,): OK (22 nonzero 2*lam weights in H^2, mult=2 count=0)
+D4 J=(0, 2, 3): OK (33 nonzero 2*lam weights in H^2, mult=2 count=0)
+F4 J=(): OK (24 nonzero 2*lam weights in H^2, mult=2 count=9)
+F4 J=(0, 1): OK (27 nonzero 2*lam weights in H^2, mult=2 count=11)
+F4 J=(2, 3): OK (27 nonzero 2*lam weights in H^2, mult=2 count=9)
+G2 J=(): OK (6 nonzero 2*lam weights in H^2, mult=2 count=2)
+G2 J=(0,): OK (7 nonzero 2*lam weights in H^2, mult=2 count=2)
+G2 J=(1,): OK (7 nonzero 2*lam weights in H^2, mult=2 count=3)
+
+=== SPECIFIC BOREL WEIGHT MULTIPLICITIES (lines 3427-3450) ===
+C3 (B^-): mult-2 lambdas = [(-1, 0, 1), (0, 1, 0), (1, -1, 1)]
+C4 (B^-): mult-2 lambdas = [(-1, 0, 1, 0), (-1, 1, -1, 1), (0, -1, 0, 1), (0, 1, 0, 0), (1, -1, 1, 0), (1, 0, -1, 1)]
+B3 (B^-): mult-2 lambdas = [(-1, 1, 0), (1, 0, 0)]
+  2*omega_1: mult = 2
+  2*omega_2: mult = 1
+  2*omega_3: mult = 1
+B4 (B^-): mult-2 lambdas = [(-1, 1, 0, 0), (0, -1, 1, 0), (1, 0, 0, 0)]
+  2*omega_1: mult = 2
+  2*omega_2: mult = 1
+  2*omega_3: mult = 0
+  2*omega_4: mult = 1
+D4 (B^-): mult-2 lambdas = []
+  2*omega_1: mult = 1
+  2*omega_2: mult = 1
+  2*omega_3: mult = 1
+  2*omega_4: mult = 1
+F4 (B^-): mult-2 lambdas = [(-1, 0, 1, 0), (-1, 1, -1, 1), (-1, 1, 0, -1), (0, 0, 0, 1), (0, 0, 1, -1), (0, 1, -1, 0), (1, -1, 1, 0), (1, 0, -1, 1), (1, 0, 0, -1)]
+  2*omega_4 (highest short root): mult = 2
+G2 (B^-): mult-2 lambdas = [(-1, 1), (1, 0)]
+  2*omega_1 (highest short root): mult = 2
+
+=== CHECKING EXAMPLE 11.9 (E7 56 CUBICS & 45 TRIPLES) ===
+E7 total positive roots: 63, with c_7=1: 27 (63 - 36 = 27)
+2*omega_7 in alpha-coords: (2, 3, 4, 6, 5, 4, 3)
+Number of triples summing to 2*omega_7: 45
+Triples containing highest root theta: 5

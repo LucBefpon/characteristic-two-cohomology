@@ -1,0 +1,18 @@
+D4 2w1 : positive roots at w1=0, pairs=3, rank in degree two=2, dimension=1
+D4 2w3 : positive roots at w3=0, pairs=3, rank in degree two=2, dimension=1
+D4 2w4 : positive roots at w4=0, pairs=3, rank in degree two=2, dimension=1
+B3 2w3 : positive roots at w3=0, pairs=3, rank in degree two=2, dimension=1
+G2 2w1 : positive roots at w1=1, pairs=3, rank in degree two=1, dimension=2
+B4 2w4 : positive roots at w4=0, pairs=3, rank in degree two=2, dimension=1
+F4 2w4 : positive roots at w4=1, pairs=4, rank in degree two=2, dimension=2
+C3 2w2 : positive roots at w2=1, pairs=2, rank in degree two=0, dimension=2
+C4 2w2 : positive roots at w2=1, pairs=2, rank in degree two=0, dimension=2
+C5 2w2 : positive roots at w2=1, pairs=2, rank in degree two=0, dimension=2
+C6 2w2 : positive roots at w2=1, pairs=2, rank in degree two=0, dimension=2
+C7 2w2 : positive roots at w2=1, pairs=2, rank in degree two=0, dimension=2
+C8 2w2 : positive roots at w2=1, pairs=2, rank in degree two=0, dimension=2
+C9 2w2 : positive roots at w2=1, pairs=2, rank in degree two=0, dimension=2
+C10 2w2 : positive roots at w2=1, pairs=2, rank in degree two=0, dimension=2
+C11 2w2 : positive roots at w2=1, pairs=2, rank in degree two=0, dimension=2
+C12 2w2 : positive roots at w2=1, pairs=2, rank in degree two=0, dimension=2
+17 weight spaces tested, all passed.

@@ -1,0 +1,399 @@
+[
+  {
+    "type": "A2",
+    "dimensions": [
+      1,
+      8,
+      27,
+      64,
+      125
+    ],
+    "generator_models": [
+      [
+        "adjoint",
+        [
+          1,
+          1
+        ],
+        8
+      ]
+    ],
+    "degrees": [
+      2
+    ],
+    "diagonal_Tor": [
+      1,
+      8,
+      37,
+      144,
+      540
+    ],
+    "tests": [
+      {
+        "total_multiplicity": 3,
+        "symmetric_positions": 120,
+        "quadratic_quotient": 64,
+        "dominant_blocks": 8,
+        "actual_columns": 150,
+        "columns_with_Weyl_multiplicity": 512,
+        "bar_top_kernel": 144,
+        "bar_top_rank": 368
+      },
+      {
+        "total_multiplicity": 4,
+        "symmetric_positions": 330,
+        "quadratic_quotient": 125,
+        "dominant_blocks": 13,
+        "actual_columns": 1121,
+        "columns_with_Weyl_multiplicity": 4096,
+        "bar_top_kernel": 540,
+        "bar_top_rank": 3556
+      }
+    ]
+  },
+  {
+    "type": "A3",
+    "dimensions": [
+      1,
+      21,
+      168,
+      825,
+      3003
+    ],
+    "generator_models": [
+      [
+        "adjoint",
+        [
+          1,
+          0,
+          1
+        ],
+        15
+      ],
+      [
+        "minuscule",
+        [
+          0,
+          1,
+          0
+        ],
+        6
+      ]
+    ],
+    "degrees": [
+      2,
+      2
+    ],
+    "diagonal_Tor": [
+      1,
+      21,
+      273,
+      3030,
+      32088
+    ],
+    "tests": [
+      {
+        "total_multiplicity": 3,
+        "symmetric_positions": 1771,
+        "quadratic_quotient": 825,
+        "dominant_blocks": 34,
+        "actual_columns": 1292,
+        "columns_with_Weyl_multiplicity": 9261,
+        "bar_top_kernel": 3030,
+        "bar_top_rank": 6231
+      },
+      {
+        "total_multiplicity": 4,
+        "symmetric_positions": 10626,
+        "quadratic_quotient": 3003,
+        "dominant_blocks": 76,
+        "actual_columns": 23733,
+        "columns_with_Weyl_multiplicity": 194481,
+        "bar_top_kernel": 32088,
+        "bar_top_rank": 162393
+      }
+    ]
+  },
+  {
+    "type": "B2",
+    "dimensions": [
+      1,
+      9,
+      40,
+      125,
+      315
+    ],
+    "generator_models": [
+      [
+        "short",
+        [
+          1,
+          0
+        ],
+        5
+      ],
+      [
+        "minuscule",
+        [
+          0,
+          1
+        ],
+        4
+      ]
+    ],
+    "degrees": [
+      2,
+      1
+    ],
+    "diagonal_Tor": [
+      1,
+      9,
+      41,
+      134,
+      376
+    ],
+    "tests": [
+      {
+        "total_multiplicity": 3,
+        "symmetric_positions": 165,
+        "quadratic_quotient": 125,
+        "dominant_blocks": 18,
+        "actual_columns": 192,
+        "columns_with_Weyl_multiplicity": 729,
+        "bar_top_kernel": 134,
+        "bar_top_rank": 595
+      },
+      {
+        "total_multiplicity": 4,
+        "symmetric_positions": 495,
+        "quadratic_quotient": 315,
+        "dominant_blocks": 34,
+        "actual_columns": 1617,
+        "columns_with_Weyl_multiplicity": 6561,
+        "bar_top_kernel": 376,
+        "bar_top_rank": 6185
+      }
+    ]
+  },
+  {
+    "type": "B3",
+    "dimensions": [
+      1,
+      36,
+      495,
+      4004,
+      22932
+    ],
+    "generator_models": [
+      [
+        "short",
+        [
+          1,
+          0,
+          0
+        ],
+        7
+      ],
+      [
+        "adjoint",
+        [
+          0,
+          1,
+          0
+        ],
+        21
+      ],
+      [
+        "minuscule",
+        [
+          0,
+          0,
+          1
+        ],
+        8
+      ]
+    ],
+    "degrees": [
+      2,
+      2,
+      2
+    ],
+    "diagonal_Tor": [
+      1,
+      36,
+      801,
+      15020,
+      265437
+    ],
+    "tests": [
+      {
+        "total_multiplicity": 3,
+        "symmetric_positions": 8436,
+        "quadratic_quotient": 4004,
+        "dominant_blocks": 84,
+        "actual_columns": 4904,
+        "columns_with_Weyl_multiplicity": 46656,
+        "bar_top_kernel": 15020,
+        "bar_top_rank": 31636
+      },
+      {
+        "total_multiplicity": 4,
+        "symmetric_positions": 82251,
+        "quadratic_quotient": 22932,
+        "dominant_blocks": 215,
+        "actual_columns": 147350,
+        "columns_with_Weyl_multiplicity": 1679616,
+        "bar_top_kernel": 265437,
+        "bar_top_rank": 1414179
+      }
+    ]
+  },
+  {
+    "type": "D4",
+    "dimensions": [
+      1,
+      52,
+      1053,
+      12376,
+      100776
+    ],
+    "generator_models": [
+      [
+        "minuscule",
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        8
+      ],
+      [
+        "adjoint",
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        28
+      ],
+      [
+        "minuscule",
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        8
+      ],
+      [
+        "minuscule",
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        8
+      ]
+    ],
+    "degrees": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "diagonal_Tor": [
+      1,
+      52,
+      1651,
+      43472,
+      1064817
+    ],
+    "tests": [
+      {
+        "total_multiplicity": 3,
+        "symmetric_positions": 24804,
+        "quadratic_quotient": 12376,
+        "dominant_blocks": 126,
+        "actual_columns": 7964,
+        "columns_with_Weyl_multiplicity": 140608,
+        "bar_top_kernel": 43472,
+        "bar_top_rank": 97136
+      },
+      {
+        "total_multiplicity": 4,
+        "symmetric_positions": 341055,
+        "quadratic_quotient": 100776,
+        "dominant_blocks": 422,
+        "actual_columns": 325276,
+        "columns_with_Weyl_multiplicity": 7311616,
+        "bar_top_kernel": 1064817,
+        "bar_top_rank": 6246799
+      }
+    ]
+  },
+  {
+    "type": "G2",
+    "dimensions": [
+      1,
+      21,
+      168,
+      825,
+      3003
+    ],
+    "generator_models": [
+      [
+        "short",
+        [
+          1,
+          0
+        ],
+        7
+      ],
+      [
+        "adjoint",
+        [
+          0,
+          1
+        ],
+        14
+      ]
+    ],
+    "degrees": [
+      2,
+      2
+    ],
+    "diagonal_Tor": [
+      1,
+      21,
+      273,
+      3030,
+      32088
+    ],
+    "tests": [
+      {
+        "total_multiplicity": 3,
+        "symmetric_positions": 1771,
+        "quadratic_quotient": 825,
+        "dominant_blocks": 36,
+        "actual_columns": 1836,
+        "columns_with_Weyl_multiplicity": 9261,
+        "bar_top_kernel": 3030,
+        "bar_top_rank": 6231
+      },
+      {
+        "total_multiplicity": 4,
+        "symmetric_positions": 10626,
+        "quadratic_quotient": 3003,
+        "dominant_blocks": 69,
+        "actual_columns": 35226,
+        "columns_with_Weyl_multiplicity": 194481,
+        "bar_top_kernel": 32088,
+        "bar_top_rank": 162393
+      }
+    ]
+  }
+]

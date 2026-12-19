@@ -1,0 +1,10 @@
+B3: labels=5 middle-root incidences=4 tests=8 violations=0
+B4: labels=7 middle-root incidences=8 tests=20 violations=0
+B5: labels=8 middle-root incidences=12 tests=40 violations=0
+C3: labels=5 middle-root incidences=2 tests=4 violations=0
+C4: labels=7 middle-root incidences=6 tests=12 violations=0
+C5: labels=8 middle-root incidences=6 tests=18 violations=0
+F4: labels=5 middle-root incidences=6 tests=12 violations=0
+G2: labels=3 middle-root incidences=0 tests=0 violations=0
+D5: labels=5 middle-root incidences=0 tests=0 violations=0
+A5: labels=4 middle-root incidences=0 tests=0 violations=0

@@ -1,0 +1,3 @@
+replaying CharTwo with --fresh
+
+exit 0

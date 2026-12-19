@@ -1,0 +1,264 @@
+== A1 (sc)  N=1  opposition orbits=[[1]]
+  J=[]: p=1 r=1 a=0 |Om|=0 dim=2 D(J)=2 rkD=1 f=1  LABEL
+  J=[1]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 2; dims = [0, 2]
+== A2 (sc)  N=3  opposition orbits=[[1, 2]]
+  J=[]: p=3 r=1 a=1 |Om|=0 dim=4 D(J)=4 rkD=4 f=0  LABEL
+  J=[1, 2]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 2; dims = [0, 4]
+== A3 (sc)  N=6  opposition orbits=[[1, 3], [2]]
+  J=[]: p=6 r=2 a=1 |Om|=0 dim=8 D(J)=8 rkD=7 f=1  LABEL
+  J=[2]: p=5 r=1 a=1 |Om|=0 dim=6 D(J)=6 rkD=6 f=0  LABEL
+  J=[1, 2, 3]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 3; dims = [0, 6, 8]
+== A4 (sc)  N=10  opposition orbits=[[1, 4], [2, 3]]
+  J=[]: p=10 r=2 a=2 |Om|=0 dim=12 D(J)=12 rkD=12 f=0  LABEL
+  J=[2, 3]: p=7 r=1 a=1 |Om|=0 dim=8 D(J)=8 rkD=8 f=0  LABEL
+  J=[1, 2, 3, 4]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 3; dims = [0, 8, 12]
+== A5 (sc)  N=15  opposition orbits=[[1, 5], [2, 4], [3]]
+  J=[]: p=15 r=3 a=2 |Om|=0 dim=18 D(J)=18 rkD=17 f=1  LABEL
+  J=[3]: p=14 r=2 a=2 |Om|=0 dim=16 D(J)=16 rkD=16 f=0  LABEL
+  J=[2, 3, 4]: p=9 r=1 a=1 |Om|=0 dim=10 D(J)=10 rkD=10 f=0  LABEL
+  J=[1, 2, 3, 4, 5]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 4; dims = [0, 10, 16, 18]
+== C2 (sc)  N=4  opposition orbits=[[1], [2]]
+  J=[]: p=4 r=2 a=0 |Om|=0 dim=6 D(J)=6 rkD=4 f=2  LABEL
+  J=[2]: p=3 r=1 a=0 |Om|=0 dim=4 D(J)=4 rkD=3 f=1  LABEL
+  J=[1]: p=3 r=1 a=1 |Om|=0 dim=4 D(J)=4 rkD=4 f=0  LABEL
+  J=[1, 2]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 4; dims = [0, 4, 4, 6]
+== C3 (sc)  N=9  opposition orbits=[[1], [2], [3]]
+  J=[]: p=9 r=3 a=0 |Om|=0 dim=12 D(J)=12 rkD=9 f=3  LABEL
+  J=[3]: p=8 r=2 a=0 |Om|=0 dim=10 D(J)=10 rkD=8 f=2  LABEL
+  J=[2]: p=8 r=2 a=1 |Om|=2 dim=12 D(J)=10 rkD=9 f=3  not a label -> face J\Omega = []
+  J=[2, 3]: p=5 r=1 a=0 |Om|=0 dim=6 D(J)=6 rkD=5 f=1  LABEL
+  J=[1]: p=8 r=2 a=1 |Om|=2 dim=12 D(J)=10 rkD=9 f=3  not a label -> face J\Omega = []
+  J=[1, 3]: p=7 r=1 a=1 |Om|=0 dim=8 D(J)=8 rkD=8 f=0  LABEL
+  J=[1, 2, 3]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 5; dims = [0, 6, 8, 10, 12]
+== C4 (sc)  N=16  opposition orbits=[[1], [2], [3], [4]]
+  J=[]: p=16 r=4 a=0 |Om|=0 dim=20 D(J)=20 rkD=16 f=4  LABEL
+  J=[4]: p=15 r=3 a=0 |Om|=0 dim=18 D(J)=18 rkD=15 f=3  LABEL
+  J=[3]: p=15 r=3 a=1 |Om|=2 dim=20 D(J)=18 rkD=16 f=4  not a label -> face J\Omega = []
+  J=[3, 4]: p=12 r=2 a=0 |Om|=0 dim=14 D(J)=14 rkD=12 f=2  LABEL
+  J=[2]: p=15 r=3 a=1 |Om|=2 dim=20 D(J)=18 rkD=16 f=4  not a label -> face J\Omega = []
+  J=[2, 4]: p=14 r=2 a=1 |Om|=2 dim=18 D(J)=16 rkD=15 f=3  not a label -> face J\Omega = [4]
+  J=[2, 3, 4]: p=7 r=1 a=0 |Om|=0 dim=8 D(J)=8 rkD=7 f=1  LABEL
+  J=[1]: p=15 r=3 a=1 |Om|=2 dim=20 D(J)=18 rkD=16 f=4  not a label -> face J\Omega = []
+  J=[1, 4]: p=14 r=2 a=1 |Om|=2 dim=18 D(J)=16 rkD=15 f=3  not a label -> face J\Omega = [4]
+  J=[1, 3]: p=14 r=2 a=2 |Om|=0 dim=16 D(J)=16 rkD=16 f=0  LABEL
+  J=[1, 3, 4]: p=11 r=1 a=1 |Om|=0 dim=12 D(J)=12 rkD=12 f=0  LABEL
+  J=[1, 2, 3, 4]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 7; dims = [0, 8, 12, 14, 16, 18, 20]
+== B3 (sc)  N=9  opposition orbits=[[1], [2], [3]]
+  J=[]: p=9 r=3 a=0 |Om|=0 dim=12 D(J)=12 rkD=9 f=3  LABEL
+  J=[3]: p=8 r=2 a=1 |Om|=0 dim=10 D(J)=10 rkD=9 f=1  LABEL
+  J=[2]: p=8 r=2 a=1 |Om|=2 dim=12 D(J)=10 rkD=9 f=3  not a label -> face J\Omega = []
+  J=[2, 3]: p=5 r=1 a=1 |Om|=0 dim=6 D(J)=6 rkD=6 f=0  LABEL
+  J=[1]: p=8 r=2 a=1 |Om|=2 dim=12 D(J)=10 rkD=9 f=3  not a label -> face J\Omega = []
+  J=[1, 3]: p=7 r=1 a=1 |Om|=0 dim=8 D(J)=8 rkD=8 f=0  LABEL
+  J=[1, 2, 3]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 5; dims = [0, 6, 8, 10, 12]
+== B4 (sc)  N=16  opposition orbits=[[1], [2], [3], [4]]
+  J=[]: p=16 r=4 a=0 |Om|=0 dim=20 D(J)=20 rkD=16 f=4  LABEL
+  J=[4]: p=15 r=3 a=1 |Om|=0 dim=18 D(J)=18 rkD=16 f=2  LABEL
+  J=[3]: p=15 r=3 a=1 |Om|=2 dim=20 D(J)=18 rkD=16 f=4  not a label -> face J\Omega = []
+  J=[3, 4]: p=12 r=2 a=1 |Om|=0 dim=14 D(J)=14 rkD=13 f=1  LABEL
+  J=[2]: p=15 r=3 a=1 |Om|=2 dim=20 D(J)=18 rkD=16 f=4  not a label -> face J\Omega = []
+  J=[2, 4]: p=14 r=2 a=2 |Om|=2 dim=18 D(J)=16 rkD=16 f=2  not a label -> face J\Omega = [4]
+  J=[2, 3, 4]: p=7 r=1 a=1 |Om|=0 dim=8 D(J)=8 rkD=8 f=0  LABEL
+  J=[1]: p=15 r=3 a=1 |Om|=2 dim=20 D(J)=18 rkD=16 f=4  not a label -> face J\Omega = []
+  J=[1, 4]: p=14 r=2 a=2 |Om|=2 dim=18 D(J)=16 rkD=16 f=2  not a label -> face J\Omega = [4]
+  J=[1, 3]: p=14 r=2 a=1 |Om|=0 dim=16 D(J)=16 rkD=15 f=1  LABEL
+  J=[1, 3, 4]: p=11 r=1 a=1 |Om|=0 dim=12 D(J)=12 rkD=12 f=0  LABEL
+  J=[1, 2, 3, 4]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 7; dims = [0, 8, 12, 14, 16, 18, 20]
+== D4 (sc)  N=12  opposition orbits=[[1], [2], [3], [4]]
+  J=[]: p=12 r=4 a=0 |Om|=0 dim=16 D(J)=16 rkD=12 f=4  LABEL
+  J=[4]: p=11 r=3 a=1 |Om|=2 dim=16 D(J)=14 rkD=12 f=4  not a label -> face J\Omega = []
+  J=[3]: p=11 r=3 a=1 |Om|=2 dim=16 D(J)=14 rkD=12 f=4  not a label -> face J\Omega = []
+  J=[3, 4]: p=10 r=2 a=1 |Om|=0 dim=12 D(J)=12 rkD=11 f=1  LABEL
+  J=[2]: p=11 r=3 a=1 |Om|=2 dim=16 D(J)=14 rkD=12 f=4  not a label -> face J\Omega = []
+  J=[1]: p=11 r=3 a=1 |Om|=2 dim=16 D(J)=14 rkD=12 f=4  not a label -> face J\Omega = []
+  J=[1, 4]: p=10 r=2 a=1 |Om|=0 dim=12 D(J)=12 rkD=11 f=1  LABEL
+  J=[1, 3]: p=10 r=2 a=1 |Om|=0 dim=12 D(J)=12 rkD=11 f=1  LABEL
+  J=[1, 3, 4]: p=9 r=1 a=1 |Om|=0 dim=10 D(J)=10 rkD=10 f=0  LABEL
+  J=[1, 2, 3, 4]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 6; dims = [0, 10, 12, 12, 12, 16]
+== D5 (sc)  N=20  opposition orbits=[[1], [2], [3], [4, 5]]
+  J=[]: p=20 r=4 a=1 |Om|=0 dim=24 D(J)=24 rkD=21 f=3  LABEL
+  J=[3]: p=19 r=3 a=2 |Om|=2 dim=24 D(J)=22 rkD=21 f=3  not a label -> face J\Omega = []
+  J=[3, 4, 5]: p=14 r=2 a=1 |Om|=0 dim=16 D(J)=16 rkD=15 f=1  LABEL
+  J=[2]: p=19 r=3 a=2 |Om|=2 dim=24 D(J)=22 rkD=21 f=3  not a label -> face J\Omega = []
+  J=[1]: p=19 r=3 a=2 |Om|=2 dim=24 D(J)=22 rkD=21 f=3  not a label -> face J\Omega = []
+  J=[1, 3]: p=18 r=2 a=2 |Om|=0 dim=20 D(J)=20 rkD=20 f=0  LABEL
+  J=[1, 3, 4, 5]: p=13 r=1 a=1 |Om|=0 dim=14 D(J)=14 rkD=14 f=0  LABEL
+  J=[1, 2, 3, 4, 5]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 5; dims = [0, 14, 16, 20, 24]
+== G2 (sc)  N=6  opposition orbits=[[1], [2]]
+  J=[]: p=6 r=2 a=0 |Om|=0 dim=8 D(J)=8 rkD=6 f=2  LABEL
+  J=[2]: p=5 r=1 a=1 |Om|=2 dim=8 D(J)=6 rkD=6 f=2  not a label -> face J\Omega = []
+  J=[1]: p=5 r=1 a=1 |Om|=0 dim=6 D(J)=6 rkD=6 f=0  LABEL
+  J=[1, 2]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 3; dims = [0, 6, 8]
+== F4 (sc)  N=24  opposition orbits=[[1], [2], [3], [4]]
+  J=[]: p=24 r=4 a=0 |Om|=0 dim=28 D(J)=28 rkD=24 f=4  LABEL
+  J=[4]: p=23 r=3 a=1 |Om|=2 dim=28 D(J)=26 rkD=24 f=4  not a label -> face J\Omega = []
+  J=[3]: p=23 r=3 a=1 |Om|=2 dim=28 D(J)=26 rkD=24 f=4  not a label -> face J\Omega = []
+  J=[2]: p=23 r=3 a=1 |Om|=2 dim=28 D(J)=26 rkD=24 f=4  not a label -> face J\Omega = []
+  J=[2, 4]: p=22 r=2 a=2 |Om|=4 dim=28 D(J)=24 rkD=24 f=4  not a label -> face J\Omega = []
+  J=[2, 3]: p=20 r=2 a=1 |Om|=0 dim=22 D(J)=22 rkD=21 f=1  LABEL
+  J=[2, 3, 4]: p=15 r=1 a=1 |Om|=0 dim=16 D(J)=16 rkD=16 f=0  LABEL
+  J=[1]: p=23 r=3 a=1 |Om|=2 dim=28 D(J)=26 rkD=24 f=4  not a label -> face J\Omega = []
+  J=[1, 4]: p=22 r=2 a=2 |Om|=4 dim=28 D(J)=24 rkD=24 f=4  not a label -> face J\Omega = []
+  J=[1, 3]: p=22 r=2 a=2 |Om|=4 dim=28 D(J)=24 rkD=24 f=4  not a label -> face J\Omega = []
+  J=[1, 2, 3]: p=15 r=1 a=1 |Om|=0 dim=16 D(J)=16 rkD=16 f=0  LABEL
+  J=[1, 2, 3, 4]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 5; dims = [0, 16, 16, 22, 28]
+== E6 (sc)  N=36  opposition orbits=[[1, 6], [2], [3, 5], [4]]
+  J=[]: p=36 r=4 a=2 |Om|=0 dim=40 D(J)=40 rkD=38 f=2  LABEL
+  J=[4]: p=35 r=3 a=3 |Om|=2 dim=40 D(J)=38 rkD=38 f=2  not a label -> face J\Omega = []
+  J=[3, 4, 5]: p=30 r=2 a=2 |Om|=0 dim=32 D(J)=32 rkD=32 f=0  LABEL
+  J=[2]: p=35 r=3 a=3 |Om|=2 dim=40 D(J)=38 rkD=38 f=2  not a label -> face J\Omega = []
+  J=[1, 3, 4, 5, 6]: p=21 r=1 a=1 |Om|=0 dim=22 D(J)=22 rkD=22 f=0  LABEL
+  J=[1, 2, 3, 4, 5, 6]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 4; dims = [0, 22, 32, 40]
+== E7 (sc)  N=63  opposition orbits=[[1], [2], [3], [4], [5], [6], [7]]
+  J=[]: p=63 r=7 a=0 |Om|=0 dim=70 D(J)=70 rkD=63 f=7  LABEL
+  J=[7]: p=62 r=6 a=1 |Om|=2 dim=70 D(J)=68 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[6]: p=62 r=6 a=1 |Om|=2 dim=70 D(J)=68 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[5]: p=62 r=6 a=1 |Om|=2 dim=70 D(J)=68 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[5, 7]: p=61 r=5 a=2 |Om|=4 dim=70 D(J)=66 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[4]: p=62 r=6 a=1 |Om|=2 dim=70 D(J)=68 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[4, 7]: p=61 r=5 a=2 |Om|=4 dim=70 D(J)=66 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[4, 6]: p=61 r=5 a=2 |Om|=4 dim=70 D(J)=66 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[3]: p=62 r=6 a=1 |Om|=2 dim=70 D(J)=68 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[3, 7]: p=61 r=5 a=2 |Om|=4 dim=70 D(J)=66 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[3, 6]: p=61 r=5 a=2 |Om|=4 dim=70 D(J)=66 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[3, 5]: p=61 r=5 a=2 |Om|=4 dim=70 D(J)=66 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[3, 5, 7]: p=60 r=4 a=3 |Om|=6 dim=70 D(J)=64 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[2]: p=62 r=6 a=1 |Om|=2 dim=70 D(J)=68 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[2, 7]: p=61 r=5 a=2 |Om|=4 dim=70 D(J)=66 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[2, 6]: p=61 r=5 a=2 |Om|=4 dim=70 D(J)=66 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[2, 5]: p=61 r=5 a=2 |Om|=4 dim=70 D(J)=66 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[2, 5, 7]: p=60 r=4 a=2 |Om|=0 dim=64 D(J)=64 rkD=62 f=2  LABEL
+  J=[2, 3]: p=61 r=5 a=2 |Om|=4 dim=70 D(J)=66 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[2, 3, 7]: p=60 r=4 a=3 |Om|=6 dim=70 D(J)=64 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[2, 3, 6]: p=60 r=4 a=3 |Om|=6 dim=70 D(J)=64 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[2, 3, 5]: p=60 r=4 a=3 |Om|=6 dim=70 D(J)=64 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[2, 3, 5, 7]: p=59 r=3 a=3 |Om|=2 dim=64 D(J)=62 rkD=62 f=2  not a label -> face J\Omega = [2, 5, 7]
+  J=[2, 3, 4, 5]: p=51 r=3 a=2 |Om|=0 dim=54 D(J)=54 rkD=53 f=1  LABEL
+  J=[2, 3, 4, 5, 7]: p=50 r=2 a=2 |Om|=0 dim=52 D(J)=52 rkD=52 f=0  LABEL
+  J=[2, 3, 4, 5, 6, 7]: p=33 r=1 a=1 |Om|=0 dim=34 D(J)=34 rkD=34 f=0  LABEL
+  J=[1]: p=62 r=6 a=1 |Om|=2 dim=70 D(J)=68 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[1, 7]: p=61 r=5 a=2 |Om|=4 dim=70 D(J)=66 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[1, 6]: p=61 r=5 a=2 |Om|=4 dim=70 D(J)=66 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[1, 5]: p=61 r=5 a=2 |Om|=4 dim=70 D(J)=66 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[1, 5, 7]: p=60 r=4 a=3 |Om|=6 dim=70 D(J)=64 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[1, 4]: p=61 r=5 a=2 |Om|=4 dim=70 D(J)=66 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[1, 4, 7]: p=60 r=4 a=3 |Om|=6 dim=70 D(J)=64 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[1, 4, 6]: p=60 r=4 a=3 |Om|=6 dim=70 D(J)=64 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[1, 2]: p=61 r=5 a=2 |Om|=4 dim=70 D(J)=66 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[1, 2, 7]: p=60 r=4 a=3 |Om|=6 dim=70 D(J)=64 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[1, 2, 6]: p=60 r=4 a=3 |Om|=6 dim=70 D(J)=64 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[1, 2, 5]: p=60 r=4 a=3 |Om|=6 dim=70 D(J)=64 rkD=63 f=7  not a label -> face J\Omega = []
+  J=[1, 2, 5, 7]: p=59 r=3 a=3 |Om|=2 dim=64 D(J)=62 rkD=62 f=2  not a label -> face J\Omega = [2, 5, 7]
+  J=[1, 2, 3, 4, 5, 6, 7]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 6; dims = [0, 34, 52, 54, 64, 70]
+== E8 (sc)  N=120  opposition orbits=[[1], [2], [3], [4], [5], [6], [7], [8]]
+  J=[]: p=120 r=8 a=0 |Om|=0 dim=128 D(J)=128 rkD=120 f=8  LABEL
+  J=[8]: p=119 r=7 a=1 |Om|=2 dim=128 D(J)=126 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[7]: p=119 r=7 a=1 |Om|=2 dim=128 D(J)=126 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[6]: p=119 r=7 a=1 |Om|=2 dim=128 D(J)=126 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[6, 8]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[5]: p=119 r=7 a=1 |Om|=2 dim=128 D(J)=126 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[5, 8]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[5, 7]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[4]: p=119 r=7 a=1 |Om|=2 dim=128 D(J)=126 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[4, 8]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[4, 7]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[4, 6]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[4, 6, 8]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[3]: p=119 r=7 a=1 |Om|=2 dim=128 D(J)=126 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[3, 8]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[3, 7]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[3, 6]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[3, 6, 8]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[3, 5]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[3, 5, 8]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[3, 5, 7]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[2]: p=119 r=7 a=1 |Om|=2 dim=128 D(J)=126 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[2, 8]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[2, 7]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[2, 6]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[2, 6, 8]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[2, 5]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[2, 5, 8]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[2, 5, 7]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[2, 3]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[2, 3, 8]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[2, 3, 7]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[2, 3, 6]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[2, 3, 6, 8]: p=116 r=4 a=4 |Om|=8 dim=128 D(J)=120 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[2, 3, 5]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[2, 3, 5, 8]: p=116 r=4 a=4 |Om|=8 dim=128 D(J)=120 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[2, 3, 5, 7]: p=116 r=4 a=4 |Om|=8 dim=128 D(J)=120 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[2, 3, 4, 5]: p=108 r=4 a=2 |Om|=0 dim=112 D(J)=112 rkD=110 f=2  LABEL
+  J=[2, 3, 4, 5, 8]: p=107 r=3 a=3 |Om|=2 dim=112 D(J)=110 rkD=110 f=2  not a label -> face J\Omega = [2, 3, 4, 5]
+  J=[2, 3, 4, 5, 7]: p=107 r=3 a=3 |Om|=2 dim=112 D(J)=110 rkD=110 f=2  not a label -> face J\Omega = [2, 3, 4, 5]
+  J=[2, 3, 4, 5, 6, 7]: p=90 r=2 a=2 |Om|=0 dim=92 D(J)=92 rkD=92 f=0  LABEL
+  J=[1]: p=119 r=7 a=1 |Om|=2 dim=128 D(J)=126 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 8]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 7]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 6]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 6, 8]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 5]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 5, 8]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 5, 7]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 4]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 4, 8]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 4, 7]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 4, 6]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 4, 6, 8]: p=116 r=4 a=4 |Om|=8 dim=128 D(J)=120 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 2]: p=118 r=6 a=2 |Om|=4 dim=128 D(J)=124 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 2, 8]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 2, 7]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 2, 6]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 2, 6, 8]: p=116 r=4 a=4 |Om|=8 dim=128 D(J)=120 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 2, 5]: p=117 r=5 a=3 |Om|=6 dim=128 D(J)=122 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 2, 5, 8]: p=116 r=4 a=4 |Om|=8 dim=128 D(J)=120 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 2, 5, 7]: p=116 r=4 a=4 |Om|=8 dim=128 D(J)=120 rkD=120 f=8  not a label -> face J\Omega = []
+  J=[1, 2, 3, 4, 5, 6, 7]: p=57 r=1 a=1 |Om|=0 dim=58 D(J)=58 rkD=58 f=0  LABEL
+  J=[1, 2, 3, 4, 5, 6, 7, 8]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 5; dims = [0, 58, 92, 112, 128]
+== A1 (ad)  N=1  opposition orbits=[[1]]
+  J=[]: p=1 r=1 a=0 |Om|=0 dim=2 D(J)=2 rkD=1 f=1  LABEL
+  J=[1]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 2; dims = [0, 2]
+== A3 (ad)  N=6  opposition orbits=[[1, 3], [2]]
+  J=[]: p=6 r=2 a=1 |Om|=0 dim=8 D(J)=8 rkD=7 f=1  LABEL
+  J=[2]: p=5 r=1 a=1 |Om|=0 dim=6 D(J)=6 rkD=6 f=0  LABEL
+  J=[1, 2, 3]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 3; dims = [0, 6, 8]
+== C2 (ad)  N=4  opposition orbits=[[1], [2]]
+  J=[]: p=4 r=2 a=0 |Om|=0 dim=6 D(J)=6 rkD=4 f=2  LABEL
+  J=[2]: p=3 r=1 a=1 |Om|=0 dim=4 D(J)=4 rkD=4 f=0  LABEL
+  J=[1]: p=3 r=1 a=0 |Om|=0 dim=4 D(J)=4 rkD=3 f=1  LABEL
+  J=[1, 2]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 4; dims = [0, 4, 4, 6]
+== C3 (ad)  N=9  opposition orbits=[[1], [2], [3]]
+  J=[]: p=9 r=3 a=0 |Om|=0 dim=12 D(J)=12 rkD=9 f=3  LABEL
+  J=[3]: p=8 r=2 a=1 |Om|=0 dim=10 D(J)=10 rkD=9 f=1  LABEL
+  J=[2]: p=8 r=2 a=1 |Om|=2 dim=12 D(J)=10 rkD=9 f=3  not a label -> face J\Omega = []
+  J=[2, 3]: p=5 r=1 a=1 |Om|=0 dim=6 D(J)=6 rkD=6 f=0  LABEL
+  J=[1]: p=8 r=2 a=1 |Om|=2 dim=12 D(J)=10 rkD=9 f=3  not a label -> face J\Omega = []
+  J=[1, 3]: p=7 r=1 a=1 |Om|=0 dim=8 D(J)=8 rkD=8 f=0  LABEL
+  J=[1, 2, 3]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 5; dims = [0, 6, 8, 10, 12]
+== G2 (ad)  N=6  opposition orbits=[[1], [2]]
+  J=[]: p=6 r=2 a=0 |Om|=0 dim=8 D(J)=8 rkD=6 f=2  LABEL
+  J=[2]: p=5 r=1 a=1 |Om|=2 dim=8 D(J)=6 rkD=6 f=2  not a label -> face J\Omega = []
+  J=[1]: p=5 r=1 a=1 |Om|=0 dim=6 D(J)=6 rkD=6 f=0  LABEL
+  J=[1, 2]: p=0 r=0 a=0 |Om|=0 dim=0 D(J)=0 rkD=0 f=0  LABEL
+  #labels (orbits incl. trivial) = 3; dims = [0, 6, 8]

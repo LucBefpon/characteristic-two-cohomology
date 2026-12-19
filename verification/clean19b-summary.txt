@@ -1,0 +1,46 @@
+[0.0s] Snapshot integrated19, 1985 project files, 3 compiler jobs, two threads each
+[0.0s] SHA256 5e622f2042cb91d06a27bca23aba99acbc9893faeb30502ca8fb9494604e3276  integrated19-sources.zip
+[0.0s] SHA256 87665cd4d94588473fb63e522d21b7ae5a642e7b65c8f3d6761ebbc772a94284  integrated19-sources.sha256
+[0.0s] SHA256 17c895f10709ba295816eb07f5f7e1b4a2279d72dcd68896465219b2653efda6  integrated19-imports.tsv
+[0.0s] SHA256 294357a57297f6c0c58a067508c505e5b48a884ff9507157c1c38ee9b0184b99  integrated19-support.sha256
+[0.0s] SHA256 685b5e0d5e2404d07bb506116b8683692306fee86f5610032e19325919ec9dae  integrated19-support.zip
+[0.3s] PASS  new private tree contains the exact source archive and no build outputs
+[0.8s] Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+[79.1s] compiled 100/1985 files from source
+[148.6s] compiled 200/1985 files from source
+[230.0s] compiled 300/1985 files from source
+[323.5s] compiled 400/1985 files from source
+[391.1s] compiled 500/1985 files from source
+[445.9s] compiled 600/1985 files from source
+[516.4s] compiled 700/1985 files from source
+[585.8s] compiled 800/1985 files from source
+[646.8s] compiled 900/1985 files from source
+[729.9s] compiled 1000/1985 files from source
+[864.2s] compiled 1100/1985 files from source
+[949.5s] compiled 1200/1985 files from source
+[1069.8s] compiled 1300/1985 files from source
+[1175.7s] compiled 1400/1985 files from source
+[1261.0s] compiled 1500/1985 files from source
+[1371.7s] compiled 1600/1985 files from source
+[1546.9s] compiled 1700/1985 files from source
+[1851.4s] compiled 1800/1985 files from source
+[2197.2s] compiled 1900/1985 files from source
+[2296.4s] PASS  independently compiled all 1985 project files with no Lake build artifacts
+[2301.2s] all-axioms.txt exit 0
+[2302.8s] imports.txt exit 0
+[2308.6s] fingerprints.txt exit 0
+[2308.6s] PASS  identical modules.tsv
+[2308.6s] PASS  identical project.sha256
+[2308.6s] PASS  identical cache.sha256
+[2308.6s] PASS  identical toolchain.sha256
+[2320.2s] walk.txt exit 0
+[2323.3s] dependencies.txt exit 0
+[2323.3s] PASS  identical coverage.tsv
+[2323.3s] PASS  identical module-uses.tsv
+[2325.7s] PASS  identical uncompressed declaration graph
+[2348.8s] statements.txt exit 0
+[2348.8s] Client binary SHA256 a9583735e01101ee1ef66e62754fcb75ee7acbaff5ffad9420d239ec1e0d7abc
+[2741.1s] Export SHA256 e93ed3e1f29e7f24689319a75df087c988ee24beabaa930daa2f2395f06bbf48, size 1488005862 bytes
+[4525.4s] kernel.txt exit 0
+[4525.6s] PASS  all staged source hashes preserved after kernel replay
+[4527.4s] PASS  independent build, comparisons and fresh replay complete. Temporary tree removed.

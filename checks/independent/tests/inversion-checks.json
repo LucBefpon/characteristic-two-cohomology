@@ -1,0 +1,720 @@
+[
+ {
+  "group": "GL",
+  "size": 1,
+  "variables": 1,
+  "truncation": 24,
+  "basis": 25,
+  "pivots_by_order": [
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "nonlinear_columns": 20
+ },
+ {
+  "group": "GL",
+  "size": 2,
+  "variables": 4,
+  "truncation": 14,
+  "basis": 3060,
+  "pivots_by_order": [
+   0,
+   0,
+   4,
+   3,
+   17,
+   13,
+   43,
+   34,
+   86,
+   70,
+   150,
+   125,
+   239,
+   203,
+   357
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   3,
+   0,
+   5,
+   0,
+   7,
+   0,
+   9,
+   0,
+   11,
+   0,
+   13,
+   0
+  ],
+  "nonlinear_columns": 1662
+ },
+ {
+  "group": "GL",
+  "size": 3,
+  "variables": 9,
+  "truncation": 8,
+  "basis": 24310,
+  "pivots_by_order": [
+   0,
+   0,
+   9,
+   28,
+   137,
+   331,
+   956,
+   1983,
+   4452
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   8,
+   0,
+   27,
+   0,
+   64,
+   0
+  ],
+  "nonlinear_columns": 5004
+ },
+ {
+  "group": "GL",
+  "size": 4,
+  "variables": 16,
+  "truncation": 5,
+  "basis": 20349,
+  "pivots_by_order": [
+   0,
+   0,
+   16,
+   105,
+   711,
+   3061
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   15,
+   0,
+   104
+  ],
+  "nonlinear_columns": 968
+ },
+ {
+  "group": "GL",
+  "size": 5,
+  "variables": 25,
+  "truncation": 4,
+  "basis": 23751,
+  "pivots_by_order": [
+   0,
+   0,
+   25,
+   276,
+   2649
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   24,
+   0
+  ],
+  "nonlinear_columns": 350
+ },
+ {
+  "group": "SL",
+  "size": 2,
+  "variables": 3,
+  "truncation": 18,
+  "basis": 1330,
+  "pivots_by_order": [
+   0,
+   0,
+   1,
+   2,
+   4,
+   6,
+   9,
+   12,
+   16,
+   20,
+   25,
+   30,
+   36,
+   42,
+   49,
+   56,
+   64,
+   72,
+   81
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "nonlinear_columns": 742
+ },
+ {
+  "group": "SL",
+  "size": 3,
+  "variables": 8,
+  "truncation": 8,
+  "basis": 12870,
+  "pivots_by_order": [
+   0,
+   0,
+   8,
+   20,
+   100,
+   203,
+   589,
+   1063,
+   2369
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   8,
+   0,
+   27,
+   0,
+   64,
+   0
+  ],
+  "nonlinear_columns": 2966
+ },
+ {
+  "group": "SL",
+  "size": 4,
+  "variables": 15,
+  "truncation": 5,
+  "basis": 15504,
+  "pivots_by_order": [
+   0,
+   0,
+   15,
+   84,
+   596,
+   2296
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   21,
+   0,
+   168
+  ],
+  "nonlinear_columns": 815
+ },
+ {
+  "group": "SL",
+  "size": 5,
+  "variables": 24,
+  "truncation": 4,
+  "basis": 20475,
+  "pivots_by_order": [
+   0,
+   0,
+   24,
+   252,
+   2348
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   24,
+   0
+  ],
+  "nonlinear_columns": 324
+ },
+ {
+  "group": "PGL",
+  "size": 2,
+  "variables": 3,
+  "truncation": 18,
+  "basis": 1330,
+  "pivots_by_order": [
+   0,
+   0,
+   3,
+   0,
+   10,
+   0,
+   21,
+   0,
+   36,
+   0,
+   55,
+   0,
+   78,
+   0,
+   105,
+   0,
+   136,
+   0,
+   171
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   3,
+   0,
+   5,
+   0,
+   7,
+   0,
+   9,
+   0,
+   11,
+   0,
+   13,
+   0,
+   15,
+   0,
+   17,
+   0
+  ],
+  "nonlinear_columns": 679
+ },
+ {
+  "group": "PGL",
+  "size": 3,
+  "variables": 8,
+  "truncation": 8,
+  "basis": 12870,
+  "pivots_by_order": [
+   0,
+   0,
+   8,
+   20,
+   100,
+   203,
+   589,
+   1063,
+   2369
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   8,
+   0,
+   27,
+   0,
+   64,
+   0
+  ],
+  "nonlinear_columns": 3002
+ },
+ {
+  "group": "PGL",
+  "size": 4,
+  "variables": 15,
+  "truncation": 5,
+  "basis": 15504,
+  "pivots_by_order": [
+   0,
+   0,
+   15,
+   90,
+   590,
+   2366
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   15,
+   0,
+   104
+  ],
+  "nonlinear_columns": 815
+ },
+ {
+  "group": "PGL",
+  "size": 5,
+  "variables": 24,
+  "truncation": 4,
+  "basis": 20475,
+  "pivots_by_order": [
+   0,
+   0,
+   24,
+   252,
+   2348
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   24,
+   0
+  ],
+  "nonlinear_columns": 324
+ },
+ {
+  "group": "Sp",
+  "size": 2,
+  "variables": 3,
+  "truncation": 14,
+  "basis": 680,
+  "pivots_by_order": [
+   0,
+   0,
+   1,
+   2,
+   4,
+   6,
+   9,
+   12,
+   16,
+   20,
+   25,
+   30,
+   36,
+   42,
+   49
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "nonlinear_columns": 392
+ },
+ {
+  "group": "Sp",
+  "size": 4,
+  "variables": 10,
+  "truncation": 7,
+  "basis": 19448,
+  "pivots_by_order": [
+   0,
+   0,
+   6,
+   34,
+   150,
+   481,
+   1361,
+   3344
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   4,
+   15,
+   36,
+   84,
+   160,
+   300
+  ],
+  "nonlinear_columns": 2986
+ },
+ {
+  "group": "Sp",
+  "size": 6,
+  "variables": 21,
+  "truncation": 5,
+  "basis": 65780,
+  "pivots_by_order": [
+   0,
+   0,
+   15,
+   181,
+   1456,
+   8695
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   6,
+   35,
+   134,
+   475
+  ],
+  "nonlinear_columns": 2017
+ },
+ {
+  "group": "Sp",
+  "size": 8,
+  "variables": 36,
+  "truncation": 3,
+  "basis": 9139,
+  "pivots_by_order": [
+   0,
+   0,
+   28,
+   575
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   8,
+   63
+  ],
+  "nonlinear_columns": 36
+ },
+ {
+  "group": "SOodd",
+  "size": 3,
+  "variables": 3,
+  "truncation": 14,
+  "basis": 680,
+  "pivots_by_order": [
+   0,
+   0,
+   3,
+   0,
+   10,
+   0,
+   21,
+   0,
+   36,
+   0,
+   55,
+   0,
+   78,
+   0,
+   105
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   3,
+   0,
+   5,
+   0,
+   7,
+   0,
+   9,
+   0,
+   11,
+   0,
+   13,
+   0
+  ],
+  "nonlinear_columns": 390
+ },
+ {
+  "group": "SOodd",
+  "size": 5,
+  "variables": 10,
+  "truncation": 7,
+  "basis": 19448,
+  "pivots_by_order": [
+   0,
+   0,
+   10,
+   30,
+   190,
+   441,
+   1561,
+   3144
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   15,
+   0,
+   84,
+   0,
+   300
+  ],
+  "nonlinear_columns": 2986
+ },
+ {
+  "group": "SOodd",
+  "size": 7,
+  "variables": 21,
+  "truncation": 5,
+  "basis": 65780,
+  "pivots_by_order": [
+   0,
+   0,
+   21,
+   182,
+   1589,
+   8702
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   28,
+   0,
+   335
+  ],
+  "nonlinear_columns": 2023
+ },
+ {
+  "group": "SOodd",
+  "size": 9,
+  "variables": 36,
+  "truncation": 3,
+  "basis": 9139,
+  "pivots_by_order": [
+   0,
+   0,
+   36,
+   585
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   45
+  ],
+  "nonlinear_columns": 36
+ },
+ {
+  "group": "SOeven",
+  "size": 4,
+  "variables": 6,
+  "truncation": 10,
+  "basis": 8008,
+  "pivots_by_order": [
+   0,
+   0,
+   6,
+   5,
+   51,
+   40,
+   212,
+   166,
+   626,
+   496,
+   1506
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   10,
+   0,
+   35,
+   0,
+   84,
+   0,
+   165,
+   0
+  ],
+  "nonlinear_columns": 2687
+ },
+ {
+  "group": "SOeven",
+  "size": 6,
+  "variables": 15,
+  "truncation": 6,
+  "basis": 54264,
+  "pivots_by_order": [
+   0,
+   0,
+   15,
+   84,
+   596,
+   2296,
+   9332
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   21,
+   0,
+   168,
+   0
+  ],
+  "nonlinear_columns": 3860
+ },
+ {
+  "group": "SOeven",
+  "size": 8,
+  "variables": 28,
+  "truncation": 4,
+  "basis": 35960,
+  "pivots_by_order": [
+   0,
+   0,
+   28,
+   342,
+   3718
+  ],
+  "cohomology_through_penultimate": [
+   1,
+   0,
+   36,
+   0
+  ],
+  "nonlinear_columns": 434
+ }
+]

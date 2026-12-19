@@ -1,0 +1,54 @@
+Small cases: type lattice support-mask dim socle-degree f numerator inferred-cone-multiplicity
+A1 faces 2 two lattices 4 max q 6 Weyl dimensions 7
+A2 sc 0 0 0 0 [1] 1
+A2 adj 0 0 0 0 [1] 1
+A2 sc 1 4 4 0 [1, 0, 4, 0, 1] 6
+A2 adj 1 4 4 0 [1, 0, 4, 0, 1] 6
+A2 faces 2 two lattices 4 max q 8 Weyl dimensions 5
+A3 sc 0 0 0 0 [1] 1
+A3 adj 0 0 0 0 [1] 1
+A3 sc 1 6 6 0 [1, 0, 9, 0, 9, 0, 1] 20
+A3 adj 1 6 6 0 [1, 0, 9, 0, 9, 0, 1] 20
+A3 sc 3 8 8 1 [1, 0, 13, 0, 28, 0, 13, 0, 1] 28
+A3 adj 3 8 8 1 [1, 0, 7, 0, 12, 0, 7, 0, 1] 14
+A3 faces 3 two lattices 6 max q 12 Weyl dimensions 28
+A4 faces 3 two lattices 6 max q 16 Weyl dimensions 25
+A5 faces 4 two lattices 8 max q 22 Weyl dimensions 136
+A6 faces 4 two lattices 8 max q 28 Weyl dimensions 147
+A7 faces 5 two lattices 10 max q 36 Weyl dimensions 874
+B2 faces 4 two lattices 8 max q 10 Weyl dimensions 36
+B3 faces 5 two lattices 10 max q 16 Weyl dimensions 165
+B4 faces 7 two lattices 14 max q 24 Weyl dimensions 1036
+B5 faces 8 two lattices 16 max q 34 Weyl dimensions 5586
+B6 faces 10 two lattices 20 max q 46 Weyl dimensions 40272
+B7 faces 11 two lattices 22 max q 60 Weyl dimensions 275705
+C2 sc 0 0 0 0 [1] 1
+C2 adj 0 0 0 0 [1] 1
+C2 sc 1 4 4 1 [1, 4, 6, 4, 1] 8
+C2 adj 1 4 4 0 [1, 0, 6, 0, 1] 8
+C2 sc 2 4 2 0 [1, 0, 1] 2
+C2 adj 2 4 2 1 [1, 0, 1] 1
+C2 sc 3 6 6 2 [1, 4, 9, 12, 9, 4, 1] 10
+C2 adj 3 6 6 2 [1, 0, 9, 0, 9, 0, 1] 5
+C2 faces 4 two lattices 8 max q 10 Weyl dimensions 36
+C3 faces 5 two lattices 10 max q 16 Weyl dimensions 204
+C4 faces 7 two lattices 14 max q 24 Weyl dimensions 1292
+C5 faces 8 two lattices 16 max q 34 Weyl dimensions 8837
+C6 faces 10 two lattices 20 max q 46 Weyl dimensions 63837
+C7 faces 11 two lattices 22 max q 60 Weyl dimensions 479422
+D4 faces 6 two lattices 12 max q 20 Weyl dimensions 1001
+D5 faces 5 two lattices 10 max q 28 Weyl dimensions 960
+D6 faces 8 two lattices 16 max q 40 Weyl dimensions 34450
+D7 faces 7 two lattices 14 max q 52 Weyl dimensions 43915
+G2 sc 0 0 0 0 [1] 1
+G2 adj 0 0 0 0 [1] 1
+G2 sc 2 6 6 0 [1, 0, 8, 0, 8, 0, 1] 18
+G2 adj 2 6 6 0 [1, 0, 8, 0, 8, 0, 1] 18
+G2 sc 3 8 8 2 [1, 0, 13, 0, 28, 0, 13, 0, 1] 14
+G2 adj 3 8 8 2 [1, 0, 13, 0, 28, 0, 13, 0, 1] 14
+G2 faces 3 two lattices 6 max q 12 Weyl dimensions 28
+F4 faces 5 two lattices 10 max q 32 Weyl dimensions 1089
+E6 faces 4 two lattices 8 max q 44 Weyl dimensions 973
+E7 faces 6 two lattices 12 max q 74 Weyl dimensions 263081
+E8 faces 5 two lattices 10 max q 132 Weyl dimensions 2500220
+types, sc/adj faces, Weyl dimensions checked 28 324 3723367

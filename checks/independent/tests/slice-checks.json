@@ -1,0 +1,322 @@
+{
+ "A1": {
+  "variables": 12,
+  "toral_errors": 0,
+  "nonconstant_denominators": 1,
+  "nonzero_Q": 0,
+  "nonzero_b": 2,
+  "triple_roots": 0,
+  "nonzero_t": 2,
+  "charts": 6
+ },
+ "A2": {
+  "variables": 16,
+  "toral_errors": 0,
+  "nonconstant_denominators": 0,
+  "nonzero_Q": 0,
+  "nonzero_b": 0,
+  "triple_roots": 0,
+  "nonzero_t": 0,
+  "charts": 4
+ },
+ "A3": {
+  "variables": 59,
+  "toral_errors": 2,
+  "nonconstant_denominators": 2,
+  "nonzero_Q": 0,
+  "nonzero_b": 2,
+  "triple_roots": 0,
+  "nonzero_t": 4,
+  "charts": 9
+ },
+ "A4": {
+  "variables": 64,
+  "toral_errors": 1,
+  "nonconstant_denominators": 0,
+  "nonzero_Q": 0,
+  "nonzero_b": 0,
+  "triple_roots": 0,
+  "nonzero_t": 1,
+  "charts": 6
+ },
+ "A5": {
+  "variables": 162,
+  "toral_errors": 4,
+  "nonconstant_denominators": 1,
+  "nonzero_Q": 0,
+  "nonzero_b": 2,
+  "triple_roots": 0,
+  "nonzero_t": 6,
+  "charts": 12
+ },
+ "A6": {
+  "variables": 160,
+  "toral_errors": 2,
+  "nonconstant_denominators": 0,
+  "nonzero_Q": 0,
+  "nonzero_b": 0,
+  "triple_roots": 0,
+  "nonzero_t": 2,
+  "charts": 8
+ },
+ "A7": {
+  "variables": 353,
+  "toral_errors": 6,
+  "nonconstant_denominators": 2,
+  "nonzero_Q": 0,
+  "nonzero_b": 2,
+  "triple_roots": 0,
+  "nonzero_t": 8,
+  "charts": 15
+ },
+ "A8": {
+  "variables": 320,
+  "toral_errors": 3,
+  "nonconstant_denominators": 0,
+  "nonzero_Q": 0,
+  "nonzero_b": 0,
+  "triple_roots": 0,
+  "nonzero_t": 3,
+  "charts": 10
+ },
+ "B2": {
+  "variables": 54,
+  "toral_errors": 2,
+  "nonconstant_denominators": 6,
+  "nonzero_Q": 1,
+  "nonzero_b": 4,
+  "triple_roots": 6,
+  "nonzero_t": 6,
+  "charts": 12
+ },
+ "B3": {
+  "variables": 149,
+  "toral_errors": 11,
+  "nonconstant_denominators": 10,
+  "nonzero_Q": 1,
+  "nonzero_b": 11,
+  "triple_roots": 12,
+  "nonzero_t": 18,
+  "charts": 21
+ },
+ "B4": {
+  "variables": 352,
+  "toral_errors": 23,
+  "nonconstant_denominators": 30,
+  "nonzero_Q": 4,
+  "nonzero_b": 20,
+  "triple_roots": 36,
+  "nonzero_t": 33,
+  "charts": 36
+ },
+ "B5": {
+  "variables": 738,
+  "toral_errors": 46,
+  "nonconstant_denominators": 51,
+  "nonzero_Q": 4,
+  "nonzero_b": 41,
+  "triple_roots": 60,
+  "nonzero_t": 57,
+  "charts": 60
+ },
+ "B6": {
+  "variables": 1450,
+  "toral_errors": 82,
+  "nonconstant_denominators": 121,
+  "nonzero_Q": 12,
+  "nonzero_b": 71,
+  "triple_roots": 132,
+  "nonzero_t": 96,
+  "charts": 99
+ },
+ "B7": {
+  "variables": 2714,
+  "toral_errors": 144,
+  "nonconstant_denominators": 204,
+  "nonzero_Q": 12,
+  "nonzero_b": 130,
+  "triple_roots": 204,
+  "nonzero_t": 159,
+  "charts": 162
+ },
+ "B8": {
+  "variables": 4924,
+  "toral_errors": 243,
+  "nonconstant_denominators": 433,
+  "nonzero_Q": 33,
+  "nonzero_b": 219,
+  "triple_roots": 402,
+  "nonzero_t": 261,
+  "charts": 264
+ },
+ "C2": {
+  "variables": 54,
+  "toral_errors": 2,
+  "nonconstant_denominators": 6,
+  "nonzero_Q": 1,
+  "nonzero_b": 4,
+  "triple_roots": 6,
+  "nonzero_t": 6,
+  "charts": 12
+ },
+ "C3": {
+  "variables": 145,
+  "toral_errors": 6,
+  "nonconstant_denominators": 23,
+  "nonzero_Q": 9,
+  "nonzero_b": 6,
+  "triple_roots": 18,
+  "nonzero_t": 12,
+  "charts": 21
+ },
+ "C4": {
+  "variables": 344,
+  "toral_errors": 12,
+  "nonconstant_denominators": 60,
+  "nonzero_Q": 24,
+  "nonzero_b": 10,
+  "triple_roots": 48,
+  "nonzero_t": 22,
+  "charts": 36
+ },
+ "C5": {
+  "variables": 720,
+  "toral_errors": 22,
+  "nonconstant_denominators": 134,
+  "nonzero_Q": 54,
+  "nonzero_b": 16,
+  "triple_roots": 108,
+  "nonzero_t": 38,
+  "charts": 60
+ },
+ "C6": {
+  "variables": 1418,
+  "toral_errors": 38,
+  "nonconstant_denominators": 284,
+  "nonzero_Q": 114,
+  "nonzero_b": 26,
+  "triple_roots": 228,
+  "nonzero_t": 64,
+  "charts": 99
+ },
+ "C7": {
+  "variables": 2656,
+  "toral_errors": 64,
+  "nonconstant_denominators": 569,
+  "nonzero_Q": 228,
+  "nonzero_b": 42,
+  "triple_roots": 456,
+  "nonzero_t": 106,
+  "charts": 162
+ },
+ "C8": {
+  "variables": 4826,
+  "toral_errors": 106,
+  "nonconstant_denominators": 1106,
+  "nonzero_Q": 441,
+  "nonzero_b": 68,
+  "triple_roots": 882,
+  "nonzero_t": 173,
+  "charts": 264
+ },
+ "D4": {
+  "variables": 438,
+  "toral_errors": 45,
+  "nonconstant_denominators": 37,
+  "nonzero_Q": 0,
+  "nonzero_b": 35,
+  "triple_roots": 0,
+  "nonzero_t": 54,
+  "charts": 60
+ },
+ "D5": {
+  "variables": 292,
+  "toral_errors": 17,
+  "nonconstant_denominators": 13,
+  "nonzero_Q": 0,
+  "nonzero_b": 11,
+  "triple_roots": 0,
+  "nonzero_t": 21,
+  "charts": 24
+ },
+ "D6": {
+  "variables": 1654,
+  "toral_errors": 142,
+  "nonconstant_denominators": 148,
+  "nonzero_Q": 0,
+  "nonzero_b": 111,
+  "triple_roots": 0,
+  "nonzero_t": 150,
+  "charts": 156
+ },
+ "D7": {
+  "variables": 1045,
+  "toral_errors": 55,
+  "nonconstant_denominators": 58,
+  "nonzero_Q": 0,
+  "nonzero_b": 41,
+  "triple_roots": 0,
+  "nonzero_t": 60,
+  "charts": 63
+ },
+ "D8": {
+  "variables": 5470,
+  "toral_errors": 393,
+  "nonconstant_denominators": 545,
+  "nonzero_Q": 0,
+  "nonzero_b": 332,
+  "triple_roots": 0,
+  "nonzero_t": 402,
+  "charts": 408
+ },
+ "E6": {
+  "variables": 264,
+  "toral_errors": 8,
+  "nonconstant_denominators": 2,
+  "nonzero_Q": 0,
+  "nonzero_b": 2,
+  "triple_roots": 0,
+  "nonzero_t": 10,
+  "charts": 12
+ },
+ "E7": {
+  "variables": 1536,
+  "toral_errors": 114,
+  "nonconstant_denominators": 133,
+  "nonzero_Q": 0,
+  "nonzero_b": 94,
+  "triple_roots": 0,
+  "nonzero_t": 117,
+  "charts": 120
+ },
+ "E8": {
+  "variables": 1984,
+  "toral_errors": 124,
+  "nonconstant_denominators": 184,
+  "nonzero_Q": 0,
+  "nonzero_b": 104,
+  "triple_roots": 0,
+  "nonzero_t": 126,
+  "charts": 128
+ },
+ "F4": {
+  "variables": 268,
+  "toral_errors": 16,
+  "nonconstant_denominators": 32,
+  "nonzero_Q": 12,
+  "nonzero_b": 6,
+  "triple_roots": 32,
+  "nonzero_t": 22,
+  "charts": 24
+ },
+ "G2": {
+  "variables": 40,
+  "toral_errors": 4,
+  "nonconstant_denominators": 2,
+  "nonzero_Q": 0,
+  "nonzero_b": 2,
+  "triple_roots": 0,
+  "nonzero_t": 6,
+  "charts": 8
+ }
+}

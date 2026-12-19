@@ -1,0 +1,28 @@
+[0.0s] Replay=integrated19, export and verifier run=export19
+[0.0s] Lean and checker binary identities in export19-binaries.sha256
+[5.6s] PASS  project sources, support scripts, project and library binaries match the replay
+[5.7s] Running statements
+[31.3s] statements exit 0
+[31.3s] Standalone client's .olean SHA256 a9583735e01101ee1ef66e62754fcb75ee7acbaff5ffad9420d239ec1e0d7abc
+[31.3s] Running export
+[440.5s] export exit 0
+[441.2s] Export SHA256 e93ed3e1f29e7f24689319a75df087c988ee24beabaa930daa2f2395f06bbf48, size 1488005862 bytes
+[441.2s] PASS  identical export with clean19b
+[446.4s] Seed declarations: 43397 safe project and 39 statement checks and helpers
+Seed theorem constants: 33143 project, 32 client
+Metadata {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9", "version": "4.36.0"}}
+PASS  85262 constants in 82770 declaration records, {'axiom': 3, 'ctors': 1312, 'def': 18144, 'opaque': 5, 'quot': 4, 'recs': 1180, 'thm': 63436, 'types': 1178}
+PASS  exact axiom set ['Classical.choice', 'Quot.sound', 'propext']
+PASS  43436 seed names covered. All 45 listed endpoints have proof bodies.
+[455.0s] Saved compressed proof export export19-proof.ndjson.gz
+[455.0s] Running nanoda_bin
+[857.2s] nanoda_bin exit 0
+[857.8s] Running leanchecker
+[2715.1s] leanchecker exit 0
+[2715.7s] Running leanchecker-paranoid
+[4877.8s] leanchecker-paranoid exit 0
+[4878.5s] Running lean4lean
+[5573.0s] lean4lean exit 0
+[5573.0s] Lean4Lean checked 82767 declarations against 82770 export records
+[5575.9s] PASS  unchanged proof bytes and project inputs after checking
+[5576.7s] PASS  complete, nanoda_bin, leanchecker, leanchecker-paranoid, lean4lean

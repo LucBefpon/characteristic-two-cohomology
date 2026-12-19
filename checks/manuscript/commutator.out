@@ -1,0 +1,28 @@
+A1: roots=2 cascade=1 corrections=0 vectors=6 
+A2: roots=6 cascade=1 corrections=0 vectors=16 
+A3: roots=12 cascade=2 corrections=0 vectors=30 C2
+A4: roots=20 cascade=2 corrections=0 vectors=48 
+A5: roots=30 cascade=3 corrections=0 vectors=70 C3
+A6: roots=42 cascade=3 corrections=0 vectors=96 
+A7: roots=56 cascade=4 corrections=0 vectors=126 C4
+A8: roots=72 cascade=4 corrections=0 vectors=160 
+A9: roots=90 cascade=5 corrections=0 vectors=198 C5
+A10: roots=110 cascade=5 corrections=0 vectors=240 
+A11: roots=132 cascade=6 corrections=0 vectors=286 C6
+A12: roots=156 cascade=6 corrections=0 vectors=336 
+A13: roots=182 cascade=7 corrections=0 vectors=390 C7
+A14: roots=210 cascade=7 corrections=0 vectors=448 
+A15: roots=240 cascade=8 corrections=0 vectors=510 C8
+D4: roots=24 cascade=4 corrections=1 vectors=56 B3 G2
+D5: roots=40 cascade=4 corrections=1 vectors=90 B4
+D6: roots=60 cascade=6 corrections=3 vectors=132 B5
+D7: roots=84 cascade=6 corrections=3 vectors=182 B6
+D8: roots=112 cascade=8 corrections=6 vectors=240 B7
+D9: roots=144 cascade=8 corrections=6 vectors=306 B8
+D10: roots=180 cascade=10 corrections=10 vectors=380 B9
+D11: roots=220 cascade=10 corrections=10 vectors=462 B10
+D12: roots=264 cascade=12 corrections=15 vectors=552 B11
+E6: roots=72 cascade=4 corrections=1 vectors=156 F4
+E7: roots=126 cascade=7 corrections=7 vectors=266 
+E8: roots=240 cascade=8 corrections=14 vectors=496 
+27 ambient systems, 6278 basis evaluations, 77 correction roots, 18 foldings. All passed.

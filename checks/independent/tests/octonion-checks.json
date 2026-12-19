@@ -1,0 +1,39 @@
+{
+ "basis_products": 64,
+ "require_relation": 16,
+ "generic_composition": true,
+ "generic_multiplicativity_on_D": true,
+ "singular_plane_codimensions": [
+  3,
+  3
+ ],
+ "det_multiplication_v": [
+  [
+   "a",
+   "a",
+   "b",
+   "b",
+   "v3",
+   "v3",
+   "v3",
+   "v3"
+  ],
+  [
+   "a",
+   "a",
+   "v1",
+   "v1",
+   "v1",
+   "v1"
+  ],
+  [
+   "b",
+   "b",
+   "v2",
+   "v2",
+   "v2",
+   "v2"
+  ]
+ ],
+ "nonzero_tangent_minors": 3
+}

@@ -1,0 +1,22 @@
+sp_4: b1 (dim 4): rk ad x = 3
+sp_4: a2 (dim 4): rk ad x = 4
+sp_4: c2 (dim 6): rk ad x = 4
+sp_6: b1 (dim 6): rk ad x = 5
+sp_6: a2 (dim 8): rk ad x = 8
+sp_6: c2 (dim 10): rk ad x = 8
+sp_6: b3 (dim 12): rk ad x = 9
+sp_8: b1 (8): rk ad x = 7
+sp_8: a2 (12): rk ad x = 12
+sp_8: c2 (14): rk ad x = 12
+sp_8: b3 (18): rk ad x = 15
+sp_8: a4 (16): rk ad x = 16
+sp_8: c4 (20): rk ad x = 16
+n=2 rank s=1 (dim orbit 2): rk ad on sl_n = 1, on gl_n = 2, on pgl_n = 1
+n=3 rank s=1 (dim orbit 4): rk ad on sl_n = 4, on gl_n = 4, on pgl_n = 4
+n=4 rank s=1 (dim orbit 6): rk ad on sl_n = 6, on gl_n = 6, on pgl_n = 6
+n=4 rank s=2 (dim orbit 8): rk ad on sl_n = 7, on gl_n = 8, on pgl_n = 7
+n=5 rank s=1 (dim orbit 8): rk ad on sl_n = 8, on gl_n = 8, on pgl_n = 8
+n=5 rank s=2 (dim orbit 12): rk ad on sl_n = 12, on gl_n = 12, on pgl_n = 12
+n=6 rank s=1 (dim orbit 10): rk ad on sl_n = 10, on gl_n = 10, on pgl_n = 10
+n=6 rank s=2 (dim orbit 16): rk ad on sl_n = 16, on gl_n = 16, on pgl_n = 16
+n=6 rank s=3 (dim orbit 18): rk ad on sl_n = 17, on gl_n = 18, on pgl_n = 17

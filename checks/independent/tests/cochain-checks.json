@@ -1,0 +1,4048 @@
+[
+ {
+  "simple_factors": [],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 1,
+   "parabolic": 1
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [],
+  "torus_rank": 2,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 7,
+   "parabolic": 3
+  },
+  "levi_max": 6,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [],
+  "torus_rank": 2,
+  "quotient_steps": [
+   [
+    1
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 7,
+   "parabolic": 3
+  },
+  "levi_max": 6,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [],
+  "torus_rank": 2,
+  "quotient_steps": [
+   [
+    2
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 7,
+   "parabolic": 3
+  },
+  "levi_max": 6,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [],
+  "torus_rank": 2,
+  "quotient_steps": [
+   [
+    3
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 7,
+   "parabolic": 3
+  },
+  "levi_max": 6,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [],
+  "torus_rank": 2,
+  "quotient_steps": [
+   [
+    1,
+    2
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 7,
+   "parabolic": 3
+  },
+  "levi_max": 6,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   3,
+   6,
+   10,
+   15,
+   21,
+   28,
+   36,
+   45
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 89,
+   "parabolic": 12
+  },
+  "levi_max": 8,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    1
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   3,
+   0,
+   5,
+   0,
+   7,
+   0,
+   9
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   3,
+   0,
+   5,
+   0,
+   7,
+   0,
+   9
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   3,
+   6,
+   10,
+   15,
+   21,
+   28,
+   36,
+   45
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 88,
+   "parabolic": 10
+  },
+  "levi_max": 8,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   4,
+   10,
+   20,
+   35,
+   56,
+   84,
+   120
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 71,
+   "parabolic": 12
+  },
+  "levi_max": 7,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    1
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   3,
+   0,
+   5,
+   0,
+   7,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   3,
+   0,
+   5,
+   0,
+   7,
+   0
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   4,
+   10,
+   20,
+   35,
+   56,
+   84,
+   120
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 70,
+   "parabolic": 10
+  },
+  "levi_max": 7,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    2
+   ]
+  ],
+  "dims": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   4,
+   10,
+   20,
+   35,
+   56,
+   84,
+   120
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 71,
+   "parabolic": 12
+  },
+  "levi_max": 7,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    3
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   3,
+   0,
+   5,
+   0,
+   7,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   3,
+   0,
+   5,
+   0,
+   7,
+   0
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   4,
+   10,
+   20,
+   35,
+   56,
+   84,
+   120
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 71,
+   "parabolic": 12
+  },
+  "levi_max": 7,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    1,
+    2
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   3,
+   0,
+   5,
+   0,
+   7,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   3,
+   0,
+   5,
+   0,
+   7,
+   0
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   4,
+   10,
+   20,
+   35,
+   56,
+   84,
+   120
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 70,
+   "parabolic": 10
+  },
+  "levi_max": 7,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   4,
+   10,
+   20,
+   35,
+   56,
+   84
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   4,
+   9,
+   16,
+   25,
+   36,
+   49
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   6,
+   21,
+   56,
+   126,
+   252,
+   462
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 309,
+   "parabolic": 33
+  },
+  "levi_max": 6,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    1
+   ]
+  ],
+  "dims": [
+   1,
+   2,
+   6,
+   10,
+   19,
+   28,
+   44
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   5,
+   8,
+   13,
+   18,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   6,
+   21,
+   56,
+   126,
+   252,
+   462
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 297,
+   "parabolic": 26
+  },
+  "levi_max": 6,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    2
+   ]
+  ],
+  "dims": [
+   1,
+   2,
+   6,
+   10,
+   19,
+   28,
+   44
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   5,
+   8,
+   13,
+   18,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   6,
+   21,
+   56,
+   126,
+   252,
+   462
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 297,
+   "parabolic": 26
+  },
+  "levi_max": 6,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    3
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   10,
+   0,
+   35,
+   0,
+   84
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   9,
+   0,
+   25,
+   0,
+   49
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   6,
+   21,
+   56,
+   126,
+   252,
+   462
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 309,
+   "parabolic": 33
+  },
+  "levi_max": 6,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    1,
+    2
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   6,
+   0,
+   19,
+   0,
+   44
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   5,
+   0,
+   13,
+   0,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   6,
+   21,
+   56,
+   126,
+   252,
+   462
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 286,
+   "parabolic": 22
+  },
+  "levi_max": 6,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   4,
+   10,
+   20,
+   35
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   4,
+   9,
+   16,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   7,
+   28,
+   84,
+   210
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 121,
+   "parabolic": 33
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    1
+   ]
+  ],
+  "dims": [
+   1,
+   2,
+   6,
+   10,
+   19
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   5,
+   8,
+   13
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   7,
+   28,
+   84,
+   210
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 113,
+   "parabolic": 26
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    2
+   ]
+  ],
+  "dims": [
+   1,
+   2,
+   6,
+   10,
+   19
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   5,
+   8,
+   13
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   7,
+   28,
+   84,
+   210
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 113,
+   "parabolic": 26
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    3
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   10,
+   0,
+   35
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   9,
+   0,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   7,
+   28,
+   84,
+   210
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 121,
+   "parabolic": 33
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    4
+   ]
+  ],
+  "dims": [
+   1,
+   4,
+   10,
+   20,
+   35
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   4,
+   9,
+   16,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   7,
+   28,
+   84,
+   210
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 121,
+   "parabolic": 33
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    5
+   ]
+  ],
+  "dims": [
+   1,
+   2,
+   6,
+   10,
+   19
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   5,
+   8,
+   13
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   7,
+   28,
+   84,
+   210
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 121,
+   "parabolic": 33
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    6
+   ]
+  ],
+  "dims": [
+   1,
+   2,
+   6,
+   10,
+   19
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   5,
+   8,
+   13
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   7,
+   28,
+   84,
+   210
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 121,
+   "parabolic": 33
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    7
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   10,
+   0,
+   35
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   9,
+   0,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   7,
+   28,
+   84,
+   210
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 121,
+   "parabolic": 33
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    1,
+    2
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   6,
+   0,
+   19
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   5,
+   0,
+   13
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   7,
+   28,
+   84,
+   210
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 106,
+   "parabolic": 22
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    1,
+    4
+   ]
+  ],
+  "dims": [
+   1,
+   2,
+   6,
+   10,
+   19
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   5,
+   8,
+   13
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   7,
+   28,
+   84,
+   210
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 113,
+   "parabolic": 26
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    1,
+    6
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   6,
+   0,
+   19
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   5,
+   0,
+   13
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   7,
+   28,
+   84,
+   210
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 113,
+   "parabolic": 26
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    2,
+    4
+   ]
+  ],
+  "dims": [
+   1,
+   2,
+   6,
+   10,
+   19
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   5,
+   8,
+   13
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   7,
+   28,
+   84,
+   210
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 113,
+   "parabolic": 26
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    2,
+    5
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   6,
+   0,
+   19
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   5,
+   0,
+   13
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   7,
+   28,
+   84,
+   210
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 113,
+   "parabolic": 26
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    3,
+    4
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   10,
+   0,
+   35
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   9,
+   0,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   7,
+   28,
+   84,
+   210
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 121,
+   "parabolic": 33
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    3,
+    5
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   6,
+   0,
+   19
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   5,
+   0,
+   13
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   7,
+   28,
+   84,
+   210
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 121,
+   "parabolic": 33
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    1,
+    2,
+    4
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   6,
+   0,
+   19
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   5,
+   0,
+   13
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   7,
+   28,
+   84,
+   210
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 106,
+   "parabolic": 22
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   6,
+   21,
+   56,
+   126
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   6,
+   19,
+   44,
+   85
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   9,
+   45,
+   165,
+   495
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 409,
+   "parabolic": 77
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    1
+   ]
+  ],
+  "dims": [
+   1,
+   4,
+   13,
+   32,
+   70
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   4,
+   11,
+   24,
+   45
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   9,
+   45,
+   165,
+   495
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 369,
+   "parabolic": 57
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    2
+   ]
+  ],
+  "dims": [
+   1,
+   4,
+   13,
+   32,
+   70
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   4,
+   11,
+   24,
+   45
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   9,
+   45,
+   165,
+   495
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 369,
+   "parabolic": 57
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    3
+   ]
+  ],
+  "dims": [
+   1,
+   2,
+   13,
+   24,
+   70
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   11,
+   20,
+   45
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   9,
+   45,
+   165,
+   495
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 409,
+   "parabolic": 77
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    4
+   ]
+  ],
+  "dims": [
+   1,
+   4,
+   13,
+   32,
+   70
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   4,
+   11,
+   24,
+   45
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   9,
+   45,
+   165,
+   495
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 369,
+   "parabolic": 57
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    5
+   ]
+  ],
+  "dims": [
+   1,
+   2,
+   13,
+   24,
+   70
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   11,
+   20,
+   45
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   9,
+   45,
+   165,
+   495
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 409,
+   "parabolic": 77
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    6
+   ]
+  ],
+  "dims": [
+   1,
+   2,
+   13,
+   24,
+   70
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   11,
+   20,
+   45
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   9,
+   45,
+   165,
+   495
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 409,
+   "parabolic": 77
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    7
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   21,
+   0,
+   126
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   19,
+   0,
+   85
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   9,
+   45,
+   165,
+   495
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 409,
+   "parabolic": 77
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    1,
+    2
+   ]
+  ],
+  "dims": [
+   1,
+   2,
+   9,
+   16,
+   42
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   7,
+   12,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   9,
+   45,
+   165,
+   495
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 337,
+   "parabolic": 46
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    1,
+    4
+   ]
+  ],
+  "dims": [
+   1,
+   2,
+   9,
+   16,
+   42
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   7,
+   12,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   9,
+   45,
+   165,
+   495
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 337,
+   "parabolic": 46
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    1,
+    6
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   13,
+   0,
+   70
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   11,
+   0,
+   45
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   9,
+   45,
+   165,
+   495
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 369,
+   "parabolic": 57
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    2,
+    4
+   ]
+  ],
+  "dims": [
+   1,
+   2,
+   9,
+   16,
+   42
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   7,
+   12,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   9,
+   45,
+   165,
+   495
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 337,
+   "parabolic": 46
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    2,
+    5
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   13,
+   0,
+   70
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   11,
+   0,
+   45
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   9,
+   45,
+   165,
+   495
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 369,
+   "parabolic": 57
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    3,
+    4
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   13,
+   0,
+   70
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   11,
+   0,
+   45
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   9,
+   45,
+   165,
+   495
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 369,
+   "parabolic": 57
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    3,
+    5
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   9,
+   8,
+   42
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   7,
+   8,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   9,
+   45,
+   165,
+   495
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 409,
+   "parabolic": 77
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    1,
+    2,
+    4
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   9,
+   0,
+   42
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   7,
+   0,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   9,
+   45,
+   165,
+   495
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 312,
+   "parabolic": 40
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A2"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   0,
+   8,
+   0,
+   27,
+   0,
+   64
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   7,
+   0,
+   19,
+   0,
+   37
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   8,
+   36,
+   120,
+   330,
+   792,
+   1716
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 433,
+   "parabolic": 52
+  },
+  "levi_max": 6,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A3"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   0,
+   21,
+   0,
+   168
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   19,
+   0,
+   93
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   3,
+   36,
+   164,
+   792
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 237,
+   "parabolic": 47
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A3"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    5
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   21,
+   0,
+   168
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   19,
+   0,
+   93
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   3,
+   36,
+   164,
+   792
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 237,
+   "parabolic": 47
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A3"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    5
+   ],
+   [
+    7
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   15,
+   0,
+   104
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   13,
+   0,
+   55
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   3,
+   24,
+   96,
+   432
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 159,
+   "parabolic": 29
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A3"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   0,
+   21,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   19,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   40,
+   204
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 99,
+   "parabolic": 47
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A3"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    5
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   21,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   19,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   40,
+   204
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 99,
+   "parabolic": 47
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A3"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    8
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   21,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   19,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   40,
+   204
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 99,
+   "parabolic": 47
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A3"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    13
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   21,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   19,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   40,
+   204
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 99,
+   "parabolic": 47
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A3"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    5,
+    8
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   21,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   19,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   40,
+   204
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 99,
+   "parabolic": 47
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "B2"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   4,
+   15,
+   36,
+   84,
+   160
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   4,
+   9,
+   16,
+   25,
+   36
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   10,
+   55,
+   220,
+   715,
+   2002
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 351,
+   "parabolic": 67
+  },
+  "levi_max": 5,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "B2"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    2
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   15,
+   0,
+   84,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   9,
+   0,
+   25,
+   0
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   10,
+   55,
+   220,
+   715,
+   2002
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 350,
+   "parabolic": 65
+  },
+  "levi_max": 5,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "C2"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   4,
+   15,
+   36,
+   84
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   4,
+   9,
+   16,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   11,
+   66,
+   286,
+   1001
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 209,
+   "parabolic": 67
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "C2"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    1
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   15,
+   0,
+   84
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   9,
+   0,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   11,
+   66,
+   286,
+   1001
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 208,
+   "parabolic": 65
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "C2"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    4
+   ]
+  ],
+  "dims": [
+   1,
+   4,
+   15,
+   36,
+   84
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   4,
+   9,
+   16,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   11,
+   66,
+   286,
+   1001
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 209,
+   "parabolic": 67
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "C2"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    5
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   15,
+   0,
+   84
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   9,
+   0,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   11,
+   66,
+   286,
+   1001
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 209,
+   "parabolic": 67
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "C2"
+  ],
+  "torus_rank": 1,
+  "quotient_steps": [
+   [
+    1,
+    4
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   15,
+   0,
+   84
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   9,
+   0,
+   25
+  ],
+  "all_weights": true,
+  "monomials": [
+   1,
+   11,
+   66,
+   286,
+   1001
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 208,
+   "parabolic": 65
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "C2"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   6,
+   26,
+   82,
+   222
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   6,
+   19,
+   44,
+   85
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   9,
+   55,
+   255,
+   980
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 393,
+   "parabolic": 77
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "C2"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    1
+   ]
+  ],
+  "dims": [
+   1,
+   4,
+   18,
+   48,
+   134
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   4,
+   11,
+   24,
+   45
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   7,
+   41,
+   175,
+   644
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 213,
+   "parabolic": 40
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "C2"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    2
+   ]
+  ],
+  "dims": [
+   1,
+   2,
+   18,
+   34,
+   134
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   11,
+   20,
+   45
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   5,
+   31,
+   131,
+   504
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 221,
+   "parabolic": 38
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "C2"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    3
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   26,
+   0,
+   222
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   19,
+   0,
+   85
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   3,
+   33,
+   115,
+   520
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 213,
+   "parabolic": 37
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "C2"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    1,
+    2
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   18,
+   0,
+   134
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   11,
+   0,
+   45
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   3,
+   25,
+   83,
+   344
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 130,
+   "parabolic": 24
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A3"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   2,
+   24,
+   46
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   21,
+   40
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   6,
+   51,
+   300
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 265,
+   "parabolic": 91
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A3"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    1
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   24,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   21,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   43,
+   216
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 133,
+   "parabolic": 57
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A3"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    10
+   ]
+  ],
+  "dims": [
+   1,
+   2,
+   24,
+   46
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   2,
+   21,
+   40
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   6,
+   51,
+   300
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 265,
+   "parabolic": 91
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A3"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    11
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   24,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   21,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   43,
+   216
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 185,
+   "parabolic": 65
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A1",
+   "A3"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    1,
+    10
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   24,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   21,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   43,
+   216
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 133,
+   "parabolic": 57
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "C2",
+   "C2"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   8,
+   46,
+   192
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   8,
+   33,
+   96
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   12,
+   98,
+   604
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 425,
+   "parabolic": 165
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "C2",
+   "C2"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    1
+   ]
+  ],
+  "dims": [
+   1,
+   4,
+   30,
+   96
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   4,
+   17,
+   48
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   8,
+   62,
+   344
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 247,
+   "parabolic": 86
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "C2",
+   "C2"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    4
+   ]
+  ],
+  "dims": [
+   1,
+   4,
+   30,
+   96
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   4,
+   17,
+   48
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   8,
+   62,
+   344
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 247,
+   "parabolic": 86
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "C2",
+   "C2"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    5
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   46,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   33,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   58,
+   276
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 217,
+   "parabolic": 69
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "C2",
+   "C2"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    1,
+    4
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   30,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   17,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   42,
+   180
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 134,
+   "parabolic": 46
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "B3"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   0,
+   36,
+   0,
+   495
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   27,
+   0,
+   149
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   3,
+   69,
+   415,
+   2742
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 147,
+   "parabolic": 75
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "B3"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    4
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   28,
+   0,
+   335
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   19,
+   0,
+   93
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   3,
+   45,
+   239,
+   1494
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 95,
+   "parabolic": 44
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "C3"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   6,
+   35,
+   134,
+   475
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   6,
+   19,
+   44,
+   85
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   9,
+   75,
+   499,
+   2826
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 167,
+   "parabolic": 78
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "C3"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    5
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   35,
+   0,
+   475
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   19,
+   0,
+   85
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   3,
+   45,
+   231,
+   1470
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 91,
+   "parabolic": 41
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "G2"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   0,
+   21,
+   0,
+   168,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   13,
+   0,
+   43,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   2,
+   33,
+   128,
+   628,
+   2088
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 101,
+   "parabolic": 28
+  },
+  "levi_max": 4,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A4"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   0,
+   24,
+   0,
+   275
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   21,
+   0,
+   131
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   40,
+   220,
+   1350
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 167,
+   "parabolic": 53
+  },
+  "levi_max": 3,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A5"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   0,
+   35,
+   20
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   31,
+   20
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   5,
+   60,
+   540
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 95,
+   "parabolic": 95
+  },
+  "levi_max": 2,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "A5"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    21
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   35,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   31,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   5,
+   60,
+   420
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 95,
+   "parabolic": 95
+  },
+  "levi_max": 2,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "B4"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   0,
+   61,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   49,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   130,
+   1204
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 107,
+   "parabolic": 169
+  },
+  "levi_max": 2,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "B4"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    8
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   45,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   33,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   82,
+   660
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 73,
+   "parabolic": 91
+  },
+  "levi_max": 2,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "C4"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   8,
+   63,
+   328
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   8,
+   33,
+   96
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   12,
+   138,
+   1340
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 115,
+   "parabolic": 164
+  },
+  "levi_max": 2,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "C4"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    5
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   63,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   33,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   82,
+   628
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 77,
+   "parabolic": 77
+  },
+  "levi_max": 2,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "D4"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   0,
+   52,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   49,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   118,
+   964
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 111,
+   "parabolic": 192
+  },
+  "levi_max": 2,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "D4"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    5
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   36,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   33,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   70,
+   516
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 75,
+   "parabolic": 102
+  },
+  "levi_max": 2,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "D4"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    9
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   36,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   33,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   70,
+   516
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 75,
+   "parabolic": 102
+  },
+  "levi_max": 2,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "D4"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    12
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   36,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   33,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   70,
+   516
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 75,
+   "parabolic": 102
+  },
+  "levi_max": 2,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "D4"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    5,
+    9
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   28,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   25,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   46,
+   292
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 57,
+   "parabolic": 57
+  },
+  "levi_max": 2,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "F4"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   0,
+   78,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   49,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   4,
+   154,
+   1812
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 105,
+   "parabolic": 146
+  },
+  "levi_max": 2,
+  "parabolic_max": 2
+ },
+ {
+  "simple_factors": [
+   "E6"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   0,
+   78,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   73,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   6,
+   129,
+   1664
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 1,
+   "parabolic": 1
+  },
+  "levi_max": 0,
+  "parabolic_max": 0
+ },
+ {
+  "simple_factors": [
+   "E7"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   0,
+   133,
+   56
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   127,
+   56
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   7,
+   217,
+   6615
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 1,
+   "parabolic": 1
+  },
+  "levi_max": 0,
+  "parabolic_max": 0
+ },
+ {
+  "simple_factors": [
+   "E7"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [
+   [
+    82
+   ]
+  ],
+  "dims": [
+   1,
+   0,
+   133,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   127,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   7,
+   217,
+   4095
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 1,
+   "parabolic": 1
+  },
+  "levi_max": 0,
+  "parabolic_max": 0
+ },
+ {
+  "simple_factors": [
+   "E8"
+  ],
+  "torus_rank": 0,
+  "quotient_steps": [],
+  "dims": [
+   1,
+   0,
+   248,
+   0
+  ],
+  "nonempty_cohomology_weights": [
+   1,
+   0,
+   241,
+   0
+  ],
+  "all_weights": false,
+  "monomials": [
+   1,
+   8,
+   396,
+   11960
+  ],
+  "nonempty_restriction_blocks": {
+   "Levi": 1,
+   "parabolic": 1
+  },
+  "levi_max": 0,
+  "parabolic_max": 0
+ }
+]

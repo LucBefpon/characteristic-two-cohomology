@@ -1,0 +1,43 @@
+{
+  "group": 12096,
+  "square_zero": 316,
+  "involutions": 316,
+  "actions": 3792,
+  "stabilizer_corrected": 48,
+  "stabilizer_plain": 48,
+  "plain_moving_X": 32,
+  "checks": {
+    "zero": {
+      "points": 1,
+      "curve_max_degree": 0,
+      "rank": 0,
+      "obstruction_rank": 0,
+      "tangent_vectors": 16384,
+      "moved_in_kernel": 0
+    },
+    "long": {
+      "points": 63,
+      "curve_max_degree": 2,
+      "rank": 6,
+      "obstruction_rank": 0,
+      "tangent_vectors": 256,
+      "moved_in_kernel": 0
+    },
+    "short": {
+      "points": 252,
+      "curve_max_degree": 3,
+      "rank": 6,
+      "obstruction_rank": 2,
+      "tangent_vectors": 256,
+      "moved_in_kernel": 192
+    },
+    "cascade": {
+      "points": 252,
+      "curve_max_degree": 3,
+      "rank": 6,
+      "obstruction_rank": 2,
+      "tangent_vectors": 256,
+      "moved_in_kernel": 192
+    }
+  }
+}

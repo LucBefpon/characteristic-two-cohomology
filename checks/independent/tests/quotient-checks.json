@@ -1,0 +1,1508 @@
+[
+ {
+  "factors": [
+   "A1"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 4,
+  "histogram": {
+   "(0, 1, 0, 1)": 1,
+   "(1, 1, 1, 0)": 1
+  }
+ },
+ {
+  "factors": [
+   "A1"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 10,
+  "histogram": {
+   "(0, 1, 0, 1)": 2,
+   "(1, 1, 1, 0)": 2,
+   "(0, 0, 0, 0)": 1
+  }
+ },
+ {
+  "factors": [
+   "A2"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 1,
+  "nonetale": 0,
+  "orbits": 2,
+  "histogram": {
+   "(0, 0, 0, 0)": 1
+  }
+ },
+ {
+  "factors": [
+   "A2"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 0,
+  "orbits": 4,
+  "histogram": {
+   "(0, 0, 0, 0)": 2
+  }
+ },
+ {
+  "factors": [
+   "A3"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 6,
+  "histogram": {
+   "(0, 1, 0, 1)": 1,
+   "(1, 2, 1, 1)": 1
+  }
+ },
+ {
+  "factors": [
+   "A3"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 15,
+  "histogram": {
+   "(0, 1, 0, 1)": 3,
+   "(1, 2, 1, 1)": 2
+  }
+ },
+ {
+  "factors": [
+   "A4"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 1,
+  "nonetale": 0,
+  "orbits": 3,
+  "histogram": {
+   "(0, 0, 0, 0)": 1
+  }
+ },
+ {
+  "factors": [
+   "A4"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 0,
+  "orbits": 6,
+  "histogram": {
+   "(0, 0, 0, 0)": 2
+  }
+ },
+ {
+  "factors": [
+   "A5"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 8,
+  "histogram": {
+   "(0, 1, 0, 1)": 1,
+   "(1, 1, 1, 0)": 1
+  }
+ },
+ {
+  "factors": [
+   "A5"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 20,
+  "histogram": {
+   "(0, 1, 0, 1)": 2,
+   "(1, 1, 1, 0)": 2,
+   "(0, 0, 0, 0)": 1
+  }
+ },
+ {
+  "factors": [
+   "A6"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 1,
+  "nonetale": 0,
+  "orbits": 4,
+  "histogram": {
+   "(0, 0, 0, 0)": 1
+  }
+ },
+ {
+  "factors": [
+   "A6"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 0,
+  "orbits": 8,
+  "histogram": {
+   "(0, 0, 0, 0)": 2
+  }
+ },
+ {
+  "factors": [
+   "A7"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 10,
+  "histogram": {
+   "(0, 1, 0, 1)": 1,
+   "(1, 2, 1, 1)": 1
+  }
+ },
+ {
+  "factors": [
+   "A7"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 25,
+  "histogram": {
+   "(0, 1, 0, 1)": 3,
+   "(1, 2, 1, 1)": 2
+  }
+ },
+ {
+  "factors": [
+   "A8"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 1,
+  "nonetale": 0,
+  "orbits": 5,
+  "histogram": {
+   "(0, 0, 0, 0)": 1
+  }
+ },
+ {
+  "factors": [
+   "A8"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 0,
+  "orbits": 10,
+  "histogram": {
+   "(0, 0, 0, 0)": 2
+  }
+ },
+ {
+  "factors": [
+   "B2"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 8,
+  "histogram": {
+   "(0, 2, 0, 2)": 1,
+   "(1, 2, 1, 1)": 1
+  }
+ },
+ {
+  "factors": [
+   "B2"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 20,
+  "histogram": {
+   "(0, 2, 0, 2)": 2,
+   "(1, 2, 1, 1)": 2,
+   "(0, 1, 0, 1)": 1
+  }
+ },
+ {
+  "factors": [
+   "B3"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 10,
+  "histogram": {
+   "(0, 3, 1, 2)": 1,
+   "(1, 3, 2, 1)": 1
+  }
+ },
+ {
+  "factors": [
+   "B3"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 25,
+  "histogram": {
+   "(0, 3, 1, 2)": 2,
+   "(1, 3, 2, 1)": 2,
+   "(0, 2, 1, 1)": 1
+  }
+ },
+ {
+  "factors": [
+   "B4"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 14,
+  "histogram": {
+   "(0, 4, 1, 3)": 1,
+   "(1, 4, 2, 2)": 1
+  }
+ },
+ {
+  "factors": [
+   "B4"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 35,
+  "histogram": {
+   "(0, 4, 1, 3)": 2,
+   "(1, 4, 2, 2)": 2,
+   "(0, 3, 1, 2)": 1
+  }
+ },
+ {
+  "factors": [
+   "B5"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 16,
+  "histogram": {
+   "(0, 5, 2, 3)": 1,
+   "(1, 5, 3, 2)": 1
+  }
+ },
+ {
+  "factors": [
+   "B5"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 40,
+  "histogram": {
+   "(0, 5, 2, 3)": 2,
+   "(1, 5, 3, 2)": 2,
+   "(0, 4, 2, 2)": 1
+  }
+ },
+ {
+  "factors": [
+   "B6"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 20,
+  "histogram": {
+   "(0, 6, 2, 4)": 1,
+   "(1, 6, 3, 3)": 1
+  }
+ },
+ {
+  "factors": [
+   "B6"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 50,
+  "histogram": {
+   "(0, 6, 2, 4)": 2,
+   "(1, 6, 3, 3)": 2,
+   "(0, 5, 2, 3)": 1
+  }
+ },
+ {
+  "factors": [
+   "B7"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 22,
+  "histogram": {
+   "(0, 7, 3, 4)": 1,
+   "(1, 7, 4, 3)": 1
+  }
+ },
+ {
+  "factors": [
+   "B7"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 55,
+  "histogram": {
+   "(0, 7, 3, 4)": 2,
+   "(1, 7, 4, 3)": 2,
+   "(0, 6, 3, 3)": 1
+  }
+ },
+ {
+  "factors": [
+   "B8"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 26,
+  "histogram": {
+   "(0, 8, 3, 5)": 1,
+   "(1, 8, 4, 4)": 1
+  }
+ },
+ {
+  "factors": [
+   "B8"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 65,
+  "histogram": {
+   "(0, 8, 3, 5)": 2,
+   "(1, 8, 4, 4)": 2,
+   "(0, 7, 3, 4)": 1
+  }
+ },
+ {
+  "factors": [
+   "C2"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 8,
+  "histogram": {
+   "(0, 2, 0, 2)": 1,
+   "(1, 2, 1, 1)": 1
+  }
+ },
+ {
+  "factors": [
+   "C2"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 20,
+  "histogram": {
+   "(0, 2, 0, 2)": 2,
+   "(1, 2, 1, 1)": 2,
+   "(0, 1, 0, 1)": 1
+  }
+ },
+ {
+  "factors": [
+   "C3"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 10,
+  "histogram": {
+   "(0, 3, 0, 3)": 1,
+   "(1, 3, 1, 2)": 1
+  }
+ },
+ {
+  "factors": [
+   "C3"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 25,
+  "histogram": {
+   "(0, 3, 0, 3)": 2,
+   "(1, 3, 1, 2)": 2,
+   "(0, 2, 0, 2)": 1
+  }
+ },
+ {
+  "factors": [
+   "C4"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 14,
+  "histogram": {
+   "(0, 4, 0, 4)": 1,
+   "(1, 4, 1, 3)": 1
+  }
+ },
+ {
+  "factors": [
+   "C4"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 35,
+  "histogram": {
+   "(0, 4, 0, 4)": 2,
+   "(1, 4, 1, 3)": 2,
+   "(0, 3, 0, 3)": 1
+  }
+ },
+ {
+  "factors": [
+   "C5"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 16,
+  "histogram": {
+   "(0, 5, 0, 5)": 1,
+   "(1, 5, 1, 4)": 1
+  }
+ },
+ {
+  "factors": [
+   "C5"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 40,
+  "histogram": {
+   "(0, 5, 0, 5)": 2,
+   "(1, 5, 1, 4)": 2,
+   "(0, 4, 0, 4)": 1
+  }
+ },
+ {
+  "factors": [
+   "C6"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 20,
+  "histogram": {
+   "(0, 6, 0, 6)": 1,
+   "(1, 6, 1, 5)": 1
+  }
+ },
+ {
+  "factors": [
+   "C6"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 50,
+  "histogram": {
+   "(0, 6, 0, 6)": 2,
+   "(1, 6, 1, 5)": 2,
+   "(0, 5, 0, 5)": 1
+  }
+ },
+ {
+  "factors": [
+   "C7"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 22,
+  "histogram": {
+   "(0, 7, 0, 7)": 1,
+   "(1, 7, 1, 6)": 1
+  }
+ },
+ {
+  "factors": [
+   "C7"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 55,
+  "histogram": {
+   "(0, 7, 0, 7)": 2,
+   "(1, 7, 1, 6)": 2,
+   "(0, 6, 0, 6)": 1
+  }
+ },
+ {
+  "factors": [
+   "C8"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 26,
+  "histogram": {
+   "(0, 8, 0, 8)": 1,
+   "(1, 8, 1, 7)": 1
+  }
+ },
+ {
+  "factors": [
+   "C8"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 65,
+  "histogram": {
+   "(0, 8, 0, 8)": 2,
+   "(1, 8, 1, 7)": 2,
+   "(0, 7, 0, 7)": 1
+  }
+ },
+ {
+  "factors": [
+   "D4"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 4,
+  "orbits": 30,
+  "histogram": {
+   "(0, 4, 1, 3)": 1,
+   "(1, 4, 2, 2)": 3,
+   "(2, 4, 3, 1)": 1
+  }
+ },
+ {
+  "factors": [
+   "D4"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 16,
+  "nonetale": 11,
+  "orbits": 96,
+  "histogram": {
+   "(0, 4, 1, 3)": 2,
+   "(1, 4, 2, 2)": 6,
+   "(0, 3, 1, 2)": 3,
+   "(2, 4, 3, 1)": 2,
+   "(1, 3, 2, 1)": 3
+  }
+ },
+ {
+  "factors": [
+   "D5"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 10,
+  "histogram": {
+   "(0, 3, 1, 2)": 1,
+   "(1, 4, 2, 2)": 1
+  }
+ },
+ {
+  "factors": [
+   "D5"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 25,
+  "histogram": {
+   "(0, 3, 1, 2)": 3,
+   "(1, 4, 2, 2)": 2
+  }
+ },
+ {
+  "factors": [
+   "D6"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 4,
+  "orbits": 40,
+  "histogram": {
+   "(0, 6, 2, 4)": 1,
+   "(1, 6, 3, 3)": 3,
+   "(2, 6, 4, 2)": 1
+  }
+ },
+ {
+  "factors": [
+   "D6"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 16,
+  "nonetale": 11,
+  "orbits": 128,
+  "histogram": {
+   "(0, 6, 2, 4)": 2,
+   "(1, 6, 3, 3)": 6,
+   "(0, 5, 2, 3)": 3,
+   "(2, 6, 4, 2)": 2,
+   "(1, 5, 3, 2)": 3
+  }
+ },
+ {
+  "factors": [
+   "D7"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 14,
+  "histogram": {
+   "(0, 5, 2, 3)": 1,
+   "(1, 6, 3, 3)": 1
+  }
+ },
+ {
+  "factors": [
+   "D7"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 35,
+  "histogram": {
+   "(0, 5, 2, 3)": 3,
+   "(1, 6, 3, 3)": 2
+  }
+ },
+ {
+  "factors": [
+   "D8"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 4,
+  "orbits": 50,
+  "histogram": {
+   "(0, 8, 3, 5)": 1,
+   "(1, 8, 4, 4)": 3,
+   "(2, 8, 5, 3)": 1
+  }
+ },
+ {
+  "factors": [
+   "D8"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 16,
+  "nonetale": 11,
+  "orbits": 160,
+  "histogram": {
+   "(0, 8, 3, 5)": 2,
+   "(1, 8, 4, 4)": 6,
+   "(0, 7, 3, 4)": 3,
+   "(2, 8, 5, 3)": 2,
+   "(1, 7, 4, 3)": 3
+  }
+ },
+ {
+  "factors": [
+   "E6"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 1,
+  "nonetale": 0,
+  "orbits": 4,
+  "histogram": {
+   "(0, 2, 1, 1)": 1
+  }
+ },
+ {
+  "factors": [
+   "E6"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 0,
+  "orbits": 8,
+  "histogram": {
+   "(0, 2, 1, 1)": 2
+  }
+ },
+ {
+  "factors": [
+   "E7"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 12,
+  "histogram": {
+   "(0, 7, 3, 4)": 1,
+   "(1, 7, 4, 3)": 1
+  }
+ },
+ {
+  "factors": [
+   "E7"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 30,
+  "histogram": {
+   "(0, 7, 3, 4)": 2,
+   "(1, 7, 4, 3)": 2,
+   "(0, 6, 3, 3)": 1
+  }
+ },
+ {
+  "factors": [
+   "E8"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 1,
+  "nonetale": 0,
+  "orbits": 5,
+  "histogram": {
+   "(0, 8, 4, 4)": 1
+  }
+ },
+ {
+  "factors": [
+   "E8"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 0,
+  "orbits": 10,
+  "histogram": {
+   "(0, 8, 4, 4)": 2
+  }
+ },
+ {
+  "factors": [
+   "F4"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 1,
+  "nonetale": 0,
+  "orbits": 5,
+  "histogram": {
+   "(0, 4, 1, 3)": 1
+  }
+ },
+ {
+  "factors": [
+   "F4"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 0,
+  "orbits": 10,
+  "histogram": {
+   "(0, 4, 1, 3)": 2
+  }
+ },
+ {
+  "factors": [
+   "G2"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 1,
+  "nonetale": 0,
+  "orbits": 3,
+  "histogram": {
+   "(0, 2, 1, 1)": 1
+  }
+ },
+ {
+  "factors": [
+   "G2"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 0,
+  "orbits": 6,
+  "histogram": {
+   "(0, 2, 1, 1)": 2
+  }
+ },
+ {
+  "factors": [
+   "A3"
+  ],
+  "torus": 0,
+  "depth": 2,
+  "models": 3,
+  "nonetale": 2,
+  "orbits": 9,
+  "histogram": {
+   "(0, 1, 0, 1)": 1,
+   "(1, 2, 1, 1)": 1,
+   "(1, 1, 1, 0)": 1
+  }
+ },
+ {
+  "factors": [
+   "A7"
+  ],
+  "torus": 0,
+  "depth": 2,
+  "models": 4,
+  "nonetale": 3,
+  "orbits": 20,
+  "histogram": {
+   "(0, 1, 0, 1)": 1,
+   "(1, 2, 1, 1)": 2,
+   "(1, 1, 1, 0)": 1
+  }
+ },
+ {
+  "factors": [
+   "D5"
+  ],
+  "torus": 0,
+  "depth": 2,
+  "models": 3,
+  "nonetale": 2,
+  "orbits": 15,
+  "histogram": {
+   "(0, 3, 1, 2)": 1,
+   "(1, 4, 2, 2)": 1,
+   "(1, 3, 2, 1)": 1
+  }
+ },
+ {
+  "factors": [
+   "D7"
+  ],
+  "torus": 0,
+  "depth": 2,
+  "models": 3,
+  "nonetale": 2,
+  "orbits": 21,
+  "histogram": {
+   "(0, 5, 2, 3)": 1,
+   "(1, 6, 3, 3)": 1,
+   "(1, 5, 3, 2)": 1
+  }
+ },
+ {
+  "factors": [
+   "A1",
+   "A1"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 4,
+  "orbits": 20,
+  "histogram": {
+   "(0, 2, 0, 2)": 1,
+   "(1, 2, 1, 1)": 3,
+   "(2, 2, 2, 0)": 1
+  }
+ },
+ {
+  "factors": [
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 16,
+  "nonetale": 11,
+  "orbits": 64,
+  "histogram": {
+   "(0, 2, 0, 2)": 2,
+   "(1, 2, 1, 1)": 6,
+   "(0, 1, 0, 1)": 3,
+   "(2, 2, 2, 0)": 2,
+   "(1, 1, 1, 0)": 3
+  }
+ },
+ {
+  "factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 16,
+  "nonetale": 15,
+  "orbits": 128,
+  "histogram": {
+   "(0, 3, 0, 3)": 1,
+   "(1, 3, 1, 2)": 7,
+   "(2, 3, 2, 1)": 7,
+   "(3, 3, 3, 0)": 1
+  }
+ },
+ {
+  "factors": [
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 67,
+  "nonetale": 58,
+  "orbits": 536,
+  "histogram": {
+   "(0, 3, 0, 3)": 2,
+   "(1, 3, 1, 2)": 14,
+   "(0, 2, 0, 2)": 7,
+   "(2, 3, 2, 1)": 14,
+   "(1, 2, 1, 1)": 21,
+   "(3, 3, 3, 0)": 2,
+   "(2, 2, 2, 0)": 7
+  }
+ },
+ {
+  "factors": [
+   "A3",
+   "C2"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 4,
+  "orbits": 60,
+  "histogram": {
+   "(0, 3, 0, 3)": 1,
+   "(1, 4, 1, 3)": 1,
+   "(1, 3, 1, 2)": 2,
+   "(2, 4, 2, 2)": 1
+  }
+ },
+ {
+  "factors": [
+   "A3",
+   "C2"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 16,
+  "nonetale": 11,
+  "orbits": 192,
+  "histogram": {
+   "(0, 3, 0, 3)": 3,
+   "(1, 4, 1, 3)": 2,
+   "(1, 3, 1, 2)": 7,
+   "(0, 2, 0, 2)": 2,
+   "(2, 4, 2, 2)": 2
+  }
+ },
+ {
+  "factors": [
+   "A3",
+   "A1"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 4,
+  "orbits": 30,
+  "histogram": {
+   "(0, 2, 0, 2)": 1,
+   "(1, 3, 1, 2)": 1,
+   "(1, 2, 1, 1)": 2,
+   "(2, 3, 2, 1)": 1
+  }
+ },
+ {
+  "factors": [
+   "A3",
+   "A1"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 16,
+  "nonetale": 11,
+  "orbits": 96,
+  "histogram": {
+   "(0, 2, 0, 2)": 3,
+   "(1, 3, 1, 2)": 2,
+   "(1, 2, 1, 1)": 7,
+   "(0, 1, 0, 1)": 2,
+   "(2, 3, 2, 1)": 2
+  }
+ },
+ {
+  "factors": [
+   "B3",
+   "D4"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 16,
+  "nonetale": 15,
+  "orbits": 480,
+  "histogram": {
+   "(0, 7, 2, 5)": 1,
+   "(1, 7, 3, 4)": 7,
+   "(2, 7, 4, 3)": 7,
+   "(3, 7, 5, 2)": 1
+  }
+ },
+ {
+  "factors": [
+   "B3",
+   "D4"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 67,
+  "nonetale": 58,
+  "orbits": 2010,
+  "histogram": {
+   "(0, 7, 2, 5)": 2,
+   "(1, 7, 3, 4)": 14,
+   "(0, 6, 2, 4)": 7,
+   "(2, 7, 4, 3)": 14,
+   "(1, 6, 3, 3)": 21,
+   "(3, 7, 5, 2)": 2,
+   "(2, 6, 4, 2)": 7
+  }
+ },
+ {
+  "factors": [
+   "A3",
+   "D4"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 16,
+  "nonetale": 15,
+  "orbits": 288,
+  "histogram": {
+   "(0, 5, 1, 4)": 1,
+   "(1, 6, 2, 4)": 1,
+   "(1, 5, 2, 3)": 6,
+   "(2, 6, 3, 3)": 3,
+   "(2, 5, 3, 2)": 4,
+   "(3, 6, 4, 2)": 1
+  }
+ },
+ {
+  "factors": [
+   "A3",
+   "D4"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 67,
+  "nonetale": 58,
+  "orbits": 1206,
+  "histogram": {
+   "(0, 5, 1, 4)": 3,
+   "(1, 6, 2, 4)": 2,
+   "(1, 5, 2, 3)": 21,
+   "(0, 4, 1, 3)": 6,
+   "(2, 6, 3, 3)": 6,
+   "(2, 5, 3, 2)": 15,
+   "(1, 4, 2, 2)": 12,
+   "(3, 6, 4, 2)": 2
+  }
+ },
+ {
+  "factors": [
+   "C2",
+   "C2"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 4,
+  "orbits": 80,
+  "histogram": {
+   "(0, 4, 0, 4)": 1,
+   "(1, 4, 1, 3)": 3,
+   "(2, 4, 2, 2)": 1
+  }
+ },
+ {
+  "factors": [
+   "C2",
+   "C2"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 16,
+  "nonetale": 11,
+  "orbits": 256,
+  "histogram": {
+   "(0, 4, 0, 4)": 2,
+   "(1, 4, 1, 3)": 6,
+   "(0, 3, 0, 3)": 3,
+   "(2, 4, 2, 2)": 2,
+   "(1, 3, 1, 2)": 3
+  }
+ },
+ {
+  "factors": [
+   "A1",
+   "B3",
+   "C2"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 16,
+  "nonetale": 15,
+  "orbits": 640,
+  "histogram": {
+   "(0, 6, 1, 5)": 1,
+   "(1, 6, 2, 4)": 7,
+   "(2, 6, 3, 3)": 7,
+   "(3, 6, 4, 2)": 1
+  }
+ },
+ {
+  "factors": [
+   "A1",
+   "B3",
+   "C2"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 67,
+  "nonetale": 58,
+  "orbits": 2680,
+  "histogram": {
+   "(0, 6, 1, 5)": 2,
+   "(1, 6, 2, 4)": 14,
+   "(0, 5, 1, 4)": 7,
+   "(2, 6, 3, 3)": 14,
+   "(1, 5, 2, 3)": 21,
+   "(3, 6, 4, 2)": 2,
+   "(2, 5, 3, 2)": 7
+  }
+ },
+ {
+  "factors": [
+   "A2",
+   "E7"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 24,
+  "histogram": {
+   "(0, 7, 3, 4)": 1,
+   "(1, 7, 4, 3)": 1
+  }
+ },
+ {
+  "factors": [
+   "A2",
+   "E7"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 60,
+  "histogram": {
+   "(0, 7, 3, 4)": 2,
+   "(1, 7, 4, 3)": 2,
+   "(0, 6, 3, 3)": 1
+  }
+ },
+ {
+  "factors": [
+   "A1",
+   "E6"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 16,
+  "histogram": {
+   "(0, 3, 1, 2)": 1,
+   "(1, 3, 2, 1)": 1
+  }
+ },
+ {
+  "factors": [
+   "A1",
+   "E6"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 40,
+  "histogram": {
+   "(0, 3, 1, 2)": 2,
+   "(1, 3, 2, 1)": 2,
+   "(0, 2, 1, 1)": 1
+  }
+ },
+ {
+  "factors": [
+   "G2",
+   "C3"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 2,
+  "nonetale": 1,
+  "orbits": 30,
+  "histogram": {
+   "(0, 5, 1, 4)": 1,
+   "(1, 5, 2, 3)": 1
+  }
+ },
+ {
+  "factors": [
+   "G2",
+   "C3"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 5,
+  "nonetale": 2,
+  "orbits": 75,
+  "histogram": {
+   "(0, 5, 1, 4)": 2,
+   "(1, 5, 2, 3)": 2,
+   "(0, 4, 1, 3)": 1
+  }
+ },
+ {
+  "factors": [
+   "D4",
+   "D4"
+  ],
+  "torus": 0,
+  "depth": 0,
+  "models": 67,
+  "nonetale": 66,
+  "orbits": 2412,
+  "histogram": {
+   "(0, 8, 2, 6)": 1,
+   "(1, 8, 3, 5)": 15,
+   "(2, 8, 4, 4)": 35,
+   "(3, 8, 5, 3)": 15,
+   "(4, 8, 6, 2)": 1
+  }
+ },
+ {
+  "factors": [
+   "D4",
+   "D4"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 374,
+  "nonetale": 357,
+  "orbits": 13464,
+  "histogram": {
+   "(0, 8, 2, 6)": 2,
+   "(1, 8, 3, 5)": 30,
+   "(0, 7, 2, 5)": 15,
+   "(2, 8, 4, 4)": 70,
+   "(1, 7, 3, 4)": 105,
+   "(3, 8, 5, 3)": 30,
+   "(2, 7, 4, 3)": 105,
+   "(4, 8, 6, 2)": 2,
+   "(3, 7, 5, 2)": 15
+  }
+ },
+ {
+  "factors": [
+   "A1",
+   "A1",
+   "A1",
+   "A1"
+  ],
+  "torus": 1,
+  "depth": 0,
+  "models": 374,
+  "nonetale": 357,
+  "orbits": 5984,
+  "histogram": {
+   "(0, 4, 0, 4)": 2,
+   "(1, 4, 1, 3)": 30,
+   "(0, 3, 0, 3)": 15,
+   "(2, 4, 2, 2)": 70,
+   "(1, 3, 1, 2)": 105,
+   "(3, 4, 3, 1)": 30,
+   "(2, 3, 2, 1)": 105,
+   "(4, 4, 4, 0)": 2,
+   "(3, 3, 3, 0)": 15
+  }
+ },
+ {
+  "factors": [
+   "A1",
+   "A1"
+  ],
+  "torus": 2,
+  "depth": 0,
+  "models": 67,
+  "nonetale": 38,
+  "orbits": 268,
+  "histogram": {
+   "(0, 2, 0, 2)": 5,
+   "(1, 2, 1, 1)": 15,
+   "(0, 1, 0, 1)": 18,
+   "(2, 2, 2, 0)": 5,
+   "(1, 1, 1, 0)": 18,
+   "(0, 0, 0, 0)": 6
+  }
+ },
+ {
+  "factors": [
+   "A3",
+   "A3"
+  ],
+  "torus": 0,
+  "depth": 1,
+  "models": 21,
+  "nonetale": 20,
+  "orbits": 189,
+  "histogram": {
+   "(0, 2, 0, 2)": 1,
+   "(1, 3, 1, 2)": 3,
+   "(1, 2, 1, 1)": 6,
+   "(2, 4, 2, 2)": 4,
+   "(2, 3, 2, 1)": 6,
+   "(2, 2, 2, 0)": 1
+  }
+ },
+ {
+  "factors": [
+   "A3",
+   "C2"
+  ],
+  "torus": 0,
+  "depth": 1,
+  "models": 12,
+  "nonetale": 11,
+  "orbits": 144,
+  "histogram": {
+   "(0, 3, 0, 3)": 1,
+   "(1, 4, 1, 3)": 1,
+   "(1, 3, 1, 2)": 4,
+   "(2, 4, 2, 2)": 4,
+   "(2, 3, 2, 1)": 2
+  }
+ },
+ {
+  "factors": [
+   "A1"
+  ],
+  "torus": 2,
+  "depth": 1,
+  "models": 120,
+  "nonetale": 57,
+  "orbits": 240,
+  "histogram": {
+   "(0, 1, 0, 1)": 21,
+   "(1, 1, 1, 0)": 57,
+   "(0, 0, 0, 0)": 42
+  }
+ },
+ {
+  "factors": [
+   "A3"
+  ],
+  "torus": 1,
+  "depth": 2,
+  "models": 58,
+  "nonetale": 47,
+  "orbits": 174,
+  "histogram": {
+   "(0, 1, 0, 1)": 7,
+   "(1, 2, 1, 1)": 15,
+   "(1, 1, 1, 0)": 32,
+   "(0, 0, 0, 0)": 4
+  }
+ }
+]

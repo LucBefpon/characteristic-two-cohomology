@@ -1,0 +1,1480 @@
+theorem CharTwo.verifiedStatements : CharTwo.VerifiedStatements := _
+
+theorem CharTwo.manuscript : CharTwo.Manuscript := _
+
+theorem CharTwo.verified : And CharTwo.RootDataExistence (And CharTwo.TheoremA CharTwo.TheoremB) := _
+
+theorem CharTwo.verifiedWithFields :
+  And CharTwo.RootDataExistence (And CharTwo.TheoremA (And CharTwo.TheoremB CharTwo.TheoremAFields)) :=
+  _
+
+theorem CharTwo.theoremA : CharTwo.TheoremA := _
+
+theorem CharTwo.theoremB : CharTwo.TheoremB := _
+
+theorem CharTwo.theoremAFields : CharTwo.TheoremAFields := _
+
+theorem CharTwo.root_data_existence : CharTwo.RootDataExistence := _
+
+theorem CharTwo.theoremAOnExt : CharTwo.TheoremAOnExt := _
+
+theorem CharTwo.theoremBOnExt : CharTwo.TheoremBOnExt := _
+
+theorem CharTwo.theoremAOnSchemes : CharTwo.TheoremAOnSchemes := _
+
+theorem CharTwo.theoremBOnSchemePairs : CharTwo.TheoremBOnSchemePairs := _
+
+theorem CharTwo.inducedSections : CharTwo.InducedSections := _
+
+theorem CharTwo.formalCharacters : CharTwo.FormalCharacters := _
+
+theorem CharTwo.representedStatements : CharTwo.RepresentedStatements := _
+
+theorem Article.main_A (k : Type 0) :
+  forall [inst._@.CharTwo.Audit.Statements.3676335796._hygCtx._hyg.43 : Field k]
+    [inst._@.CharTwo.Audit.Statements.3676335796._hygCtx._hyg.46 : CharP k (OfNat.ofNat 2)]
+    [inst._@.CharTwo.Audit.Statements.3676335796._hygCtx._hyg.50 : IsAlgClosed k] {R : Type 0}
+    [inst._@.CharTwo.Audit.Statements.3676335796._hygCtx._hyg.54 : CommRing R]
+    [inst._@.CharTwo.Audit.Statements.3676335796._hygCtx._hyg.57 : Algebra k R]
+    [inst._@.CharTwo.Audit.Statements.3676335796._hygCtx._hyg.61 : Algebra.FiniteType k R] (H : CharTwo.AffineGroup k R)
+    (h : CharTwo.AffineGroup.Reductive H),
+  Article.evaluation H _ :=
+  _
+
+theorem Article.A_fields :
+  forall {K A : Type 0} [inst._@.CharTwo.Audit.Statements.3242906729._hygCtx._hyg.5 : Field K]
+    [inst._@.CharTwo.Audit.Statements.3242906729._hygCtx._hyg.8 : CharP K (OfNat.ofNat 2)]
+    [inst._@.CharTwo.Audit.Statements.3242906729._hygCtx._hyg.12 : CommRing A]
+    [inst._@.CharTwo.Audit.Statements.3242906729._hygCtx._hyg.15 : Algebra K A]
+    [inst._@.CharTwo.Audit.Statements.3242906729._hygCtx._hyg.19 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A}
+    (h : CharTwo.AffineGroup.Reductive G),
+  Article.evaluation G _ :=
+  _
+
+theorem Article.natural :
+  forall {K A B : Type 0} [inst._@.CharTwo.Audit.Statements.52762751._hygCtx._hyg.5 : Field K]
+    [inst._@.CharTwo.Audit.Statements.52762751._hygCtx._hyg.8 : CharP K (OfNat.ofNat 2)]
+    [inst._@.CharTwo.Audit.Statements.52762751._hygCtx._hyg.12 : CommRing A]
+    [inst._@.CharTwo.Audit.Statements.52762751._hygCtx._hyg.15 : Algebra K A]
+    [inst._@.CharTwo.Audit.Statements.52762751._hygCtx._hyg.19 : Algebra.FiniteType K A]
+    [inst._@.CharTwo.Audit.Statements.52762751._hygCtx._hyg.23 : CommRing B]
+    [inst._@.CharTwo.Audit.Statements.52762751._hygCtx._hyg.26 : Algebra K B]
+    [inst._@.CharTwo.Audit.Statements.52762751._hygCtx._hyg.30 : Algebra.FiniteType K B] {G : CharTwo.AffineGroup K A}
+    {J : CharTwo.AffineGroup K B} (h : CharTwo.AffineGroup.Reductive G) (k : CharTwo.AffineGroup.Reductive J)
+    (f : CharTwo.AffineGroup.Hom G J),
+  And
+    (ExistsUnique
+      (fun (x._@.CharTwo.Audit.Statements.52762751._hygCtx._hyg.56 : CharTwo.AffineGroup.DerivedMaps G _) => True))
+    (And
+      (ExistsUnique
+        (fun (x._@.CharTwo.Audit.Statements.52762751._hygCtx._hyg.78 : CharTwo.AffineGroup.DerivedMaps J _) => True))
+      (forall (e : CharTwo.AffineGroup.DerivedMaps G _) (d : CharTwo.AffineGroup.DerivedMaps J _),
+      And
+        (forall (x : CharTwo.AffineGroup.FirstExt J),
+        Eq (DFunLike.coe (CharTwo.AffineGroup.DerivedMaps.cup e) (DFunLike.coe (CharTwo.AffineGroup.Hom.pullExt f) x))
+          (DFunLike.coe (CharTwo.AffineGroup.Hom.pullNFirst _ f _)
+            (DFunLike.coe (CharTwo.AffineGroup.DerivedMaps.cup d) x)))
+        (And
+          (forall (x : CharTwo.AffineGroup.T J),
+          Eq (DFunLike.coe (CharTwo.AffineGroup.DerivedMaps.tate e) (DFunLike.coe (CharTwo.AffineGroup.Hom.pullT f) x))
+            (DFunLike.coe (CharTwo.AffineGroup.Hom.pullIFirst _ f _)
+              (DFunLike.coe (CharTwo.AffineGroup.DerivedMaps.tate d) x)))
+          (forall (x : CharTwo.AffineGroup.GrT J),
+          Eq
+            (DFunLike.coe (CharTwo.AffineGroup.DerivedMaps.symbol e)
+              (DFunLike.coe (CharTwo.AffineGroup.Hom.pullGrT f) x))
+            (DFunLike.coe (CharTwo.AffineGroup.Hom.pullExt f)
+              (DFunLike.coe (CharTwo.AffineGroup.DerivedMaps.symbol d) x)))))) :=
+  _
+
+theorem Article.intrinsic :
+  forall {K A : Type 0} [inst._@.CharTwo.Audit.Statements.3808448289._hygCtx._hyg.5 : Field K]
+    [inst._@.CharTwo.Audit.Statements.3808448289._hygCtx._hyg.8 : CharP K (OfNat.ofNat 2)]
+    [inst._@.CharTwo.Audit.Statements.3808448289._hygCtx._hyg.12 : CommRing A]
+    [inst._@.CharTwo.Audit.Statements.3808448289._hygCtx._hyg.15 : Algebra K A]
+    [inst._@.CharTwo.Audit.Statements.3808448289._hygCtx._hyg.19 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A}
+    (L : Type 0) [inst._@.CharTwo.Audit.Statements.3808448289._hygCtx._hyg.41 : Field L]
+    [inst._@.CharTwo.Audit.Statements.3808448289._hygCtx._hyg.44 : Algebra K L]
+    [inst._@.CharTwo.Audit.Statements.3808448289._hygCtx._hyg.48 : Algebra.IsAlgebraic K L]
+    [inst._@.CharTwo.Audit.Statements.3808448289._hygCtx._hyg.52 : IsAlgClosed L],
+  CharTwo.AffineGroup.IntrinsicCriterion (CharTwo.AffineGroup.extendField G L) → Exists
+    (fun (s : CharTwo.AffineGroup.Smooth G) => Article.evaluation G _) :=
+  _
+
+theorem Article.main_B :
+  forall {K A : Type 0} [inst._@.CharTwo.Audit.Statements.3385105176._hygCtx._hyg.5 : Field K]
+    [inst._@.CharTwo.Audit.Statements.3385105176._hygCtx._hyg.8 : CharP K (OfNat.ofNat 2)]
+    [inst._@.CharTwo.Audit.Statements.3385105176._hygCtx._hyg.12 : CommRing A]
+    [inst._@.CharTwo.Audit.Statements.3385105176._hygCtx._hyg.15 : Algebra K A]
+    [inst._@.CharTwo.Audit.Statements.3385105176._hygCtx._hyg.19 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A}
+    [inst._@.CharTwo.Audit.Statements.3385105176._hygCtx._hyg.40 : IsAlgClosed K] {F : CharTwo.AffineGroup.Flag G}
+    (h : CharTwo.AffineGroup.Reductive G) (d : CharTwo.AffineGroup.Flag.Data F),
+  Article.weights _ d :=
+  _
+
+theorem Article.at_pair :
+  forall {K A : Type 0} [inst._@.CharTwo.Audit.Statements.3680929891._hygCtx._hyg.5 : Field K]
+    [inst._@.CharTwo.Audit.Statements.3680929891._hygCtx._hyg.8 : CharP K (OfNat.ofNat 2)]
+    [inst._@.CharTwo.Audit.Statements.3680929891._hygCtx._hyg.12 : CommRing A]
+    [inst._@.CharTwo.Audit.Statements.3680929891._hygCtx._hyg.15 : Algebra K A]
+    [inst._@.CharTwo.Audit.Statements.3680929891._hygCtx._hyg.19 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A}
+    [inst._@.CharTwo.Audit.Statements.3680929891._hygCtx._hyg.40 : IsAlgClosed K]
+    (h : CharTwo.AffineGroup.SchemeCriterion G),
+  And (Exists (fun (r : Nat) => Nonempty (CharTwo.AffineGroup.SchemePairs G r)))
+    (forall {r : Nat} (f : CharTwo.AffineGroup.SplitMap G r) (hf : CharTwo.AffineGroup.SplitMap.ClosedImmersion f)
+      (hm : CharTwo.AffineGroup.SplitMap.Maximal f) (U : CharTwo.AffineGroup.SubgroupEquations G)
+      (hu : CharTwo.AffineGroup.SubgroupEquations.SchemeBorel U),
+    CharTwo.AffineGroup.SplitMap.InSubgroup f U → ExistsUnique
+      (fun (V : CharTwo.AffineGroup.SubgroupEquations G) =>
+      Exists
+        (fun (hv : CharTwo.AffineGroup.SubgroupEquations.SchemeBorel V) =>
+        Exists
+          (fun (e : CharTwo.AffineGroup.SplitMap.Opposite f U V) =>
+          let H : CharTwo.AffineGroup.Flag G := CharTwo.AffineGroup.SplitMap.flag _ _ _ _ _;
+          And
+            (Eq
+              (Max.max (CharTwo.AffineGroup.SubgroupEquations.ideal U) (CharTwo.AffineGroup.SubgroupEquations.ideal V))
+              (RingHom.ker (AlgHom.toRingHom (CharTwo.AffineGroup.SplitMap.pull f))))
+            (And (Nonempty (CharTwo.AffineGroup.Flag.Data H))
+              (forall (d : CharTwo.AffineGroup.Flag.Data H),
+              And (CharTwo.AffineGroup.Flag.Data.IndexConventions d _)
+                (And (CharTwo.AffineGroup.Flag.Data.InputTests d _ f) (Article.weights _ d)))))))) :=
+  _
+
+theorem Article.choices :
+  forall {K A : Type 0} [inst._@.CharTwo.Audit.Statements.2222858398._hygCtx._hyg.5 : Field K]
+    [inst._@.CharTwo.Audit.Statements.2222858398._hygCtx._hyg.8 : CharP K (OfNat.ofNat 2)]
+    [inst._@.CharTwo.Audit.Statements.2222858398._hygCtx._hyg.12 : CommRing A]
+    [inst._@.CharTwo.Audit.Statements.2222858398._hygCtx._hyg.15 : Algebra K A]
+    [inst._@.CharTwo.Audit.Statements.2222858398._hygCtx._hyg.19 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A}
+    [inst._@.CharTwo.Audit.Statements.2222858398._hygCtx._hyg.40 : IsAlgClosed K] (h : CharTwo.AffineGroup.Reductive G),
+  And (Nonempty (CharTwo.AffineGroup.Flag G))
+    (forall (H : CharTwo.AffineGroup.Flag G),
+    And (Nonempty (CharTwo.AffineGroup.Flag.Data H))
+      (forall (d : CharTwo.AffineGroup.Flag.Data H),
+      And (Article.weights _ d)
+        (forall (a : CharTwo.AffineGroup.Flag.P H),
+        CharTwo.AffineGroup.Flag.Data.RationalInduction d _ a
+          (CharTwo.AffineGroup.Hull.incl (CharTwo.AffineGroup.Flag.minus H))
+          (CharTwo.AffineGroup.Flag.Data.lowerCharacter d _ a)))) :=
+  _
+
+theorem CharTwo.relativeTheorem.{u_1} (K : Type 0) :
+  forall [inst._@.CharTwo.FamilyTheorem.277631219._hygCtx._hyg.3 : Field K]
+    [inst._@.CharTwo.FamilyTheorem.277631219._hygCtx._hyg.6 : CharP K (OfNat.ofNat 2)] {A : Type 0}
+    [inst._@.CharTwo.FamilyTheorem.277631219._hygCtx._hyg.11 : CommRing A]
+    [inst._@.CharTwo.FamilyTheorem.277631219._hygCtx._hyg.14 : Algebra K A]
+    [inst._@.CharTwo.FamilyTheorem.277631219._hygCtx._hyg.18 : Algebra.FiniteType K A] (G : CharTwo.AffineGroup K A)
+    (h : CharTwo.AffineGroup.Reductive G),
+  CharTwo.AffineGroup.Reductive.RelativeAt _ :=
+  _
+
+theorem CharTwo.strongRings (K : Type 0) :
+  forall [inst._@.CharTwo.Consequences.3594241824._hygCtx._hyg.34 : Field K]
+    [inst._@.CharTwo.Consequences.3594241824._hygCtx._hyg.37 : CharP K (OfNat.ofNat 2)]
+    [inst._@.CharTwo.Consequences.3594241824._hygCtx._hyg.41 : IsAlgClosed K] {A : Type 0}
+    [inst._@.CharTwo.Consequences.3594241824._hygCtx._hyg.45 : CommRing A]
+    [inst._@.CharTwo.Consequences.3594241824._hygCtx._hyg.48 : Algebra K A]
+    [inst._@.CharTwo.Consequences.3594241824._hygCtx._hyg.52 : Algebra.FiniteType K A] (G : CharTwo.AffineGroup K A),
+  CharTwo.AffineGroup.Reductive G → And (CharTwo.Singularities (CharTwo.AffineGroup.FirstExt G))
+    (And (CharTwo.Singularities (CharTwo.AffineGroup.T G))
+      (And
+        (CharTwo.Singularities
+          (Subtype
+            (fun (x : AddMonoidAlgebra (CharTwo.AffineGroup.T G) Int) =>
+            Membership.mem (CharTwo.AffineGroup.tateRees G) x)))
+        (forall (P : PrimeSpectrum (Polynomial K)),
+        CharTwo.Singularities
+          (CharTwo.Family.fiberAt
+            (Subtype
+              (fun (x : AddMonoidAlgebra (CharTwo.AffineGroup.T G) Int) =>
+              Membership.mem (CharTwo.AffineGroup.tateRees G) x)) P)))) :=
+  _
+
+theorem CharTwo.strongCorollary (K : Type 0) :
+  forall [inst._@.CharTwo.Consequences.3594241824._hygCtx._hyg.94 : Field K]
+    [inst._@.CharTwo.Consequences.3594241824._hygCtx._hyg.97 : CharP K (OfNat.ofNat 2)]
+    [inst._@.CharTwo.Consequences.3594241824._hygCtx._hyg.101 : IsAlgClosed K] {A : Type 0}
+    [inst._@.CharTwo.Consequences.3594241824._hygCtx._hyg.105 : CommRing A]
+    [inst._@.CharTwo.Consequences.3594241824._hygCtx._hyg.108 : Algebra K A]
+    [inst._@.CharTwo.Consequences.3594241824._hygCtx._hyg.112 : Algebra.FiniteType K A] (G : CharTwo.AffineGroup K A)
+    (h : CharTwo.AffineGroup.Reductive G) (F : CharTwo.AffineGroup.Flag G) (d : CharTwo.AffineGroup.Flag.Data F),
+  CharTwo.AffineGroup.Flag.Data.StrongAt d _ :=
+  _
+
+theorem CharTwo.theoremOrbit : CharTwo.TheoremOrbit := _
+
+theorem CharTwo.propositionDegrees : CharTwo.PropositionDegrees := _
+
+theorem CharTwo.corollaryParity : CharTwo.CorollaryParity := _
+
+theorem CharTwo.centralDescent (K : Type 0) :
+  forall [inst._@.CharTwo.Consequences.3594241824._hygCtx._hyg.392 : Field K]
+    [inst._@.CharTwo.Consequences.3594241824._hygCtx._hyg.395 : CharP K (OfNat.ofNat 2)]
+    [inst._@.CharTwo.Consequences.3594241824._hygCtx._hyg.399 : IsAlgClosed K],
+  CharTwo.CentralDescentStatement K :=
+  _
+
+theorem CharTwo.examples : CharTwo.ExamplesStatement := _
+
+theorem CharTwo.consequences.{v} : CharTwo.Consequences := _
+
+theorem CharTwo.highestTheorem : CharTwo.HighestTheorem := _
+
+theorem CharTwo.familyFieldsTheorem.{v} : CharTwo.FamilyFieldsStatement := _
+
+theorem CharTwo.Sp4.propositionSp4_anyField (K : Type 0) :
+  forall [inst._@.CharTwo.Examples.132586472._hygCtx._hyg.2377 : Field K]
+    [inst._@.CharTwo.Examples.132586472._hygCtx._hyg.2380 : CharP K (OfNat.ofNat 2)],
+  And
+    (Exists
+      (fun (x : CharTwo.AffineGroup.Point (CharTwo.Sp4.group K) K) =>
+      Exists (fun (y : CharTwo.AffineGroup.Point (CharTwo.Sp4.group K) K) => Ne (HMul.hMul x y) (HMul.hMul y x))))
+    (And (CharTwo.AffineGroup.Reductive (CharTwo.Sp4.group K))
+      (And (CharTwo.AffineGroup.EvaluationAndSymbols (CharTwo.Sp4.group K) _)
+        (And
+          (Eq
+            (Module.finrank K
+              (Subtype
+                (fun (x : CharTwo.AffineGroup.Dual (CharTwo.Sp4.group K)) =>
+                Membership.mem (CharTwo.AffineGroup.lie (CharTwo.Sp4.group K)) x))) (OfNat.ofNat 10))
+          (And
+            (forall (x :
+                Subtype
+                  (fun (x : CharTwo.AffineGroup.Dual (CharTwo.Sp4.group K)) =>
+                  Membership.mem (CharTwo.AffineGroup.lie (CharTwo.Sp4.group K)) x)),
+            Eq
+              (Subtype.val (DFunLike.coe (CharTwo.Sp4.lieSymEquiv K) (CharTwo.AffineGroup.rsq (CharTwo.Sp4.group K) x)))
+              (HMul.hMul (HMul.hMul (Subtype.val (DFunLike.coe (CharTwo.Sp4.lieSymEquiv K) x)) (CharTwo.Sp4.J K))
+                (Subtype.val (DFunLike.coe (CharTwo.Sp4.lieSymEquiv K) x))))
+            (And
+              (forall (i j : Fin (OfNat.ofNat 4)),
+              Eq
+                (DFunLike.coe (CharTwo.Differential.d (CharTwo.AffineGroup.polyD (CharTwo.Sp4.group K)))
+                  (CharTwo.Sp4.Z K i j))
+                (Finset.sum Finset.univ
+                  (fun (k : Fin (OfNat.ofNat 4)) =>
+                  HMul.hMul (CharTwo.Sp4.Z K i k) (CharTwo.Sp4.Z K (CharTwo.Sp4.swap k) j))))
+              (And
+                (forall (i : Fin (OfNat.ofNat 4)),
+                Eq
+                  (DFunLike.coe (CharTwo.Differential.d (CharTwo.AffineGroup.polyD (CharTwo.Sp4.group K)))
+                    (CharTwo.Sp4.Z K i i)) (OfNat.ofNat 0))
+                (And
+                  (And
+                    (Eq (CharTwo.Sp4.pCls K (OfNat.ofNat 0) (OfNat.ofNat 1))
+                      (CharTwo.Sp4.pCls K (OfNat.ofNat 2) (OfNat.ofNat 3)))
+                    (And
+                      (Eq
+                        (HAdd.hAdd
+                          (HAdd.hAdd
+                            (HMul.hMul (CharTwo.Sp4.vCls K (OfNat.ofNat 0))
+                              (CharTwo.Sp4.pCls K (OfNat.ofNat 1) (OfNat.ofNat 2)))
+                            (HMul.hMul (CharTwo.Sp4.vCls K (OfNat.ofNat 1))
+                              (CharTwo.Sp4.pCls K (OfNat.ofNat 0) (OfNat.ofNat 2))))
+                          (HMul.hMul (CharTwo.Sp4.vCls K (OfNat.ofNat 2))
+                            (CharTwo.Sp4.pCls K (OfNat.ofNat 0) (OfNat.ofNat 1)))) (OfNat.ofNat 0))
+                      (And
+                        (Eq
+                          (HAdd.hAdd
+                            (HAdd.hAdd
+                              (HMul.hMul (CharTwo.Sp4.vCls K (OfNat.ofNat 0))
+                                (CharTwo.Sp4.pCls K (OfNat.ofNat 1) (OfNat.ofNat 3)))
+                              (HMul.hMul (CharTwo.Sp4.vCls K (OfNat.ofNat 1))
+                                (CharTwo.Sp4.pCls K (OfNat.ofNat 0) (OfNat.ofNat 3))))
+                            (HMul.hMul (CharTwo.Sp4.vCls K (OfNat.ofNat 3))
+                              (CharTwo.Sp4.pCls K (OfNat.ofNat 0) (OfNat.ofNat 1)))) (OfNat.ofNat 0))
+                        (And
+                          (Eq
+                            (HAdd.hAdd
+                              (HAdd.hAdd
+                                (HMul.hMul (CharTwo.Sp4.vCls K (OfNat.ofNat 0))
+                                  (CharTwo.Sp4.pCls K (OfNat.ofNat 2) (OfNat.ofNat 3)))
+                                (HMul.hMul (CharTwo.Sp4.vCls K (OfNat.ofNat 2))
+                                  (CharTwo.Sp4.pCls K (OfNat.ofNat 0) (OfNat.ofNat 3))))
+                              (HMul.hMul (CharTwo.Sp4.vCls K (OfNat.ofNat 3))
+                                (CharTwo.Sp4.pCls K (OfNat.ofNat 0) (OfNat.ofNat 2)))) (OfNat.ofNat 0))
+                          (And
+                            (Eq
+                              (HAdd.hAdd
+                                (HAdd.hAdd
+                                  (HMul.hMul (CharTwo.Sp4.vCls K (OfNat.ofNat 1))
+                                    (CharTwo.Sp4.pCls K (OfNat.ofNat 2) (OfNat.ofNat 3)))
+                                  (HMul.hMul (CharTwo.Sp4.vCls K (OfNat.ofNat 2))
+                                    (CharTwo.Sp4.pCls K (OfNat.ofNat 1) (OfNat.ofNat 3))))
+                                (HMul.hMul (CharTwo.Sp4.vCls K (OfNat.ofNat 3))
+                                  (CharTwo.Sp4.pCls K (OfNat.ofNat 1) (OfNat.ofNat 2)))) (OfNat.ofNat 0))
+                            (Eq
+                              (HAdd.hAdd
+                                (HAdd.hAdd
+                                  (HMul.hMul (CharTwo.Sp4.pCls K (OfNat.ofNat 0) (OfNat.ofNat 1))
+                                    (CharTwo.Sp4.pCls K (OfNat.ofNat 2) (OfNat.ofNat 3)))
+                                  (HMul.hMul (CharTwo.Sp4.pCls K (OfNat.ofNat 0) (OfNat.ofNat 2))
+                                    (CharTwo.Sp4.pCls K (OfNat.ofNat 1) (OfNat.ofNat 3))))
+                                (HMul.hMul (CharTwo.Sp4.pCls K (OfNat.ofNat 0) (OfNat.ofNat 3))
+                                  (CharTwo.Sp4.pCls K (OfNat.ofNat 1) (OfNat.ofNat 2)))) (OfNat.ofNat 0)))))))
+                  (And
+                    (forall (x : Localization.Away (HMul.hMul (CharTwo.Sp4.f01 K) (CharTwo.Sp4.f42 K))),
+                    Exists
+                        (fun (a₁ : CharTwo.Sp4.B' K) =>
+                        Exists
+                          (fun (m : Nat) =>
+                          Eq
+                            (HMul.hMul x
+                              (DFunLike.coe
+                                (Algebra.algebraMap (CharTwo.Sp4.B' K)
+                                  (Localization.Away (HMul.hMul (CharTwo.Sp4.f01 K) (CharTwo.Sp4.f42 K))))
+                                (HPow.hPow (CharTwo.Sp4.f01 K) m)))
+                            (DFunLike.coe
+                              (Algebra.algebraMap (CharTwo.Sp4.B' K)
+                                (Localization.Away (HMul.hMul (CharTwo.Sp4.f01 K) (CharTwo.Sp4.f42 K)))) a₁))) →
+                    Exists
+                        (fun (a₂ : CharTwo.Sp4.B' K) =>
+                        Exists
+                          (fun (k : Nat) =>
+                          Eq
+                            (HMul.hMul x
+                              (DFunLike.coe
+                                (Algebra.algebraMap (CharTwo.Sp4.B' K)
+                                  (Localization.Away (HMul.hMul (CharTwo.Sp4.f01 K) (CharTwo.Sp4.f42 K))))
+                                (HPow.hPow (CharTwo.Sp4.f42 K) k)))
+                            (DFunLike.coe
+                              (Algebra.algebraMap (CharTwo.Sp4.B' K)
+                                (Localization.Away (HMul.hMul (CharTwo.Sp4.f01 K) (CharTwo.Sp4.f42 K)))) a₂))) →
+                    Exists
+                      (fun (b : CharTwo.Sp4.B' K) =>
+                      Eq x
+                        (DFunLike.coe
+                          (Algebra.algebraMap (CharTwo.Sp4.B' K)
+                            (Localization.Away (HMul.hMul (CharTwo.Sp4.f01 K) (CharTwo.Sp4.f42 K)))) b)))
+                    (And
+                      (forall (i : Fin (OfNat.ofNat 4)),
+                      Eq (DFunLike.coe (CharTwo.Sp4.presentationH K) (CharTwo.Sp4.vB K i)) (CharTwo.Sp4.vH K i))
+                      (And
+                        (forall (i j : Fin (OfNat.ofNat 4)),
+                        Eq (DFunLike.coe (CharTwo.Sp4.presentationH K) (CharTwo.Sp4.pB K i j)) (CharTwo.Sp4.pH K i j))
+                        (And
+                          (forall (i : Fin (OfNat.ofNat 4)),
+                          Eq (DFunLike.coe (CharTwo.Sp4.presentationExt K) (CharTwo.Sp4.vB K i)) (CharTwo.Sp4.vExt K i))
+                          (And
+                            (forall (i j : Fin (OfNat.ofNat 4)),
+                            Eq (DFunLike.coe (CharTwo.Sp4.presentationExt K) (CharTwo.Sp4.pB K i j))
+                              (CharTwo.Sp4.pExt K i j))
+                            (And
+                              (forall (q : Nat) (x : CharTwo.Sp4.B' K),
+                              Iff (Membership.mem (CharTwo.Sp4.degPiece K q) x)
+                                (Membership.mem (CharTwo.AffineGroup.Hq (CharTwo.Sp4.group K) q)
+                                  (DFunLike.coe (CharTwo.Sp4.presentationH K) x)))
+                              (And
+                                (forall (q : Nat) (x : CharTwo.Sp4.B' K),
+                                Iff (Membership.mem (CharTwo.Sp4.degPiece K q) x)
+                                  (Membership.mem (CharTwo.AffineGroup.FirstExtq (CharTwo.Sp4.group K) q)
+                                    (DFunLike.coe (CharTwo.Sp4.presentationExt K) x)))
+                                (And
+                                  (Eq
+                                    (Module.finrank K
+                                      (Subtype
+                                        (fun (x : CharTwo.AffineGroup.H (CharTwo.Sp4.group K)) =>
+                                        Membership.mem (CharTwo.AffineGroup.Hq (CharTwo.Sp4.group K) (OfNat.ofNat 1))
+                                          x))) (OfNat.ofNat 4))
+                                  (And
+                                    (Eq
+                                      (Module.finrank K
+                                        (Subtype
+                                          (fun (x :
+                                              CharTwo.Bar.Resolution.Ext
+                                                (CharTwo.AffineGroup.aug (CharTwo.Sp4.group K))) =>
+                                          Membership.mem
+                                            (CharTwo.AffineGroup.FirstExtq (CharTwo.Sp4.group K) (OfNat.ofNat 1)) x)))
+                                      (OfNat.ofNat 4))
+                                    (And
+                                      (Eq
+                                        (Module.finrank K
+                                          (Subtype
+                                            (fun (x : CharTwo.AffineGroup.H (CharTwo.Sp4.group K)) =>
+                                            Membership.mem
+                                              (CharTwo.AffineGroup.Hq (CharTwo.Sp4.group K) (OfNat.ofNat 2)) x)))
+                                        (OfNat.ofNat 15))
+                                      (Eq
+                                        (Module.finrank K
+                                          (Subtype
+                                            (fun (x :
+                                                CharTwo.Bar.Resolution.Ext
+                                                  (CharTwo.AffineGroup.aug (CharTwo.Sp4.group K))) =>
+                                            Membership.mem
+                                              (CharTwo.AffineGroup.FirstExtq (CharTwo.Sp4.group K) (OfNat.ofNat 2)) x)))
+                                        (OfNat.ofNat 15))))))))))))))))))) :=
+  _
+
+theorem CharTwo.Sp4.propositionSp4 (K : Type 0) :
+  forall [inst._@.CharTwo.Examples.132586472._hygCtx._hyg.3156 : Field K]
+    [inst._@.CharTwo.Examples.132586472._hygCtx._hyg.3159 : CharP K (OfNat.ofNat 2)]
+    [inst._@.CharTwo.Examples.132586472._hygCtx._hyg.3163 : IsAlgClosed K],
+  And (CharTwo.AffineGroup.Reductive (CharTwo.Sp4.group K))
+    (And
+      (Eq (CharTwo.AffineGroup.Flag.Data.roots (CharTwo.Sp4.stdData K))
+        (Insert.insert CharTwo.Sp4.α₁
+          (Insert.insert CharTwo.Sp4.α₂
+            (Insert.insert CharTwo.Sp4.α₁₂ (Singleton.singleton CharTwo.Sp4.α₂₁)))))
+      (And
+        (Eq (CharTwo.AffineGroup.Flag.Data.cascade (CharTwo.Sp4.stdData K))
+          (Insert.insert CharTwo.Sp4.α₂₁ (Singleton.singleton CharTwo.Sp4.α₂)))
+        (And (Eq (CharTwo.AffineGroup.Flag.Data.N (CharTwo.Sp4.stdData K)) (OfNat.ofNat 4))
+          (And (Eq (CharTwo.AffineGroup.Flag.Data.r (CharTwo.Sp4.stdData K)) (OfNat.ofNat 2))
+            (And (Eq (CharTwo.AffineGroup.Flag.Data.D (CharTwo.Sp4.stdData K)) (OfNat.ofNat 6))
+              (And
+                (Eq (CharTwo.AffineGroup.Flag.Data.η (CharTwo.Sp4.stdData K))
+                  (Matrix.vecCons (OfNat.ofNat 1) (Matrix.vecCons (OfNat.ofNat 1) Matrix.vecEmpty)))
+                (And
+                  (Eq (CharTwo.AffineGroup.Flag.Data.twiceRho (CharTwo.Sp4.stdData K))
+                    (Matrix.vecCons (OfNat.ofNat 3) (Matrix.vecCons (OfNat.ofNat 1) Matrix.vecEmpty)))
+                  (And
+                    (forall (a b : Nat),
+                    Eq
+                      (CharTwo.AffineGroup.Flag.Data.degree (CharTwo.Sp4.oppData K)
+                        (HAdd.hAdd (HSMul.hSMul a «CharTwo.Sp4.ω₁») (HSMul.hSMul b «CharTwo.Sp4.ω₂»)))
+                      (HAdd.hAdd (Nat.cast a) (HMul.hMul (OfNat.ofNat 2) (Nat.cast b))))
+                    (And
+                      (forall (a b : Nat),
+                      Eq
+                        (CharTwo.AffineGroup.Flag.Data.height (CharTwo.Sp4.oppData K)
+                          (HAdd.hAdd (HSMul.hSMul a «CharTwo.Sp4.ω₁») (HSMul.hSMul b «CharTwo.Sp4.ω₂»)))
+                        (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) (Nat.cast a)) (HMul.hMul (OfNat.ofNat 4) (Nat.cast b))))
+                      (And
+                        (forall (g : CharTwo.AffineGroup.Point (CharTwo.Sp4.group K) K),
+                        Iff (Membership.mem (CharTwo.AffineGroup.Flag.minus (CharTwo.Sp4.oppFlag K)) g)
+                          (CharTwo.Sp4.StabilizesFlag K (DFunLike.coe (CharTwo.Sp4.points K K) g)))
+                        (And
+                          (forall (g : CharTwo.AffineGroup.Point (CharTwo.Sp4.group K) K),
+                          Iff
+                            (Membership.mem
+                              (CharTwo.AffineGroup.AlgebraAction.stabilizer
+                                (CharTwo.AffineGroup.coneAction (CharTwo.Sp4.group K) _)
+                                (CharTwo.AffineGroup.coneEval (CharTwo.Sp4.X_lie K) _)) g)
+                            (CharTwo.Sp4.FixesPair K (DFunLike.coe (CharTwo.Sp4.points K K) g)))
+                          (And
+                            (Eq
+                              (SetLike.coe
+                                (CharTwo.AffineGroup.AlgebraAction.stabilizer
+                                  (CharTwo.AffineGroup.coneAction (CharTwo.Sp4.group K) _)
+                                  (CharTwo.AffineGroup.coneEval (CharTwo.Sp4.X_lie K) _)))
+                              (CharTwo.AffineGroup.Flag.Uminus (CharTwo.Sp4.oppFlag K)))
+                            (And
+                              (forall (b : CharTwo.Sp4.B' K),
+                              Eq
+                                (DFunLike.coe
+                                  (CharTwo.AffineGroup.AlgebraAction.pullOrbit
+                                    (CharTwo.AffineGroup.coneAction (CharTwo.Sp4.group K) _)
+                                    (CharTwo.AffineGroup.coneEval (CharTwo.Sp4.X_lie K) _)
+                                    (CharTwo.AffineGroup.evalHFirst (CharTwo.Sp4.group K) _))
+                                  (CharTwo.Untwist.val (DFunLike.coe (CharTwo.Sp4.presentationUntwistH K) b)))
+                                (HPow.hPow (DFunLike.coe (CharTwo.Sp4.orbMap K) b) (OfNat.ofNat 2)))
+                              (And
+                                (forall (b : CharTwo.Sp4.B' K),
+                                Eq
+                                  (DFunLike.coe
+                                    (CharTwo.AffineGroup.AlgebraAction.orbitRoot
+                                      (CharTwo.AffineGroup.coneAction (CharTwo.Sp4.group K) _)
+                                      (CharTwo.AffineGroup.coneEval (CharTwo.Sp4.X_lie K) _)
+                                      (CharTwo.AffineGroup.evalHFirst (CharTwo.Sp4.group K) _) _)
+                                    (DFunLike.coe (CharTwo.Sp4.presentationUntwistH K) b))
+                                  (DFunLike.coe (CharTwo.Sp4.orbMap K) b))
+                                (And
+                                  (forall (i : Fin (OfNat.ofNat 4)),
+                                  And
+                                    (Eq (DFunLike.coe (CharTwo.Sp4.presentationH K) (CharTwo.Sp4.vB K i))
+                                      (CharTwo.Sp4.vH K i))
+                                    (Eq (DFunLike.coe (CharTwo.Sp4.presentationExt K) (CharTwo.Sp4.vB K i))
+                                      (CharTwo.Sp4.vExt K i)))
+                                  (And
+                                    (forall (i j : Fin (OfNat.ofNat 4)),
+                                    And
+                                      (Eq (DFunLike.coe (CharTwo.Sp4.presentationH K) (CharTwo.Sp4.pB K i j))
+                                        (CharTwo.Sp4.pH K i j))
+                                      (Eq (DFunLike.coe (CharTwo.Sp4.presentationExt K) (CharTwo.Sp4.pB K i j))
+                                        (CharTwo.Sp4.pExt K i j)))
+                                    (And
+                                      (forall (q : Nat) (x : CharTwo.Sp4.B' K),
+                                      Iff (Membership.mem (CharTwo.Sp4.degPiece K q) x)
+                                        (Membership.mem (CharTwo.AffineGroup.Hq (CharTwo.Sp4.group K) q)
+                                          (DFunLike.coe (CharTwo.Sp4.presentationH K) x)))
+                                      (And
+                                        (forall (q : Nat) (x : CharTwo.Sp4.B' K),
+                                        Iff (Membership.mem (CharTwo.Sp4.degPiece K q) x)
+                                          (Membership.mem (CharTwo.AffineGroup.FirstExtq (CharTwo.Sp4.group K) q)
+                                            (DFunLike.coe (CharTwo.Sp4.presentationExt K) x)))
+                                        (And
+                                          (forall (g : CharTwo.AffineGroup.Point (CharTwo.Sp4.group K) K)
+                                            (t :
+                                              CharTwo.TorusPoints K
+                                                (CharTwo.AffineGroup.Flag.rank (CharTwo.Sp4.oppFlag K)))
+                                            (i : Fin (OfNat.ofNat 4)),
+                                          Eq
+                                            (DFunLike.coe
+                                              (CharTwo.AffineGroup.Point.eval
+                                                (HMul.hMul g
+                                                  (DFunLike.coe
+                                                    (CharTwo.AffineGroup.Torus.τ
+                                                      (CharTwo.AffineGroup.Flag.T (CharTwo.Sp4.oppFlag K))) t)))
+                                              (CharTwo.Sp4.orbV K i))
+                                            (HMul.hMul
+                                              (Units.val (CharTwo.Lattice.character (Neg.neg «CharTwo.Sp4.ω₁») t))
+                                              (DFunLike.coe (CharTwo.AffineGroup.Point.eval g) (CharTwo.Sp4.orbV K i))))
+                                          (And
+                                            (forall (g : CharTwo.AffineGroup.Point (CharTwo.Sp4.group K) K)
+                                              (t :
+                                                CharTwo.TorusPoints K
+                                                  (CharTwo.AffineGroup.Flag.rank (CharTwo.Sp4.oppFlag K)))
+                                              (i j : Fin (OfNat.ofNat 4)),
+                                            Eq
+                                              (DFunLike.coe
+                                                (CharTwo.AffineGroup.Point.eval
+                                                  (HMul.hMul g
+                                                    (DFunLike.coe
+                                                      (CharTwo.AffineGroup.Torus.τ
+                                                        (CharTwo.AffineGroup.Flag.T (CharTwo.Sp4.oppFlag K))) t)))
+                                                (CharTwo.Sp4.orbP K i j))
+                                              (HMul.hMul
+                                                (Units.val
+                                                  (CharTwo.Lattice.character (Neg.neg «CharTwo.Sp4.ω₂») t))
+                                                (DFunLike.coe (CharTwo.AffineGroup.Point.eval g)
+                                                  (CharTwo.Sp4.orbP K i j))))
+                                            (And
+                                              (forall (a b : Nat)
+                                                (g : CharTwo.AffineGroup.Point (CharTwo.Sp4.group K) K)
+                                                (u :
+                                                  Subtype
+                                                    (fun (x :
+                                                        CharTwo.Untwist K
+                                                          (CharTwo.AffineGroup.H (CharTwo.Sp4.group K))) =>
+                                                    Membership.mem (CharTwo.Sp4.untwistBidegPiece K a b) x)),
+                                              Exists
+                                                (fun (hu :
+                                                    Membership.mem (CharTwo.Sp4.untwistBidegPiece K a b)
+                                                      (DFunLike.coe
+                                                        (CharTwo.AffineGroup.AlgebraAction.act
+                                                          (CharTwo.AffineGroup.cupUntwist (CharTwo.Sp4.group K) _) g)
+                                                        (Subtype.val u))) =>
+                                                Eq
+                                                  (DFunLike.coe (CharTwo.Sp4.untwistBidegEquivNabla K a b)
+                                                    (Subtype.mk
+                                                      (DFunLike.coe
+                                                        (CharTwo.AffineGroup.AlgebraAction.act
+                                                          (CharTwo.AffineGroup.cupUntwist (CharTwo.Sp4.group K) _) g)
+                                                        (Subtype.val u)) _))
+                                                  (DFunLike.coe
+                                                    (DFunLike.coe
+                                                      (CharTwo.AffineGroup.inducedAct
+                                                        (CharTwo.AffineGroup.Flag.Data.weights (CharTwo.Sp4.oppData K))
+                                                        (HAdd.hAdd (HSMul.hSMul a «CharTwo.Sp4.ω₁»)
+                                                          (HSMul.hSMul b «CharTwo.Sp4.ω₂»))) g)
+                                                    (DFunLike.coe (CharTwo.Sp4.untwistBidegEquivNabla K a b) u))))
+                                              (And
+                                                (Eq
+                                                  (CharTwo.Untwist.sub
+                                                    (CharTwo.AffineGroup.Hq (CharTwo.Sp4.group K) (OfNat.ofNat 2)))
+                                                  (Max.max
+                                                    (CharTwo.Sp4.untwistBidegPiece K (OfNat.ofNat 2) (OfNat.ofNat 0))
+                                                    (CharTwo.Sp4.untwistBidegPiece K (OfNat.ofNat 0) (OfNat.ofNat 1))))
+                                                (And
+                                                  (Disjoint
+                                                    (CharTwo.Sp4.untwistBidegPiece K (OfNat.ofNat 2) (OfNat.ofNat 0))
+                                                    (CharTwo.Sp4.untwistBidegPiece K (OfNat.ofNat 0) (OfNat.ofNat 1)))
+                                                  (And
+                                                    (Eq
+                                                      (CharTwo.AffineGroup.Flag.Data.height (CharTwo.Sp4.oppData K)
+                                                        (HSMul.hSMul (OfNat.ofNat 2) «CharTwo.Sp4.ω₁»))
+                                                      (OfNat.ofNat 6))
+                                                    (And
+                                                      (Eq
+                                                        (Module.finrank K
+                                                          (Subtype
+                                                            (fun (x :
+                                                                CharTwo.AffineGroup.Point (CharTwo.Sp4.group K) K →
+                                                                K) =>
+                                                            Membership.mem
+                                                              (CharTwo.AffineGroup.Flag.Data.nabla
+                                                                (CharTwo.Sp4.oppData K)
+                                                                (HSMul.hSMul (OfNat.ofNat 2) «CharTwo.Sp4.ω₁»))
+                                                              x))) (OfNat.ofNat 10))
+                                                      (And
+                                                        (Eq
+                                                          (CharTwo.Sp4.untwistBidegPiece K (OfNat.ofNat 2)
+                                                            (OfNat.ofNat 0))
+                                                          (Submodule.span K
+                                                            (Set.ofPred
+                                                              (fun (u :
+                                                                  CharTwo.Untwist K
+                                                                    (CharTwo.AffineGroup.H (CharTwo.Sp4.group K))) =>
+                                                              Exists
+                                                                (fun (i : Fin (OfNat.ofNat 4)) =>
+                                                                Exists
+                                                                  (fun (j : Fin (OfNat.ofNat 4)) =>
+                                                                  Eq u
+                                                                    (DFunLike.coe
+                                                                      (CharTwo.Untwist.of K
+                                                                        (CharTwo.AffineGroup.H (CharTwo.Sp4.group K)))
+                                                                      (HMul.hMul (CharTwo.Sp4.vH K i)
+                                                                        (CharTwo.Sp4.vH K j)))))))))
+                                                        (And
+                                                          (Eq
+                                                            (CharTwo.AffineGroup.Flag.Data.height
+                                                              (CharTwo.Sp4.oppData K) «CharTwo.Sp4.ω₂»)
+                                                            (OfNat.ofNat 4))
+                                                          (And
+                                                            (Eq
+                                                              (Module.finrank K
+                                                                (Subtype
+                                                                  (fun (x :
+                                                                      CharTwo.AffineGroup.Point (CharTwo.Sp4.group K)
+                                                                          K →
+                                                                      K) =>
+                                                                  Membership.mem
+                                                                    (CharTwo.AffineGroup.Flag.Data.nabla
+                                                                      (CharTwo.Sp4.oppData K) «CharTwo.Sp4.ω₂»)
+                                                                    x))) (OfNat.ofNat 5))
+                                                            (And
+                                                              (Eq
+                                                                (CharTwo.Sp4.untwistBidegPiece K (OfNat.ofNat 0)
+                                                                  (OfNat.ofNat 1))
+                                                                (Submodule.span K
+                                                                  (Insert.insert
+                                                                    (DFunLike.coe
+                                                                      (CharTwo.Untwist.of K
+                                                                        (CharTwo.AffineGroup.H (CharTwo.Sp4.group K)))
+                                                                      (CharTwo.Sp4.pH K (OfNat.ofNat 0)
+                                                                        (OfNat.ofNat 1)))
+                                                                    (Insert.insert
+                                                                      (DFunLike.coe
+                                                                        (CharTwo.Untwist.of K
+                                                                          (CharTwo.AffineGroup.H (CharTwo.Sp4.group K)))
+                                                                        (CharTwo.Sp4.pH K (OfNat.ofNat 0)
+                                                                          (OfNat.ofNat 2)))
+                                                                      (Insert.insert
+                                                                        (DFunLike.coe
+                                                                          (CharTwo.Untwist.of K
+                                                                            (CharTwo.AffineGroup.H
+                                                                              (CharTwo.Sp4.group K)))
+                                                                          (CharTwo.Sp4.pH K (OfNat.ofNat 0)
+                                                                            (OfNat.ofNat 3)))
+                                                                        (Insert.insert
+                                                                          (DFunLike.coe
+                                                                            (CharTwo.Untwist.of K
+                                                                              (CharTwo.AffineGroup.H
+                                                                                (CharTwo.Sp4.group K)))
+                                                                            (CharTwo.Sp4.pH K (OfNat.ofNat 1)
+                                                                              (OfNat.ofNat 2)))
+                                                                          (Singleton.singleton
+                                                                            (DFunLike.coe
+                                                                              (CharTwo.Untwist.of K
+                                                                                (CharTwo.AffineGroup.H
+                                                                                  (CharTwo.Sp4.group K)))
+                                                                              (CharTwo.Sp4.pH K (OfNat.ofNat 1)
+                                                                                (OfNat.ofNat 3))))))))))
+                                                              (And
+                                                                (Eq
+                                                                  (Module.finrank K
+                                                                    (Subtype
+                                                                      (fun (x :
+                                                                          CharTwo.AffineGroup.H
+                                                                            (CharTwo.Sp4.group K)) =>
+                                                                      Membership.mem
+                                                                        (CharTwo.AffineGroup.Hq (CharTwo.Sp4.group K)
+                                                                          (OfNat.ofNat 2)) x))) (OfNat.ofNat 15))
+                                                                (Eq
+                                                                  (Module.finrank K
+                                                                    (Subtype
+                                                                      (fun (x :
+                                                                          CharTwo.Bar.Resolution.Ext
+                                                                            (CharTwo.AffineGroup.aug
+                                                                              (CharTwo.Sp4.group K))) =>
+                                                                      Membership.mem
+                                                                        (CharTwo.AffineGroup.FirstExtq
+                                                                          (CharTwo.Sp4.group K) (OfNat.ofNat 2)) x)))
+                                                                  (OfNat.ofNat 15)))))))))))))))))))))))))))))))) :=
+  _
+
+theorem CharTwo.G2SL4.exampleChangeType_anyField (K : Type 0) :
+  forall [inst._@.CharTwo.Examples.132586472._hygCtx._hyg.4505 : Field K]
+    [inst._@.CharTwo.Examples.132586472._hygCtx._hyg.4508 : CharP K (OfNat.ofNat 2)],
+  CharTwo.G2SL4.ExampleChangeTypeAnyField K :=
+  _
+
+theorem CharTwo.G2SL4.exampleChangeType (K : Type 0) :
+  forall [inst._@.CharTwo.Examples.132586472._hygCtx._hyg.4517 : Field K]
+    [inst._@.CharTwo.Examples.132586472._hygCtx._hyg.4520 : CharP K (OfNat.ofNat 2)]
+    [inst._@.CharTwo.Examples.132586472._hygCtx._hyg.4524 : IsAlgClosed K],
+  CharTwo.G2SL4.ExampleChangeType K :=
+  _
+
+theorem CharTwo.Spin.exampleSpin_cocycles (K : Type 0) :
+  forall [inst._@.CharTwo.ExampleSpin.3001633022._hygCtx._hyg.3 : Field K]
+    [inst._@.CharTwo.ExampleSpin.3001633022._hygCtx._hyg.6 : CharP K (OfNat.ofNat 2)],
+  And
+    (forall {n : Nat} (R : CharTwo.DegreeTable.CartanSystem n) (w : Fin n → Int),
+    CharTwo.Spin.IsSimplyLaced R → CharTwo.Spin.IsSelfDualMinuscule R w → And
+      (Eq (CharTwo.DegreeTable.CartanSystem.B R (CharTwo.Spin.twoLamVec R w) (CharTwo.Spin.twoLamVec R w))
+        (HMul.hMul (OfNat.ofNat 2) (Nat.cast (Finset.card (CharTwo.Spin.cascadeSupport R w)))))
+      (And
+        (forall (M :
+            Multiset
+              (Subtype (fun (x : Fin n → Int) => Membership.mem (CharTwo.DegreeTable.CartanSystem.posRoots R) x))),
+        Eq (Multiset.card M) (Finset.card (CharTwo.Spin.cascadeSupport R w)) → Eq
+            (Multiset.sum (Multiset.map Subtype.val M)) (CharTwo.Spin.twoLamVec R w) →
+        And
+          (forall (β :
+              Subtype (fun (x : Fin n → Int) => Membership.mem (CharTwo.DegreeTable.CartanSystem.posRoots R) x)),
+          Membership.mem M β → Eq (CharTwo.Spin.wtPair w (Subtype.val β)) (OfNat.ofNat 1))
+          (And (Multiset.Nodup M)
+            (forall (β :
+                Subtype (fun (x : Fin n → Int) => Membership.mem (CharTwo.DegreeTable.CartanSystem.posRoots R) x))
+              (a._@._internal._hyg.0 : Membership.mem M β)
+              (γ :
+                Subtype (fun (x : Fin n → Int) => Membership.mem (CharTwo.DegreeTable.CartanSystem.posRoots R) x)),
+            Membership.mem M γ → Ne β γ → Eq
+              (CharTwo.DegreeTable.CartanSystem.B R (Subtype.val β) (Subtype.val γ)) (OfNat.ofNat 0))))
+        (And
+          (Eq (DFunLike.coe (CharTwo.Spin.chevDer R K) (CharTwo.Spin.partPoly R K (CharTwo.Spin.minPartSet R w)))
+            (OfNat.ofNat 0))
+          (And
+            (Eq
+              (DFunLike.coe (CharTwo.Spin.borelDer R K) (CharTwo.Spin.partPolyBorel R K (CharTwo.Spin.minPartSet R w)))
+              (OfNat.ofNat 0))
+            (And
+              (forall (α :
+                  Subtype (fun (x : Fin n → Int) => Membership.mem (CharTwo.DegreeTable.CartanSystem.posRoots R) x))
+                (t : K),
+              Eq
+                (DFunLike.coe (CharTwo.Spin.posRootAction R K α t)
+                  (CharTwo.Spin.partPolyQB R K (CharTwo.Spin.minPartSet R w)))
+                (CharTwo.Spin.partPolyQB R K (CharTwo.Spin.minPartSet R w)))
+              (Eq
+                (DFunLike.coe (CharTwo.Spin.cascadeEval R K) (CharTwo.Spin.partPoly R K (CharTwo.Spin.minPartSet R w)))
+                (OfNat.ofNat 1)))))))
+    (And
+      (forall (m : Nat) (hm : LE.le (OfNat.ofNat 1) m),
+      And
+        (Eq
+          (Finset.card
+            (CharTwo.Spin.minPartSet
+              (CharTwo.DegreeTable.typeA (HSub.hSub (HMul.hMul (OfNat.ofNat 2) m) (OfNat.ofNat 1)))
+              (CharTwo.Spin.midWeightA m _))) (Nat.factorial m))
+        (And
+          (Eq
+            (CharTwo.Spin.partPoly (CharTwo.DegreeTable.typeA (HSub.hSub (HMul.hMul (OfNat.ofNat 2) m) (OfNat.ofNat 1)))
+              K
+              (CharTwo.Spin.minPartSet
+                (CharTwo.DegreeTable.typeA (HSub.hSub (HMul.hMul (OfNat.ofNat 2) m) (OfNat.ofNat 1)))
+                (CharTwo.Spin.midWeightA m _))) (Matrix.det (CharTwo.Spin.lowerLeftMatrix K m _)))
+          (And
+            (Eq
+              (DFunLike.coe
+                (CharTwo.Spin.chevDer
+                  (CharTwo.DegreeTable.typeA (HSub.hSub (HMul.hMul (OfNat.ofNat 2) m) (OfNat.ofNat 1))) K)
+                (Matrix.det (CharTwo.Spin.lowerLeftMatrix K m _))) (OfNat.ofNat 0))
+            (And
+              (Eq
+                (DFunLike.coe
+                  (CharTwo.Spin.borelDer
+                    (CharTwo.DegreeTable.typeA (HSub.hSub (HMul.hMul (OfNat.ofNat 2) m) (OfNat.ofNat 1))) K)
+                  (Matrix.det (CharTwo.Spin.lowerLeftMatrixBorel K m _))) (OfNat.ofNat 0))
+              (And
+                (forall (α :
+                    Subtype
+                      (fun (x : Fin (HSub.hSub (HMul.hMul (OfNat.ofNat 2) m) (OfNat.ofNat 1)) → Int) =>
+                      Membership.mem
+                        (CharTwo.DegreeTable.CartanSystem.posRoots
+                          (CharTwo.DegreeTable.typeA (HSub.hSub (HMul.hMul (OfNat.ofNat 2) m) (OfNat.ofNat 1)))) x))
+                  (t : K),
+                Eq
+                  (DFunLike.coe
+                    (CharTwo.Spin.posRootAction
+                      (CharTwo.DegreeTable.typeA (HSub.hSub (HMul.hMul (OfNat.ofNat 2) m) (OfNat.ofNat 1))) K α t)
+                    (Matrix.det (CharTwo.Spin.lowerLeftMatrixQB K m _)))
+                  (Matrix.det (CharTwo.Spin.lowerLeftMatrixQB K m _)))
+                (Eq
+                  (DFunLike.coe
+                    (CharTwo.Spin.cascadeEval
+                      (CharTwo.DegreeTable.typeA (HSub.hSub (HMul.hMul (OfNat.ofNat 2) m) (OfNat.ofNat 1))) K)
+                    (Matrix.det (CharTwo.Spin.lowerLeftMatrix K m _))) (OfNat.ofNat 1)))))))
+      (And
+        (And
+          (forall (m : Nat) (hm : LE.le (OfNat.ofNat 2) m),
+          And
+            (Eq
+              (Finset.card
+                (CharTwo.Spin.minPartSet (CharTwo.DegreeTable.typeD (HMul.hMul (OfNat.ofNat 2) m) _)
+                  (CharTwo.Spin.spinWeightD m _)))
+              (CharTwo.Spin.doubleFactorial (HSub.hSub (HMul.hMul (OfNat.ofNat 2) m) (OfNat.ofNat 1))))
+            (And
+              (Eq
+                (CharTwo.Spin.partPoly (CharTwo.DegreeTable.typeD (HMul.hMul (OfNat.ofNat 2) m) _) K
+                  (CharTwo.Spin.minPartSet (CharTwo.DegreeTable.typeD (HMul.hMul (OfNat.ofNat 2) m) _)
+                    (CharTwo.Spin.spinWeightD m _))) (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixD K m _)))
+              (And
+                (Eq
+                  (DFunLike.coe (CharTwo.Spin.chevDer (CharTwo.DegreeTable.typeD (HMul.hMul (OfNat.ofNat 2) m) _) K)
+                    (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixD K m _))) (OfNat.ofNat 0))
+                (And
+                  (Eq
+                    (DFunLike.coe (CharTwo.Spin.borelDer (CharTwo.DegreeTable.typeD (HMul.hMul (OfNat.ofNat 2) m) _) K)
+                      (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixDBorel K m _))) (OfNat.ofNat 0))
+                  (And
+                    (forall (α :
+                        Subtype
+                          (fun (x : Fin (HMul.hMul (OfNat.ofNat 2) m) → Int) =>
+                          Membership.mem
+                            (CharTwo.DegreeTable.CartanSystem.posRoots
+                              (CharTwo.DegreeTable.typeD (HMul.hMul (OfNat.ofNat 2) m) _)) x)) (t : K),
+                    Eq
+                      (DFunLike.coe
+                        (CharTwo.Spin.posRootAction (CharTwo.DegreeTable.typeD (HMul.hMul (OfNat.ofNat 2) m) _) K α t)
+                        (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixDQB K m _)))
+                      (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixDQB K m _)))
+                    (Eq
+                      (DFunLike.coe
+                        (CharTwo.Spin.cascadeEval (CharTwo.DegreeTable.typeD (HMul.hMul (OfNat.ofNat 2) m) _) K)
+                        (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixD K m _))) (OfNat.ofNat 1)))))))
+          (And
+            (Eq
+              (Finset.card
+                (CharTwo.Spin.minPartSet (CharTwo.DegreeTable.typeD (OfNat.ofNat 4) _)
+                  (CharTwo.Spin.spinWeightD (OfNat.ofNat 2) _))) (OfNat.ofNat 3))
+            (And
+              (Eq
+                (Finset.card
+                  (CharTwo.Spin.cascadeSupport (CharTwo.DegreeTable.typeD (OfNat.ofNat 4) _)
+                    (CharTwo.Spin.spinWeightD (OfNat.ofNat 2) _))) (OfNat.ofNat 2))
+              (And
+                (Eq
+                  (DFunLike.coe (CharTwo.Spin.chevDer (CharTwo.DegreeTable.typeD (OfNat.ofNat 4) _) K)
+                    (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixD K (OfNat.ofNat 2) _))) (OfNat.ofNat 0))
+                (And
+                  (Eq
+                    (DFunLike.coe (CharTwo.Spin.borelDer (CharTwo.DegreeTable.typeD (OfNat.ofNat 4) _) K)
+                      (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixDBorel K (OfNat.ofNat 2) _))) (OfNat.ofNat 0))
+                  (Eq
+                    (DFunLike.coe (CharTwo.Spin.cascadeEval (CharTwo.DegreeTable.typeD (OfNat.ofNat 4) _) K)
+                      (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixD K (OfNat.ofNat 2) _))) (OfNat.ofNat 1)))))))
+        (And
+          (And
+            (forall (n : Nat) (hn : LE.le (OfNat.ofNat 3) n),
+            And
+              (Eq (Finset.card (CharTwo.Spin.minPartSet (CharTwo.DegreeTable.typeB n) (CharTwo.Spin.spinWeightB n _)))
+                (CharTwo.Spin.doubleFactorial
+                  (HSub.hSub (HMul.hMul (OfNat.ofNat 2) (CharTwo.Spin.halfB n)) (OfNat.ofNat 1))))
+              (And
+                (Eq
+                  (CharTwo.Spin.partPoly (CharTwo.DegreeTable.typeB n) K
+                    (CharTwo.Spin.minPartSet (CharTwo.DegreeTable.typeB n) (CharTwo.Spin.spinWeightB n _)))
+                  (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixB K n)))
+                (And
+                  (Eq
+                    (DFunLike.coe (CharTwo.Spin.chevDer (CharTwo.DegreeTable.typeB n) K)
+                      (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixB K n))) (OfNat.ofNat 0))
+                  (And
+                    (Eq
+                      (DFunLike.coe (CharTwo.Spin.borelDer (CharTwo.DegreeTable.typeB n) K)
+                        (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixBBorel K n))) (OfNat.ofNat 0))
+                    (And
+                      (forall (α :
+                          Subtype
+                            (fun (x : Fin n → Int) =>
+                            Membership.mem (CharTwo.DegreeTable.CartanSystem.posRoots (CharTwo.DegreeTable.typeB n)) x))
+                        (t : K),
+                      Eq
+                        (DFunLike.coe (CharTwo.Spin.posRootAction (CharTwo.DegreeTable.typeB n) K α t)
+                          (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixBQB K n)))
+                        (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixBQB K n)))
+                      (Eq
+                        (DFunLike.coe (CharTwo.Spin.cascadeEval (CharTwo.DegreeTable.typeB n) K)
+                          (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixB K n))) (OfNat.ofNat 1)))))))
+            (And
+              (forall (j : Nat) (hj : LE.le (OfNat.ofNat 1) j),
+              And
+                (Eq (CharTwo.Spin.halfB (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) j) (OfNat.ofNat 1)))
+                  (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) j) (OfNat.ofNat 1)))
+                (And
+                  (Eq
+                    (Finset.card
+                      (CharTwo.Spin.minPartSet
+                        (CharTwo.DegreeTable.typeB (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) j) (OfNat.ofNat 1)))
+                        (CharTwo.Spin.spinWeightB (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) j) (OfNat.ofNat 1)) _)))
+                    (CharTwo.Spin.doubleFactorial (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) j) (OfNat.ofNat 1))))
+                  (And
+                    (Eq
+                      (DFunLike.coe
+                        (CharTwo.Spin.chevDer
+                          (CharTwo.DegreeTable.typeB (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) j) (OfNat.ofNat 1))) K)
+                        (CharTwo.Spin.pfaffian
+                          (CharTwo.Spin.pfaffianMatrixB K (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) j) (OfNat.ofNat 1)))))
+                      (OfNat.ofNat 0))
+                    (And
+                      (Eq
+                        (DFunLike.coe
+                          (CharTwo.Spin.borelDer
+                            (CharTwo.DegreeTable.typeB (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) j) (OfNat.ofNat 1))) K)
+                          (CharTwo.Spin.pfaffian
+                            (CharTwo.Spin.pfaffianMatrixBBorel K
+                              (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) j) (OfNat.ofNat 1))))) (OfNat.ofNat 0))
+                      (Eq
+                        (DFunLike.coe
+                          (CharTwo.Spin.cascadeEval
+                            (CharTwo.DegreeTable.typeB (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) j) (OfNat.ofNat 1))) K)
+                          (CharTwo.Spin.pfaffian
+                            (CharTwo.Spin.pfaffianMatrixB K (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) j) (OfNat.ofNat 1)))))
+                        (OfNat.ofNat 1))))))
+              (And
+                (And
+                  (Eq
+                    (Finset.card
+                      (CharTwo.Spin.minPartSet (CharTwo.DegreeTable.typeB (OfNat.ofNat 3))
+                        (CharTwo.Spin.spinWeightB (OfNat.ofNat 3) _))) (OfNat.ofNat 3))
+                  (And
+                    (Eq
+                      (DFunLike.coe (CharTwo.Spin.chevDer (CharTwo.DegreeTable.typeB (OfNat.ofNat 3)) K)
+                        (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixB K (OfNat.ofNat 3)))) (OfNat.ofNat 0))
+                    (And
+                      (Eq
+                        (DFunLike.coe (CharTwo.Spin.borelDer (CharTwo.DegreeTable.typeB (OfNat.ofNat 3)) K)
+                          (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixBBorel K (OfNat.ofNat 3))))
+                        (OfNat.ofNat 0))
+                      (Eq
+                        (DFunLike.coe (CharTwo.Spin.cascadeEval (CharTwo.DegreeTable.typeB (OfNat.ofNat 3)) K)
+                          (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixB K (OfNat.ofNat 3)))) (OfNat.ofNat 1)))))
+                (And
+                  (Eq
+                    (Finset.card
+                      (CharTwo.Spin.minPartSet (CharTwo.DegreeTable.typeB (OfNat.ofNat 4))
+                        (CharTwo.Spin.spinWeightB (OfNat.ofNat 4) _))) (OfNat.ofNat 3))
+                  (And
+                    (Eq
+                      (DFunLike.coe (CharTwo.Spin.chevDer (CharTwo.DegreeTable.typeB (OfNat.ofNat 4)) K)
+                        (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixB K (OfNat.ofNat 4)))) (OfNat.ofNat 0))
+                    (And
+                      (Eq
+                        (DFunLike.coe (CharTwo.Spin.borelDer (CharTwo.DegreeTable.typeB (OfNat.ofNat 4)) K)
+                          (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixBBorel K (OfNat.ofNat 4))))
+                        (OfNat.ofNat 0))
+                      (Eq
+                        (DFunLike.coe (CharTwo.Spin.cascadeEval (CharTwo.DegreeTable.typeB (OfNat.ofNat 4)) K)
+                          (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixB K (OfNat.ofNat 4))))
+                        (OfNat.ofNat 1))))))))
+          (And
+            (And
+              (Eq
+                (Finset.card
+                  (CharTwo.Spin.minPartSet CharTwo.DegreeTable.typeE7 (CharTwo.DegreeTable.unitVec (OfNat.ofNat 6))))
+                (OfNat.ofNat 45))
+              (And
+                (forall (S :
+                    Finset
+                      (Subtype
+                        (fun (x : Fin (OfNat.ofNat 7) → Int) =>
+                        Membership.mem (CharTwo.DegreeTable.CartanSystem.posRoots CharTwo.DegreeTable.typeE7) x)))
+                  (a._@._internal._hyg.0 :
+                    Membership.mem
+                      (CharTwo.Spin.minPartSet CharTwo.DegreeTable.typeE7 (CharTwo.DegreeTable.unitVec (OfNat.ofNat 6)))
+                      S)
+                  (β :
+                    Subtype
+                      (fun (x : Fin (OfNat.ofNat 7) → Int) =>
+                      Membership.mem (CharTwo.DegreeTable.CartanSystem.posRoots CharTwo.DegreeTable.typeE7) x)),
+                Membership.mem S β → Eq (Subtype.val β (OfNat.ofNat 6)) (OfNat.ofNat 1))
+                (forall (β :
+                    Subtype
+                      (fun (x : Fin (OfNat.ofNat 7) → Int) =>
+                      Membership.mem (CharTwo.DegreeTable.CartanSystem.posRoots CharTwo.DegreeTable.typeE7) x)),
+                Eq (Subtype.val β (OfNat.ofNat 6)) (OfNat.ofNat 1) → Eq
+                  (Finset.card
+                    (Finset.filter
+                      (fun (S :
+                          Finset
+                            (Subtype
+                              (fun (x : Fin (OfNat.ofNat 7) → Int) =>
+                              Membership.mem (CharTwo.DegreeTable.CartanSystem.posRoots CharTwo.DegreeTable.typeE7)
+                                x))) =>
+                      Membership.mem S β)
+                      (CharTwo.Spin.minPartSet CharTwo.DegreeTable.typeE7
+                        (CharTwo.DegreeTable.unitVec (OfNat.ofNat 6))))) (OfNat.ofNat 5))))
+            (And
+              (And
+                (Eq
+                  (Finset.card
+                    (Finset.filter
+                      (fun (β :
+                          Subtype
+                            (fun (x : Fin (OfNat.ofNat 7) → Int) =>
+                            Membership.mem (CharTwo.DegreeTable.CartanSystem.posRoots CharTwo.DegreeTable.typeE7) x)) =>
+                      Eq
+                        (CharTwo.DegreeTable.CartanSystem.B CharTwo.DegreeTable.typeE7 (Subtype.val β)
+                          (CharTwo.DegreeTable.ofList (OfNat.ofNat 7)
+                            (List.cons (OfNat.ofNat 2)
+                              (List.cons (OfNat.ofNat 2)
+                                (List.cons (OfNat.ofNat 3)
+                                  (List.cons (OfNat.ofNat 4)
+                                    (List.cons (OfNat.ofNat 3)
+                                      (List.cons (OfNat.ofNat 2) (List.cons (OfNat.ofNat 1) List.nil)))))))))
+                        (OfNat.ofNat 0)) Finset.univ)) (OfNat.ofNat 30))
+                (Eq
+                  (Finset.card
+                    (Finset.filter
+                      (fun (p :
+                          Finset
+                            (Subtype
+                              (fun (x : Fin (OfNat.ofNat 7) → Int) =>
+                              Membership.mem (CharTwo.DegreeTable.CartanSystem.posRoots CharTwo.DegreeTable.typeE7)
+                                x))) =>
+                      Eq
+                        (Finset.sum p
+                          (fun (β :
+                              Subtype
+                                (fun (x : Fin (OfNat.ofNat 7) → Int) =>
+                                Membership.mem (CharTwo.DegreeTable.CartanSystem.posRoots CharTwo.DegreeTable.typeE7)
+                                  x)) =>
+                          Subtype.val β))
+                        (HSub.hSub
+                          (CharTwo.Spin.twoLamVec CharTwo.DegreeTable.typeE7
+                            (CharTwo.DegreeTable.unitVec (OfNat.ofNat 6)))
+                          (CharTwo.DegreeTable.ofList (OfNat.ofNat 7)
+                            (List.cons (OfNat.ofNat 2)
+                              (List.cons (OfNat.ofNat 2)
+                                (List.cons (OfNat.ofNat 3)
+                                  (List.cons (OfNat.ofNat 4)
+                                    (List.cons (OfNat.ofNat 3)
+                                      (List.cons (OfNat.ofNat 2) (List.cons (OfNat.ofNat 1) List.nil))))))))))
+                      (Finset.powersetCard (OfNat.ofNat 2)
+                        (Finset.filter
+                          (fun (β :
+                              Subtype
+                                (fun (x : Fin (OfNat.ofNat 7) → Int) =>
+                                Membership.mem (CharTwo.DegreeTable.CartanSystem.posRoots CharTwo.DegreeTable.typeE7)
+                                  x)) =>
+                          Eq
+                            (CharTwo.DegreeTable.CartanSystem.B CharTwo.DegreeTable.typeE7 (Subtype.val β)
+                              (CharTwo.DegreeTable.ofList (OfNat.ofNat 7)
+                                (List.cons (OfNat.ofNat 2)
+                                  (List.cons (OfNat.ofNat 2)
+                                    (List.cons (OfNat.ofNat 3)
+                                      (List.cons (OfNat.ofNat 4)
+                                        (List.cons (OfNat.ofNat 3)
+                                          (List.cons (OfNat.ofNat 2) (List.cons (OfNat.ofNat 1) List.nil)))))))))
+                            (OfNat.ofNat 0)) Finset.univ)))) (OfNat.ofNat 5)))
+              (And
+                (And
+                  (Eq (DFunLike.coe (CharTwo.Spin.chevDer CharTwo.DegreeTable.typeE7 K) (CharTwo.Spin.e7Cubic K))
+                    (OfNat.ofNat 0))
+                  (And
+                    (Eq
+                      (DFunLike.coe (CharTwo.Spin.borelDer CharTwo.DegreeTable.typeE7 K) (CharTwo.Spin.e7CubicBorel K))
+                      (OfNat.ofNat 0))
+                    (And
+                      (forall (α :
+                          Subtype
+                            (fun (x : Fin (OfNat.ofNat 7) → Int) =>
+                            Membership.mem (CharTwo.DegreeTable.CartanSystem.posRoots CharTwo.DegreeTable.typeE7) x))
+                        (t : K),
+                      Eq
+                        (DFunLike.coe (CharTwo.Spin.posRootAction CharTwo.DegreeTable.typeE7 K α t)
+                          (CharTwo.Spin.e7CubicQB K)) (CharTwo.Spin.e7CubicQB K))
+                      (Eq
+                        (DFunLike.coe (CharTwo.Spin.cascadeEval CharTwo.DegreeTable.typeE7 K) (CharTwo.Spin.e7Cubic K))
+                        (OfNat.ofNat 1)))))
+                (And
+                  (forall (idx : Fin (OfNat.ofNat 56)),
+                  let w : LinearEquiv (RingHom.id Int) (Fin (OfNat.ofNat 7) → Int) (Fin (OfNat.ofNat 7) → Int) :=
+                    CharTwo.Spin.weylWordEquiv CharTwo.DegreeTable.typeE7
+                      (CharTwo.Spin.e7BFSWord (OfNat.ofNat 60) (Fin.val idx));
+                  let v : Fin (OfNat.ofNat 7) → Int :=
+                    DFunLike.coe w
+                      (CharTwo.Spin.twoLamVec CharTwo.DegreeTable.typeE7 (CharTwo.DegreeTable.unitVec (OfNat.ofNat 6)));
+                  And (Eq (Finset.card (CharTwo.Spin.signedTriplesE7 v)) (OfNat.ofNat 45))
+                    (Eq
+                      (DFunLike.coe (CharTwo.Spin.chevDer CharTwo.DegreeTable.typeE7 K)
+                        (CharTwo.Spin.signedPartPoly CharTwo.DegreeTable.typeE7 K
+                          (CharTwo.Spin.signedTriplesE7 (Neg.neg v)))) (OfNat.ofNat 0)))
+                  (And
+                    (Eq
+                      (Finset.card
+                        (Finset.filter
+                          (fun (δ : Fin (OfNat.ofNat 8) → Int) => Eq (δ (OfNat.ofNat 7)) (OfNat.ofNat 1))
+                          (CharTwo.DegreeTable.CartanSystem.posRoots CharTwo.DegreeTable.typeE8))) (OfNat.ofNat 56))
+                    (And
+                      (Eq (CharTwo.Spin.alTarget (CharTwo.DegreeTable.unitVec (OfNat.ofNat 7)))
+                        (Neg.neg
+                          (CharTwo.Spin.twoLamVec CharTwo.DegreeTable.typeE7
+                            (CharTwo.DegreeTable.unitVec (OfNat.ofNat 6)))))
+                      (And
+                        (Eq
+                          (CharTwo.Spin.signedTriplesE7
+                            (CharTwo.Spin.alTarget (CharTwo.DegreeTable.unitVec (OfNat.ofNat 7))))
+                          (Finset.image
+                            (Finset.image
+                              (fun (β :
+                                  Subtype
+                                    (fun (x : Fin (OfNat.ofNat 7) → Int) =>
+                                    Membership.mem
+                                      (CharTwo.DegreeTable.CartanSystem.posRoots CharTwo.DegreeTable.typeE7) x)) =>
+                              Prod.mk Bool.false β))
+                            (CharTwo.Spin.minPartSet CharTwo.DegreeTable.typeE7
+                              (CharTwo.DegreeTable.unitVec (OfNat.ofNat 6)))))
+                        (Exists
+                          (fun (e :
+                              Equiv
+                                (Subtype
+                                  (fun (x : Fin (OfNat.ofNat 8) → Int) =>
+                                  Membership.mem
+                                    (Finset.filter
+                                      (fun (δ : Fin (OfNat.ofNat 8) → Int) =>
+                                      Eq (δ (OfNat.ofNat 7)) (OfNat.ofNat 1))
+                                      (CharTwo.DegreeTable.CartanSystem.posRoots CharTwo.DegreeTable.typeE8)) x))
+                                (Fin (OfNat.ofNat 56))) =>
+                          forall (δ :
+                              Subtype
+                                (fun (x : Fin (OfNat.ofNat 8) → Int) =>
+                                Membership.mem
+                                  (Finset.filter
+                                    (fun (δ : Fin (OfNat.ofNat 8) → Int) => Eq (δ (OfNat.ofNat 7)) (OfNat.ofNat 1))
+                                    (CharTwo.DegreeTable.CartanSystem.posRoots CharTwo.DegreeTable.typeE8)) x)),
+                          let v : Fin (OfNat.ofNat 7) → Int :=
+                            DFunLike.coe
+                              (CharTwo.Spin.weylWordEquiv CharTwo.DegreeTable.typeE7
+                                (CharTwo.Spin.e7BFSWord (OfNat.ofNat 60) (Fin.val (DFunLike.coe e δ))))
+                              (CharTwo.Spin.twoLamVec CharTwo.DegreeTable.typeE7
+                                (CharTwo.DegreeTable.unitVec (OfNat.ofNat 6)));
+                          And
+                            (Eq
+                              (HSub.hSub (HSMul.hSMul (OfNat.ofNat 2) (Subtype.val δ))
+                                (CharTwo.DegreeTable.ofList (OfNat.ofNat 8) CharTwo.Spin.e8ThetaL) (OfNat.ofNat 7))
+                              (OfNat.ofNat 0))
+                            (And (Eq (CharTwo.Spin.alTarget (Subtype.val δ)) (Neg.neg v))
+                              (Eq (Finset.card (CharTwo.Spin.signedTriplesE7 (CharTwo.Spin.alTarget (Subtype.val δ))))
+                                (OfNat.ofNat 45))))))))))))))) :=
+  _
+
+theorem CharTwo.Spin.exampleSpin (K : Type 0) :
+  forall [inst._@.CharTwo.ExampleSpin.877361156._hygCtx._hyg.3 : Field K]
+    [inst._@.CharTwo.ExampleSpin.877361156._hygCtx._hyg.6 : CharP K (OfNat.ofNat 2)]
+    [inst._@.CharTwo.ExampleSpin.877361156._hygCtx._hyg.10 : IsAlgClosed K],
+  And
+    (forall {A : Type 0} [inst._@.CharTwo.Examples.132586472._hygCtx._hyg.6698 : CommRing A]
+      [inst._@.CharTwo.Examples.132586472._hygCtx._hyg.6701 : Algebra K A]
+      [inst._@.CharTwo.Examples.132586472._hygCtx._hyg.6705 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A},
+    CharTwo.AffineGroup.Reductive G → (forall {F : CharTwo.AffineGroup.Flag G} (d : CharTwo.AffineGroup.Flag.Data F)
+      {lam : CharTwo.AffineGroup.Flag.P F},
+    CharTwo.Spin.IsMinuscule d lam → Ne (CharTwo.AffineGroup.Flag.Data.nabla d lam) Bot.bot → And
+      (Module.Finite K
+        (Subtype
+          (fun (x : CharTwo.AffineGroup.Point G K → K) =>
+          Membership.mem (CharTwo.AffineGroup.Flag.Data.nabla d lam) x)))
+      (And
+        (forall (μ : CharTwo.AffineGroup.Flag.P F),
+        Membership.mem (CharTwo.Spin.weylOrbit d lam) μ → Eq
+          (Module.finrank K
+            (Subtype
+              (fun (x :
+                  Subtype
+                    (fun (x : CharTwo.AffineGroup.Point G K → K) =>
+                    Membership.mem (CharTwo.AffineGroup.Flag.Data.nabla d lam) x)) =>
+              Membership.mem (CharTwo.Spin.weightSpace d lam μ) x))) (OfNat.ofNat 1))
+        (Eq
+          (Module.finrank K
+            (Subtype
+              (fun (x : CharTwo.AffineGroup.Point G K → K) =>
+              Membership.mem (CharTwo.AffineGroup.Flag.Data.nabla d lam) x)))
+          (Finset.card (CharTwo.Spin.weylOrbit d lam))))))
+    (And
+      (forall {A : Type 0} [inst._@.CharTwo.Examples.132586472._hygCtx._hyg.6804 : CommRing A]
+        [inst._@.CharTwo.Examples.132586472._hygCtx._hyg.6807 : Algebra K A]
+        [inst._@.CharTwo.Examples.132586472._hygCtx._hyg.6811 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A}
+        (red : CharTwo.AffineGroup.Reductive G) {F : CharTwo.AffineGroup.Flag G} {d : CharTwo.AffineGroup.Flag.Data F}
+        {ht : CharTwo.DegreeTable.HasType d CharTwo.DegreeTable.typeE7} (sc : CharTwo.DegreeTable.SimplyConnected ht),
+      And
+        (And (Eq (CharTwo.AffineGroup.FirstExtq G (OfNat.ofNat 1)) Bot.bot)
+          (Eq (CharTwo.AffineGroup.Hq G (OfNat.ofNat 1)) Bot.bot))
+        (And
+          (Eq
+            (Module.finrank K
+              (Subtype
+                (fun (x : CharTwo.AffineGroup.Point G K → K) =>
+                Membership.mem
+                  (CharTwo.AffineGroup.Flag.Data.nabla d (CharTwo.DegreeTable.SimplyConnected.omega sc (OfNat.ofNat 6)))
+                  x))) (OfNat.ofNat 56))
+          (And
+            (Eq
+              (Module.finrank K
+                (Subtype
+                  (fun (x : CharTwo.Bar.Resolution.Ext (CharTwo.AffineGroup.aug G)) =>
+                  Membership.mem (CharTwo.AffineGroup.FirstExtq G (OfNat.ofNat 3)) x))) (OfNat.ofNat 56))
+            (And
+              (Eq
+                (Module.finrank K
+                  (Subtype
+                    (fun (x : CharTwo.AffineGroup.H G) => Membership.mem (CharTwo.AffineGroup.Hq G (OfNat.ofNat 3)) x)))
+                (OfNat.ofNat 56))
+              (And
+                (Exists
+                  (fun (v₀ :
+                      Subtype
+                        (fun (x : CharTwo.Bar.Resolution.Ext (CharTwo.AffineGroup.aug G)) =>
+                        Membership.mem (CharTwo.AffineGroup.FirstExtq G (OfNat.ofNat 3)) x)) =>
+                  And (Ne v₀ (OfNat.ofNat 0))
+                    (forall (t : CharTwo.TorusPoints K (CharTwo.AffineGroup.Flag.rank F)),
+                    Eq
+                      (DFunLike.coe
+                        (CharTwo.AffineGroup.AlgebraAction.act (CharTwo.AffineGroup.extAction G)
+                          (DFunLike.coe (CharTwo.AffineGroup.Torus.τ (CharTwo.AffineGroup.Flag.T F)) t))
+                        (Subtype.val v₀))
+                      (HSMul.hSMul
+                        (Units.val
+                          (CharTwo.Lattice.character
+                            (HSMul.hSMul (OfNat.ofNat 2) (CharTwo.DegreeTable.SimplyConnected.omega sc (OfNat.ofNat 6)))
+                            t)) (Subtype.val v₀)))))
+                (forall (v₀ :
+                    Subtype
+                      (fun (x : CharTwo.Bar.Resolution.Ext (CharTwo.AffineGroup.aug G)) =>
+                      Membership.mem (CharTwo.AffineGroup.FirstExtq G (OfNat.ofNat 3)) x)),
+                Ne v₀ (OfNat.ofNat 0) → (forall (t : CharTwo.TorusPoints K (CharTwo.AffineGroup.Flag.rank F)),
+                  Eq
+                    (DFunLike.coe
+                      (CharTwo.AffineGroup.AlgebraAction.act (CharTwo.AffineGroup.extAction G)
+                        (DFunLike.coe (CharTwo.AffineGroup.Torus.τ (CharTwo.AffineGroup.Flag.T F)) t))
+                      (Subtype.val v₀))
+                    (HSMul.hSMul
+                      (Units.val
+                        (CharTwo.Lattice.character
+                          (HSMul.hSMul (OfNat.ofNat 2) (CharTwo.DegreeTable.SimplyConnected.omega sc (OfNat.ofNat 6)))
+                          t)) (Subtype.val v₀))) →
+                (forall (rep :
+                    Subtype
+                        (fun (x : CharTwo.AffineGroup.Flag.P F) =>
+                        Membership.mem
+                          (CharTwo.Spin.weylOrbit d (CharTwo.DegreeTable.SimplyConnected.omega sc (OfNat.ofNat 6)))
+                          x) →
+                    CharTwo.AffineGroup.Point G K),
+                (forall (μ :
+                      Subtype
+                        (fun (x : CharTwo.AffineGroup.Flag.P F) =>
+                        Membership.mem
+                          (CharTwo.Spin.weylOrbit d (CharTwo.DegreeTable.SimplyConnected.omega sc (OfNat.ofNat 6))) x)),
+                  Exists
+                    (fun (w : Module.End Int (CharTwo.AffineGroup.Flag.P F)) =>
+                    And (Membership.mem (CharTwo.AffineGroup.Flag.Data.reflections d) w)
+                      (And (CharTwo.AffineGroup.Flag.Implements F (rep μ) w)
+                        (Eq (DFunLike.coe w (CharTwo.DegreeTable.SimplyConnected.omega sc (OfNat.ofNat 6)))
+                          (Subtype.val μ))))) →
+                Exists
+                  (fun (b :
+                      Module.Basis
+                        (Subtype
+                          (fun (x : CharTwo.AffineGroup.Flag.P F) =>
+                          Membership.mem
+                            (CharTwo.Spin.weylOrbit d (CharTwo.DegreeTable.SimplyConnected.omega sc (OfNat.ofNat 6)))
+                            x)) K
+                        (Subtype
+                          (fun (x : CharTwo.Bar.Resolution.Ext (CharTwo.AffineGroup.aug G)) =>
+                          Membership.mem (CharTwo.AffineGroup.FirstExtq G (OfNat.ofNat 3)) x))) =>
+                  forall (μ :
+                      Subtype
+                        (fun (x : CharTwo.AffineGroup.Flag.P F) =>
+                        Membership.mem
+                          (CharTwo.Spin.weylOrbit d (CharTwo.DegreeTable.SimplyConnected.omega sc (OfNat.ofNat 6))) x)),
+                  Eq (DFunLike.coe b μ)
+                    (DFunLike.coe (DFunLike.coe (CharTwo.Spin.e7Ext3Action _) (rep μ)) v₀)))))))))
+      (And
+        (forall (m : Nat) (hm : LE.le (OfNat.ofNat 1) m),
+        And
+          (Eq
+            (Finset.card
+              (CharTwo.Spin.minPartSet
+                (CharTwo.DegreeTable.typeA (HSub.hSub (HMul.hMul (OfNat.ofNat 2) m) (OfNat.ofNat 1)))
+                (CharTwo.Spin.midWeightA m _))) (Nat.factorial m))
+          (And
+            (Eq
+              (CharTwo.Spin.partPoly
+                (CharTwo.DegreeTable.typeA (HSub.hSub (HMul.hMul (OfNat.ofNat 2) m) (OfNat.ofNat 1))) K
+                (CharTwo.Spin.minPartSet
+                  (CharTwo.DegreeTable.typeA (HSub.hSub (HMul.hMul (OfNat.ofNat 2) m) (OfNat.ofNat 1)))
+                  (CharTwo.Spin.midWeightA m _))) (Matrix.det (CharTwo.Spin.lowerLeftMatrix K m _)))
+            (And
+              (Eq
+                (DFunLike.coe
+                  (CharTwo.Spin.chevDer
+                    (CharTwo.DegreeTable.typeA (HSub.hSub (HMul.hMul (OfNat.ofNat 2) m) (OfNat.ofNat 1))) K)
+                  (Matrix.det (CharTwo.Spin.lowerLeftMatrix K m _))) (OfNat.ofNat 0))
+              (Eq
+                (DFunLike.coe
+                  (CharTwo.Spin.cascadeEval
+                    (CharTwo.DegreeTable.typeA (HSub.hSub (HMul.hMul (OfNat.ofNat 2) m) (OfNat.ofNat 1))) K)
+                  (Matrix.det (CharTwo.Spin.lowerLeftMatrix K m _))) (OfNat.ofNat 1)))))
+        (And
+          (forall (m : Nat) (hm : LE.le (OfNat.ofNat 2) m),
+          And
+            (Eq
+              (Finset.card
+                (CharTwo.Spin.minPartSet (CharTwo.DegreeTable.typeD (HMul.hMul (OfNat.ofNat 2) m) _)
+                  (CharTwo.Spin.spinWeightD m _)))
+              (CharTwo.Spin.doubleFactorial (HSub.hSub (HMul.hMul (OfNat.ofNat 2) m) (OfNat.ofNat 1))))
+            (And
+              (Eq
+                (CharTwo.Spin.partPoly (CharTwo.DegreeTable.typeD (HMul.hMul (OfNat.ofNat 2) m) _) K
+                  (CharTwo.Spin.minPartSet (CharTwo.DegreeTable.typeD (HMul.hMul (OfNat.ofNat 2) m) _)
+                    (CharTwo.Spin.spinWeightD m _))) (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixD K m _)))
+              (And
+                (Eq
+                  (DFunLike.coe (CharTwo.Spin.chevDer (CharTwo.DegreeTable.typeD (HMul.hMul (OfNat.ofNat 2) m) _) K)
+                    (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixD K m _))) (OfNat.ofNat 0))
+                (Eq
+                  (DFunLike.coe (CharTwo.Spin.cascadeEval (CharTwo.DegreeTable.typeD (HMul.hMul (OfNat.ofNat 2) m) _) K)
+                    (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixD K m _))) (OfNat.ofNat 1)))))
+          (And
+            (forall (n : Nat) (hn : LE.le (OfNat.ofNat 3) n),
+            And
+              (Eq (Finset.card (CharTwo.Spin.minPartSet (CharTwo.DegreeTable.typeB n) (CharTwo.Spin.spinWeightB n _)))
+                (CharTwo.Spin.doubleFactorial
+                  (HSub.hSub (HMul.hMul (OfNat.ofNat 2) (CharTwo.Spin.halfB n)) (OfNat.ofNat 1))))
+              (And
+                (Eq
+                  (CharTwo.Spin.partPoly (CharTwo.DegreeTable.typeB n) K
+                    (CharTwo.Spin.minPartSet (CharTwo.DegreeTable.typeB n) (CharTwo.Spin.spinWeightB n _)))
+                  (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixB K n)))
+                (And
+                  (Eq
+                    (DFunLike.coe (CharTwo.Spin.chevDer (CharTwo.DegreeTable.typeB n) K)
+                      (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixB K n))) (OfNat.ofNat 0))
+                  (Eq
+                    (DFunLike.coe (CharTwo.Spin.cascadeEval (CharTwo.DegreeTable.typeB n) K)
+                      (CharTwo.Spin.pfaffian (CharTwo.Spin.pfaffianMatrixB K n))) (OfNat.ofNat 1)))))
+            (And
+              (Eq
+                (Finset.card
+                  (CharTwo.Spin.minPartSet CharTwo.DegreeTable.typeE7 (CharTwo.DegreeTable.unitVec (OfNat.ofNat 6))))
+                (OfNat.ofNat 45))
+              (And
+                (Eq (DFunLike.coe (CharTwo.Spin.chevDer CharTwo.DegreeTable.typeE7 K) (CharTwo.Spin.e7Cubic K))
+                  (OfNat.ofNat 0))
+                (And
+                  (Eq (DFunLike.coe (CharTwo.Spin.cascadeEval CharTwo.DegreeTable.typeE7 K) (CharTwo.Spin.e7Cubic K))
+                    (OfNat.ofNat 1))
+                  (And
+                    (forall (idx : Fin (OfNat.ofNat 56)),
+                    let v : Fin (OfNat.ofNat 7) → Int :=
+                      DFunLike.coe
+                        (CharTwo.Spin.weylWordEquiv CharTwo.DegreeTable.typeE7
+                          (CharTwo.Spin.e7BFSWord (OfNat.ofNat 60) (Fin.val idx)))
+                        (CharTwo.Spin.twoLamVec CharTwo.DegreeTable.typeE7
+                          (CharTwo.DegreeTable.unitVec (OfNat.ofNat 6)));
+                    And (Eq (Finset.card (CharTwo.Spin.signedTriplesE7 v)) (OfNat.ofNat 45))
+                      (Eq
+                        (DFunLike.coe (CharTwo.Spin.chevDer CharTwo.DegreeTable.typeE7 K)
+                          (CharTwo.Spin.signedPartPoly CharTwo.DegreeTable.typeE7 K
+                            (CharTwo.Spin.signedTriplesE7 (Neg.neg v)))) (OfNat.ofNat 0)))
+                    (And
+                      (Eq
+                        (Finset.card
+                          (Finset.filter
+                            (fun (δ : Fin (OfNat.ofNat 8) → Int) => Eq (δ (OfNat.ofNat 7)) (OfNat.ofNat 1))
+                            (CharTwo.DegreeTable.CartanSystem.posRoots CharTwo.DegreeTable.typeE8))) (OfNat.ofNat 56))
+                      (Eq (CharTwo.Spin.alTarget (CharTwo.DegreeTable.unitVec (OfNat.ofNat 7)))
+                        (Neg.neg
+                          (CharTwo.Spin.twoLamVec CharTwo.DegreeTable.typeE7
+                            (CharTwo.DegreeTable.unitVec (OfNat.ofNat 6)))))))))))))) :=
+  _
+
+theorem CharTwo.Spin.e7_dim_56 :
+  forall {K A : Type 0} [inst._@.CharTwo.ExampleSpinE7Dim.3805412349._hygCtx._hyg.4 : Field K]
+    [inst._@.CharTwo.ExampleSpinE7Dim.3805412349._hygCtx._hyg.7 : CharP K (OfNat.ofNat 2)]
+    [inst._@.CharTwo.ExampleSpinE7Dim.3805412349._hygCtx._hyg.11 : IsAlgClosed K]
+    [inst._@.CharTwo.ExampleSpinE7Dim.3805412349._hygCtx._hyg.14 : CommRing A]
+    [inst._@.CharTwo.ExampleSpinE7Dim.3805412349._hygCtx._hyg.17 : Algebra K A]
+    [inst._@.CharTwo.ExampleSpinE7Dim.3805412349._hygCtx._hyg.21 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A}
+    (red : CharTwo.AffineGroup.Reductive G) {F : CharTwo.AffineGroup.Flag G} {d : CharTwo.AffineGroup.Flag.Data F}
+    {ht : CharTwo.DegreeTable.HasType d CharTwo.DegreeTable.typeE7} (sc : CharTwo.DegreeTable.SimplyConnected ht),
+  And
+    (And (Eq (CharTwo.AffineGroup.FirstExtq G (OfNat.ofNat 1)) Bot.bot)
+      (Eq (CharTwo.AffineGroup.Hq G (OfNat.ofNat 1)) Bot.bot))
+    (And
+      (Module.Finite K
+        (Subtype
+          (fun (x : CharTwo.AffineGroup.Point G K → K) =>
+          Membership.mem
+            (CharTwo.AffineGroup.Flag.Data.nabla d (CharTwo.DegreeTable.SimplyConnected.omega sc (OfNat.ofNat 6))) x)))
+      (And
+        (Eq
+          (Module.finrank K
+            (Subtype
+              (fun (x : CharTwo.AffineGroup.Point G K → K) =>
+              Membership.mem
+                (CharTwo.AffineGroup.Flag.Data.nabla d (CharTwo.DegreeTable.SimplyConnected.omega sc (OfNat.ofNat 6)))
+                x))) (OfNat.ofNat 56))
+        (And
+          (Module.Finite K
+            (Subtype
+              (fun (x : CharTwo.Bar.Resolution.Ext (CharTwo.AffineGroup.aug G)) =>
+              Membership.mem (CharTwo.AffineGroup.FirstExtq G (OfNat.ofNat 3)) x)))
+          (And
+            (Eq
+              (Module.finrank K
+                (Subtype
+                  (fun (x : CharTwo.Bar.Resolution.Ext (CharTwo.AffineGroup.aug G)) =>
+                  Membership.mem (CharTwo.AffineGroup.FirstExtq G (OfNat.ofNat 3)) x))) (OfNat.ofNat 56))
+            (And
+              (Module.Finite K
+                (Subtype
+                  (fun (x : CharTwo.AffineGroup.H G) => Membership.mem (CharTwo.AffineGroup.Hq G (OfNat.ofNat 3)) x)))
+              (Eq
+                (Module.finrank K
+                  (Subtype
+                    (fun (x : CharTwo.AffineGroup.H G) => Membership.mem (CharTwo.AffineGroup.Hq G (OfNat.ofNat 3)) x)))
+                (OfNat.ofNat 56))))))) :=
+  _
+
+theorem CharTwo.directStatements : CharTwo.DirectStatements := _
+
+theorem CharTwo.Direct.theoremA (K : Type 0) :
+  forall [inst._@.CharTwo.DirectStatements.634812032._hygCtx._hyg.7 : Field K]
+    [inst._@.CharTwo.DirectStatements.634812032._hygCtx._hyg.10 : CharP K (OfNat.ofNat 2)]
+    [inst._@.CharTwo.DirectStatements.634812032._hygCtx._hyg.14 : IsAlgClosed K],
+  CharTwo.Direct.AOver K :=
+  _
+
+theorem CharTwo.Direct.theoremB (K : Type 0) :
+  forall [inst._@.CharTwo.DirectStatements.634812032._hygCtx._hyg.22 : Field K]
+    [inst._@.CharTwo.DirectStatements.634812032._hygCtx._hyg.25 : CharP K (OfNat.ofNat 2)]
+    [inst._@.CharTwo.DirectStatements.634812032._hygCtx._hyg.29 : IsAlgClosed K],
+  CharTwo.Direct.BOver K :=
+  _
+
+theorem CharTwo.Direct.theoremAFields (K : Type 0) :
+  forall [inst._@.CharTwo.DirectStatements.634812032._hygCtx._hyg.37 : Field K]
+    [inst._@.CharTwo.DirectStatements.634812032._hygCtx._hyg.40 : CharP K (OfNat.ofNat 2)],
+  CharTwo.Direct.AOver K :=
+  _
+
+theorem CharTwo.AffineGroup.Reductive.towerCompatibility :
+  forall {K A : Type 0} [inst._@.CharTwo.TowerCompatibility.2240623139._hygCtx._hyg.5 : Field K]
+    [inst._@.CharTwo.TowerCompatibility.2240623139._hygCtx._hyg.8 : CommRing A]
+    [inst._@.CharTwo.TowerCompatibility.2240623139._hygCtx._hyg.11 : Algebra K A] {G : CharTwo.AffineGroup K A}
+    (L M : Type 0) [inst._@.CharTwo.TowerCompatibility.2240623139._hygCtx._hyg.30 : Field L]
+    [inst._@.CharTwo.TowerCompatibility.2240623139._hygCtx._hyg.33 : Field M]
+    [inst._@.CharTwo.TowerCompatibility.2240623139._hygCtx._hyg.36 : Algebra K L]
+    [inst._@.CharTwo.TowerCompatibility.2240623139._hygCtx._hyg.40 : Algebra K M]
+    [inst._@.CharTwo.TowerCompatibility.2240623139._hygCtx._hyg.44 : Algebra L M]
+    [inst._@.CharTwo.TowerCompatibility.2240623139._hygCtx._hyg.48 : IsScalarTower K L M]
+    [inst._@.CharTwo.TowerCompatibility.2240623139._hygCtx._hyg.53 : CharP K (OfNat.ofNat 2)]
+    [inst._@.CharTwo.TowerCompatibility.2240623139._hygCtx._hyg.57 : CharP L (OfNat.ofNat 2)]
+    [inst._@.CharTwo.TowerCompatibility.2240623139._hygCtx._hyg.61 : CharP M (OfNat.ofNat 2)]
+    [inst._@.CharTwo.TowerCompatibility.2240623139._hygCtx._hyg.65 : Algebra.FiniteType K A]
+    (h : CharTwo.AffineGroup.Reductive G),
+  CharTwo.AffineGroup.TowerCompatibility L M _ :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 85262 declarations with no errors
+
+exit 0

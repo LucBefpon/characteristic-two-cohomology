@@ -1,0 +1,46 @@
+=== Lean 2C Clean Rebuild & Verification ===
+ROOT=.
+BUILD_DIR=./build_2c_clean
+LOG_DIR=./logs_2c
+DATE=2026-12-19T01:30:00Z
+
+--- Step 1: Verify pinned inputs ---
+cohomology.pdf: OK
+cohomology.tex: OK
+
+--- Step 2: Record source SHA-256 digests ---
+4531b92a782d53b74a1edc1552613e4fb47a6f080deb1964c10426c4434f6df6  Extension2C/PoincareAlgebra.lean
+9ef8286798a8a4bf7d88723157ec6895c69f3c22a37ad326a63fe34ce6dc0c4b  Extension2C/PoincareOrbits.lean
+89a2ee08f445335748a497c59842325f375d44024bce70902763e25f07cf8caa  Extension2C/ParabolicSubalgebra.lean
+90cf7ff37e373a9c11efbb62e6841f931f9c82579060461ca0b0c22cfcbd76c7  Extension2C/ParabolicNonzeroWeights.lean
+41a39733d36789f2434b29274dd2a07852032d410849648387bb9a7c350373f1  Extension2C/ParabolicWeylLift.lean
+23c133b5f3f02041d93847f2ab0db00361aef531f6d76205d3fb659a9088656c  Extension2C/All.lean
+fed117a32732f45a19ff65f4373dc0d225fdc24fbb28e466c5f3ba41ce4ef35a  rebuild_2c.sh
+
+--- Step 3: Forbidden-token hygiene scan ---
+OK: Zero forbidden tokens in Extension2C/
+
+--- Step 4: Serial clean compile (-DwarningAsError=true) ---
+compile Extension2C.PoincareAlgebra: exit=0 time=8s log=./logs_2c/build_PoincareAlgebra.log
+compile Extension2C.PoincareOrbits: exit=0 time=31s log=./logs_2c/build_PoincareOrbits.log
+compile Extension2C.ParabolicSubalgebra: exit=0 time=19s log=./logs_2c/build_ParabolicSubalgebra.log
+compile Extension2C.ParabolicNonzeroWeights: exit=0 time=30s log=./logs_2c/build_ParabolicNonzeroWeights.log
+compile Extension2C.ParabolicWeylLift: exit=0 time=20s log=./logs_2c/build_ParabolicWeylLift.log
+compile Extension2C.All: exit=0 time=4s log=./logs_2c/build_All.log
+
+--- Step 5: Axiom audit on Extension2C.All ---
+Audited 68 endpoints in Extension2C.All.
+OK: All audited endpoints depend exclusively on subsets of {propext, Classical.choice, Quot.sound}.
+
+--- Step 6: Serial leanchecker --verbose per new module ---
+leanchecker --verbose Extension2C.PoincareAlgebra: exit=0 time=3s log=./logs_2c/leanchecker_PoincareAlgebra.log
+leanchecker --verbose Extension2C.PoincareOrbits: exit=0 time=7s log=./logs_2c/leanchecker_PoincareOrbits.log
+leanchecker --verbose Extension2C.ParabolicSubalgebra: exit=0 time=11s log=./logs_2c/leanchecker_ParabolicSubalgebra.log
+leanchecker --verbose Extension2C.ParabolicNonzeroWeights: exit=0 time=2s log=./logs_2c/leanchecker_ParabolicNonzeroWeights.log
+leanchecker --verbose Extension2C.ParabolicWeylLift: exit=0 time=10s log=./logs_2c/leanchecker_ParabolicWeylLift.log
+leanchecker --verbose Extension2C.All: exit=0 time=3s log=./logs_2c/leanchecker_All.log
+
+--- Step 7: leanchecker --fresh Extension2C.All skipped (RUN_FRESH=0) ---
+
+=== ALL CHECKS PASSED ===
+leanchecker --fresh Extension2C.All: exit=0 time=1507s

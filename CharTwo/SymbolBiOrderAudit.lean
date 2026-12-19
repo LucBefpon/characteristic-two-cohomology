@@ -1,0 +1,134 @@
+import CharTwo.SymbolBiOrderFamily
+import CharTwo.SymbolBiOrderPositiveParameter
+import CharTwo.SymbolBiOrderPositiveTest
+import CharTwo.SymbolBiOrderLevel
+
+/-! # Axiom checks for the bifiltration, family and positive comparison -/
+
+#print axioms CharTwo.BiOrder.OrderSymbols.full
+#print axioms CharTwo.BiOrder.Compatible.initial_surjective
+#print axioms CharTwo.BiOrder.Compatible.initial_zero
+#print axioms CharTwo.BiOrder.Compatible.onClass_surjective
+#print axioms CharTwo.BiOrder.Compatible.onClass_zero
+#print axioms CharTwo.BiOrder.Compatible.equiv
+#print axioms CharTwo.BiOrder.Compatible.equiv_class
+#print axioms CharTwo.BiOrder.Compatible.initialEquiv
+#print axioms CharTwo.BiOrder.Compatible.initial_exact
+#print axioms CharTwo.AffineGroup.Flag.Data.levelOrderEquiv_formula
+#print axioms CharTwo.AffineGroup.Flag.Data.levelOrder_rational
+#print axioms CharTwo.Increasing.meetEquiv
+#print axioms CharTwo.Increasing.meetClass_exact
+#print axioms CharTwo.Increasing.induced_on
+#print axioms CharTwo.IndexedAlgebra.ComponentStable.action
+#print axioms CharTwo.IndexedAlgebra.ComponentStable.action_coeff
+#print axioms CharTwo.IndexedAlgebra.ComponentStable.incl_test
+#print axioms CharTwo.IndexedAlgebra.ComponentStable.coeff_test
+
+#print axioms CharTwo.AffineGroup.mem_uOrderAt
+#print axioms CharTwo.AffineGroup.uOrder_mul
+#print axioms CharTwo.AffineGroup.adicReesAction
+#print axioms CharTwo.AffineGroup.tateReesAction
+#print axioms CharTwo.AffineGroup.adicRees_coeff
+#print axioms CharTwo.AffineGroup.tateRees_coeff
+#print axioms CharTwo.AffineGroup.adicRees_polynomial
+#print axioms CharTwo.AffineGroup.tateRees_polynomial
+#print axioms CharTwo.AffineGroup.relative_intertwines
+#print axioms CharTwo.AffineGroup.relative_test
+#print axioms CharTwo.AffineGroup.relativeAction
+#print axioms CharTwo.AffineGroup.cycleCoefficient_action
+#print axioms CharTwo.AffineGroup.tateRees_factors
+#print axioms CharTwo.AffineGroup.tateRees_frobenius
+#print axioms CharTwo.AffineGroup.familyUntwist
+#print axioms CharTwo.AffineGroup.familyUntwist_coeff
+#print axioms CharTwo.AffineGroup.familyUntwist_test
+#print axioms CharTwo.AffineGroup.familyParameter_fixed
+#print axioms CharTwo.AffineGroup.uRees_total
+
+#print axioms CharTwo.AffineGroup.Reductive.initialUntwist_formula
+#print axioms CharTwo.AffineGroup.Reductive.initialUntwist_degree
+#print axioms CharTwo.AffineGroup.Reductive.initialUntwist_zero
+#print axioms CharTwo.AffineGroup.Reductive.initialUntwist_points
+#print axioms CharTwo.AffineGroup.Reductive.initialUntwist_rational
+#print axioms CharTwo.AffineGroup.Reductive.initialUntwist_height
+#print axioms CharTwo.AffineGroup.Reductive.orderRep_test
+#print axioms CharTwo.AffineGroup.Reductive.orderRep_symbol
+#print axioms CharTwo.AffineGroup.Reductive.relativeComparison_action
+#print axioms CharTwo.AffineGroup.Reductive.relativeComparison_rational
+#print axioms CharTwo.AffineGroup.Reductive.relativeComparison_test
+
+#print axioms CharTwo.AffineGroup.Flag.Data.bifiltration_images
+#print axioms CharTwo.AffineGroup.Flag.Data.bifiltration_lift
+#print axioms CharTwo.AffineGroup.Flag.Data.bifiltration
+#print axioms CharTwo.AffineGroup.Flag.Data.bifiltration_source
+#print axioms CharTwo.AffineGroup.Flag.Data.bifiltration_rational
+#print axioms CharTwo.AffineGroup.Flag.Data.order_compatible
+#print axioms CharTwo.AffineGroup.Flag.Data.jointComparison
+#print axioms CharTwo.AffineGroup.Flag.Data.jointComparison_formula
+#print axioms CharTwo.AffineGroup.Flag.Data.jointSections
+#print axioms CharTwo.AffineGroup.Flag.Data.jointInduced
+#print axioms CharTwo.AffineGroup.Flag.Data.jointSize
+#print axioms CharTwo.AffineGroup.Flag.Data.orderPiece_support
+#print axioms CharTwo.AffineGroup.Flag.Data.orderPiece_chain
+#print axioms CharTwo.AffineGroup.Flag.Data.orderPieceInduced
+#print axioms CharTwo.AffineGroup.Flag.Data.order_chain
+#print axioms CharTwo.AffineGroup.Flag.Data.order_good
+#print axioms CharTwo.AffineGroup.Flag.Data.ext_highest_labels
+#print axioms CharTwo.AffineGroup.Flag.Data.highest_exact
+#print axioms CharTwo.AffineGroup.Flag.Data.highest_order
+#print axioms CharTwo.AffineGroup.Flag.Data.highest_order_nat
+#print axioms CharTwo.AffineGroup.Flag.Data.family_monomial_test
+#print axioms CharTwo.AffineGroup.Flag.Data.family_series
+#print axioms CharTwo.AffineGroup.Flag.Data.family_good
+#print axioms CharTwo.AffineGroup.Flag.Data.family_weights
+#print axioms CharTwo.AffineGroup.Flag.Data.positiveFamily
+#print axioms CharTwo.AffineGroup.Flag.Data.mem_positiveFamily
+#print axioms CharTwo.AffineGroup.Flag.Data.positiveFamily_subrep
+#print axioms CharTwo.AffineGroup.Flag.Data.positiveFamily_range
+#print axioms CharTwo.AffineGroup.Flag.Data.positiveFamily_negative
+#print axioms CharTwo.AffineGroup.Flag.Data.positiveFamily_zero_iff
+#print axioms CharTwo.AffineGroup.Flag.Data.positiveFamily_finite
+#print axioms CharTwo.AffineGroup.Flag.Data.positiveEquiv
+#print axioms CharTwo.AffineGroup.Flag.Data.positiveEquiv_term
+#print axioms CharTwo.AffineGroup.Flag.Data.positiveEquiv_grade
+#print axioms CharTwo.AffineGroup.Flag.Data.positiveEquiv_parameter
+#print axioms CharTwo.AffineGroup.Flag.Data.positiveEquiv_rational
+#print axioms CharTwo.AffineGroup.Flag.Data.PolynomialTranslates.onTest
+#print axioms CharTwo.AffineGroup.Flag.Data.heightOrderEquiv
+#print axioms CharTwo.AffineGroup.Flag.Data.heightOrderEquiv_formula
+#print axioms CharTwo.AffineGroup.Flag.Data.heightOrder_rational
+#print axioms CharTwo.AffineGroup.Flag.Data.orderHeightClass_exact_test
+#print axioms CharTwo.AffineGroup.Flag.Data.jointComparison_act
+#print axioms CharTwo.AffineGroup.Flag.Data.jointRead_test
+#print axioms CharTwo.AffineGroup.Flag.Data.jointRead_induced
+#print axioms CharTwo.AffineGroup.Flag.Data.jointRead_outside
+#print axioms CharTwo.AffineGroup.Flag.Data.jointComparison_rational
+
+#print axioms CharTwo.AffineGroup.Flag.Data.HeightIso.height_size
+#print axioms CharTwo.AffineGroup.Flag.Data.HeightIso.order_bound
+#print axioms CharTwo.AffineGroup.Flag.Data.HeightIso.order_support
+#print axioms CharTwo.AffineGroup.Flag.Data.HeightIso.positiveSymbol_mul
+#print axioms CharTwo.AffineGroup.Flag.Data.HeightIso.positiveSymbol_zero
+#print axioms CharTwo.AffineGroup.Flag.Data.HeightIso.positiveMap_component
+#print axioms CharTwo.AffineGroup.Flag.Data.HeightIso.positiveMap_grade
+#print axioms CharTwo.AffineGroup.Flag.Data.HeightIso.positiveMap_injective
+#print axioms CharTwo.AffineGroup.Flag.Data.HeightIso.lift_polynomial
+#print axioms CharTwo.AffineGroup.Flag.Data.HeightIso.positiveMap_surjective
+#print axioms CharTwo.AffineGroup.Flag.Data.HeightIso.positiveEquivOf
+#print axioms CharTwo.AffineGroup.Flag.Data.HeightIso.positive_parameter
+#print axioms CharTwo.AffineGroup.Flag.Data.HeightIso.positive_rational
+
+#print axioms CharTwo.AffineGroup.Flag.Data.UpperIso.monomial_highest
+#print axioms CharTwo.AffineGroup.Flag.Data.UpperIso.projected
+#print axioms CharTwo.AffineGroup.Flag.Data.UpperIso.exact_order
+#print axioms CharTwo.AffineGroup.Flag.Data.UpperIso.upper_order_iff
+#print axioms CharTwo.AffineGroup.Flag.Data.UpperIso.lifted_add
+#print axioms CharTwo.AffineGroup.Flag.Data.UpperIso.polyLift_monomial
+#print axioms CharTwo.AffineGroup.Flag.Data.UpperIso.polyLift_coeff
+#print axioms CharTwo.AffineGroup.Flag.Data.UpperIso.reesUpperEquiv
+#print axioms CharTwo.AffineGroup.Flag.Data.UpperIso.reesBasis_apply
+#print axioms CharTwo.AffineGroup.Flag.Data.UpperIso.reesBasis_mul
+#print axioms CharTwo.AffineGroup.Flag.Data.UpperIso.reesBasis_val
+#print axioms CharTwo.AffineGroup.Flag.Data.UpperIso.reesBasis_coeff
+#print axioms CharTwo.AffineGroup.Flag.Data.UpperIso.reesBasis_weight
+#print axioms CharTwo.AffineGroup.Flag.Data.UpperIso.schemeFamilyEquiv
+#print axioms CharTwo.AffineGroup.Flag.Data.UpperIso.schemeFamily_weight

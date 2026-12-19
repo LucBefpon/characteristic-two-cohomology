@@ -1,0 +1,89 @@
+A1 {'spaces': 13, 'survivors': 7, 'groups': 1, 'parabolics': 2}
+A1ad {'spaces': 7, 'survivors': 4, 'groups': 1, 'parabolics': 2}
+A2 {'spaces': 25, 'survivors': 20, 'groups': 1, 'parabolics': 4}
+A2ad {'spaces': 25, 'survivors': 20, 'groups': 1, 'parabolics': 4}
+A3 {'spaces': 108, 'survivors': 99, 'groups': 1, 'parabolics': 8}
+A3ad {'spaces': 81, 'survivors': 72, 'groups': 1, 'parabolics': 8}
+A4 {'spaces': 241, 'survivors': 224, 'groups': 1, 'parabolics': 16}
+A4ad {'spaces': 241, 'survivors': 224, 'groups': 1, 'parabolics': 16}
+A5 {'spaces': 673, 'survivors': 640, 'groups': 1, 'parabolics': 32}
+A5ad {'spaces': 673, 'survivors': 640, 'groups': 1, 'parabolics': 32}
+A6 {'spaces': 1793, 'survivors': 1728, 'groups': 1, 'parabolics': 64}
+A6ad {'spaces': 1793, 'survivors': 1728, 'groups': 1, 'parabolics': 64}
+A7 {'spaces': 4609, 'survivors': 4480, 'groups': 1, 'parabolics': 128}
+A7ad {'spaces': 4609, 'survivors': 4480, 'groups': 1, 'parabolics': 128}
+A8 {'spaces': 11521, 'survivors': 11264, 'groups': 1, 'parabolics': 256}
+A8ad {'spaces': 11521, 'survivors': 11264, 'groups': 1, 'parabolics': 256}
+B2 {'spaces': 52, 'survivors': 36, 'double': 8, 'groups': 1, 'parabolics': 4}
+B2ad {'spaces': 30, 'survivors': 25, 'double': 8, 'groups': 1, 'parabolics': 4}
+B3 {'spaces': 145, 'survivors': 136, 'double': 25, 'groups': 1, 'parabolics': 8}
+B3ad {'spaces': 109, 'survivors': 100, 'double': 25, 'groups': 1, 'parabolics': 8}
+B4 {'spaces': 483, 'survivors': 466, 'double': 67, 'groups': 1, 'parabolics': 16}
+B4ad {'spaces': 348, 'survivors': 331, 'double': 67, 'groups': 1, 'parabolics': 16}
+B5 {'spaces': 1019, 'survivors': 986, 'double': 167, 'groups': 1, 'parabolics': 32}
+B5ad {'spaces': 1019, 'survivors': 986, 'double': 167, 'groups': 1, 'parabolics': 32}
+B6 {'spaces': 2810, 'survivors': 2745, 'double': 399, 'groups': 1, 'parabolics': 64}
+B6ad {'spaces': 2810, 'survivors': 2745, 'double': 399, 'groups': 1, 'parabolics': 64}
+B7 {'spaces': 7417, 'survivors': 7288, 'double': 927, 'groups': 1, 'parabolics': 128}
+B7ad {'spaces': 7417, 'survivors': 7288, 'double': 927, 'groups': 1, 'parabolics': 128}
+B8 {'spaces': 18936, 'survivors': 18679, 'double': 2111, 'groups': 1, 'parabolics': 256}
+B8ad {'spaces': 18936, 'survivors': 18679, 'double': 2111, 'groups': 1, 'parabolics': 256}
+C2 {'spaces': 52, 'survivors': 36, 'double': 8, 'groups': 1, 'parabolics': 4}
+C2ad {'spaces': 30, 'survivors': 25, 'double': 8, 'groups': 1, 'parabolics': 4}
+C3 {'spaces': 171, 'survivors': 131, 'double': 42, 'groups': 1, 'parabolics': 8}
+C3ad {'spaces': 109, 'survivors': 100, 'double': 42, 'groups': 1, 'parabolics': 8}
+C4 {'spaces': 506, 'survivors': 410, 'double': 152, 'groups': 1, 'parabolics': 16}
+C4ad {'spaces': 348, 'survivors': 331, 'double': 152, 'groups': 1, 'parabolics': 16}
+C5 {'spaces': 1401, 'survivors': 1177, 'double': 470, 'groups': 1, 'parabolics': 32}
+C5ad {'spaces': 1019, 'survivors': 986, 'double': 470, 'groups': 1, 'parabolics': 32}
+C6 {'spaces': 3704, 'survivors': 3192, 'double': 1332, 'groups': 1, 'parabolics': 64}
+C6ad {'spaces': 2810, 'survivors': 2745, 'double': 1332, 'groups': 1, 'parabolics': 64}
+C7 {'spaces': 9463, 'survivors': 8311, 'double': 3570, 'groups': 1, 'parabolics': 128}
+C7ad {'spaces': 7417, 'survivors': 7288, 'double': 3570, 'groups': 1, 'parabolics': 128}
+C8 {'spaces': 23542, 'survivors': 20982, 'double': 9200, 'groups': 1, 'parabolics': 256}
+C8ad {'spaces': 18936, 'survivors': 18679, 'double': 9200, 'groups': 1, 'parabolics': 256}
+D4 {'spaces': 489, 'survivors': 472, 'groups': 1, 'parabolics': 16}
+D4ad {'spaces': 276, 'survivors': 259, 'groups': 1, 'parabolics': 16}
+D5 {'spaces': 1018, 'survivors': 985, 'groups': 1, 'parabolics': 32}
+D5ad {'spaces': 843, 'survivors': 810, 'groups': 1, 'parabolics': 32}
+D6 {'spaces': 2809, 'survivors': 2744, 'groups': 1, 'parabolics': 64}
+D6ad {'spaces': 2394, 'survivors': 2329, 'groups': 1, 'parabolics': 64}
+D7 {'spaces': 7416, 'survivors': 7287, 'groups': 1, 'parabolics': 128}
+D7ad {'spaces': 6457, 'survivors': 6328, 'groups': 1, 'parabolics': 128}
+D8 {'spaces': 18935, 'survivors': 18678, 'groups': 1, 'parabolics': 256}
+D8ad {'spaces': 16760, 'survivors': 16503, 'groups': 1, 'parabolics': 256}
+E6 {'spaces': 2789, 'survivors': 2724, 'groups': 1, 'parabolics': 64}
+E6ad {'spaces': 2789, 'survivors': 2724, 'groups': 1, 'parabolics': 64}
+E7 {'spaces': 9188, 'survivors': 9059, 'groups': 1, 'parabolics': 128}
+E7ad {'spaces': 9188, 'survivors': 9059, 'groups': 1, 'parabolics': 128}
+E8 {'spaces': 33280, 'survivors': 33023, 'groups': 1, 'parabolics': 256}
+F4 {'spaces': 486, 'survivors': 469, 'double': 187, 'groups': 1, 'parabolics': 16}
+G2 {'spaces': 40, 'survivors': 35, 'double': 13, 'groups': 1, 'parabolics': 4}
+A3/101 {'spaces': 108, 'survivors': 99, 'groups': 1, 'parabolics': 8}
+A5/10101 {'spaces': 673, 'survivors': 640, 'groups': 1, 'parabolics': 32}
+A7/1010101 {'spaces': 4609, 'survivors': 4480, 'groups': 1, 'parabolics': 128}
+D4/0011 {'spaces': 347, 'survivors': 330, 'groups': 1, 'parabolics': 16}
+D4/1001 {'spaces': 347, 'survivors': 330, 'groups': 1, 'parabolics': 16}
+D4/1010 {'spaces': 347, 'survivors': 330, 'groups': 1, 'parabolics': 16}
+D5/00011 {'spaces': 1018, 'survivors': 985, 'groups': 1, 'parabolics': 32}
+D6/000011 {'spaces': 2809, 'survivors': 2744, 'groups': 1, 'parabolics': 64}
+D6/101001 {'spaces': 2394, 'survivors': 2329, 'groups': 1, 'parabolics': 64}
+D6/101010 {'spaces': 2394, 'survivors': 2329, 'groups': 1, 'parabolics': 64}
+D8/00000011 {'spaces': 18935, 'survivors': 18678, 'groups': 1, 'parabolics': 256}
+D8/10101001 {'spaces': 16760, 'survivors': 16503, 'groups': 1, 'parabolics': 256}
+D8/10101010 {'spaces': 16760, 'survivors': 16503, 'groups': 1, 'parabolics': 256}
+A1*A1 {'spaces': 53, 'survivors': 36, 'groups': 1, 'parabolics': 4}
+A1*A1/11 {'spaces': 29, 'survivors': 24, 'groups': 1, 'parabolics': 4}
+A1*C3 {'spaces': 507, 'survivors': 404, 'double': 84, 'groups': 1, 'parabolics': 16}
+A1*C3/1101 {'spaces': 335, 'survivors': 318, 'double': 84, 'groups': 1, 'parabolics': 16}
+C2*C3 {'spaces': 1377, 'survivors': 1132, 'double': 232, 'groups': 1, 'parabolics': 32}
+C2*C3/10101 {'spaces': 953, 'survivors': 920, 'double': 232, 'groups': 1, 'parabolics': 32}
+A1*D4 {'spaces': 1122, 'survivors': 1041, 'groups': 1, 'parabolics': 32}
+A1*D4/10011 {'spaces': 742, 'survivors': 709, 'groups': 1, 'parabolics': 32}
+A1*D4/11001 {'spaces': 742, 'survivors': 709, 'groups': 1, 'parabolics': 32}
+A1*D4/11010 {'spaces': 742, 'survivors': 709, 'groups': 1, 'parabolics': 32}
+B3*C3 {'spaces': 2400, 'survivors': 2087, 'double': 536, 'groups': 1, 'parabolics': 64}
+B3*C3/001101 {'spaces': 1616, 'survivors': 1551, 'double': 536, 'groups': 1, 'parabolics': 64}
+B3*B4 {'spaces': 5928, 'survivors': 5799, 'double': 936, 'groups': 1, 'parabolics': 128}
+B3*B4/0010001 {'spaces': 4272, 'survivors': 4143, 'double': 936, 'groups': 1, 'parabolics': 128}
+Restriction and nonzero weights passed. {'spaces': 372448, 'survivors': 361127, 'groups': 88, 'parabolics': 6528, 'double': 40732}

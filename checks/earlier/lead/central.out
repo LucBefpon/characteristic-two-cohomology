@@ -1,0 +1,47 @@
+GL2 2 parabolics, blocks,H1,H2,multiple-nonzero 13 0 3 0
+GL3 4 parabolics, blocks,H1,H2,multiple-nonzero 73 0 8 0
+GL4 8 parabolics, blocks,H1,H2,multiple-nonzero 81 0 15 0
+SL4/mu2 8 parabolics, blocks,H1,H2,multiple-nonzero 342 0 21 0
+GL5 16 parabolics, blocks,H1,H2,multiple-nonzero 241 0 24 0
+GL6 32 parabolics, blocks,H1,H2,multiple-nonzero 673 0 35 0
+SL6/mu2 32 parabolics, blocks,H1,H2,multiple-nonzero 673 0 35 0
+SL6/mu3 32 parabolics, blocks,H1,H2,multiple-nonzero 673 0 35 0
+GL7 64 parabolics, blocks,H1,H2,multiple-nonzero 1793 0 48 0
+D4/mu2((0, 0, 1, 1)) 16 parabolics, blocks,H1,H2,multiple-nonzero 347 0 36 0
+D4/mu2((1, 0, 0, 1)) 16 parabolics, blocks,H1,H2,multiple-nonzero 347 0 36 0
+D4/mu2((1, 0, 1, 0)) 16 parabolics, blocks,H1,H2,multiple-nonzero 347 0 36 0
+D5/mu2((0, 0, 0, 1, 1)) 32 parabolics, blocks,H1,H2,multiple-nonzero 1018 0 55 0
+D6/mu2((0, 0, 0, 0, 1, 1)) 64 parabolics, blocks,H1,H2,multiple-nonzero 2809 0 78 0
+D6/mu2((1, 0, 1, 0, 0, 1)) 64 parabolics, blocks,H1,H2,multiple-nonzero 2394 0 66 0
+D6/mu2((1, 0, 1, 0, 1, 0)) 64 parabolics, blocks,H1,H2,multiple-nonzero 2394 0 66 0
+A1A1/diag(1, 1) 4 parabolics, blocks,H1,H2,multiple-nonzero 53 0 10 0
+A1A1T/diag(1, 1) 4 parabolics, blocks,H1,H2,multiple-nonzero 53 0 10 0
+A1A1A1/diag(0, 1, 1) 8 parabolics, blocks,H1,H2,multiple-nonzero 178 2 13 0
+A1A1A1T/diag(0, 1, 1) 8 parabolics, blocks,H1,H2,multiple-nonzero 94 2 13 0
+A1A1A1/diag(1, 0, 1) 8 parabolics, blocks,H1,H2,multiple-nonzero 178 2 13 0
+A1A1A1T/diag(1, 0, 1) 8 parabolics, blocks,H1,H2,multiple-nonzero 94 2 13 0
+A1A1A1/diag(1, 1, 0) 8 parabolics, blocks,H1,H2,multiple-nonzero 178 2 13 0
+A1A1A1T/diag(1, 1, 0) 8 parabolics, blocks,H1,H2,multiple-nonzero 94 2 13 0
+A1A1A1/diag(1, 1, 1) 8 parabolics, blocks,H1,H2,multiple-nonzero 178 0 21 0
+A1A1A1T/diag(1, 1, 1) 8 parabolics, blocks,H1,H2,multiple-nonzero 106 0 21 0
+C2A1/diag(1, 0, 1) 8 parabolics, blocks,H1,H2,multiple-nonzero 288 0 26 16
+C2A1T/diag(1, 0, 1) 8 parabolics, blocks,H1,H2,multiple-nonzero 105 0 26 16
+C2C2/diag(1, 0, 1, 0) 16 parabolics, blocks,H1,H2,multiple-nonzero 329 0 46 64
+C2C2T/diag(1, 0, 1, 0) 16 parabolics, blocks,H1,H2,multiple-nonzero 329 0 46 64
+A3A1/diag(1, 0, 1, 1) 16 parabolics, blocks,H1,H2,multiple-nonzero 240 0 24 0
+A3A1T/diag(1, 0, 1, 1) 16 parabolics, blocks,H1,H2,multiple-nonzero 240 0 24 0
+A3A3/diag(1, 0, 1, 1, 0, 1) 64 parabolics, blocks,H1,H2,multiple-nonzero 1600 0 42 0
+A3A3T/diag(1, 0, 1, 1, 0, 1) 64 parabolics, blocks,H1,H2,multiple-nonzero 1600 0 42 0
+D4A1/diag(0, 0, 1, 1, 1) 32 parabolics, blocks,H1,H2,multiple-nonzero 742 0 39 0
+D4A1T/diag(0, 0, 1, 1, 1) 32 parabolics, blocks,H1,H2,multiple-nonzero 742 0 39 0
+D4A1/diag(1, 0, 0, 1, 1) 32 parabolics, blocks,H1,H2,multiple-nonzero 742 0 39 0
+D4A1T/diag(1, 0, 0, 1, 1) 32 parabolics, blocks,H1,H2,multiple-nonzero 742 0 39 0
+D4A1/diag(1, 0, 1, 0, 1) 32 parabolics, blocks,H1,H2,multiple-nonzero 742 0 39 0
+D4A1T/diag(1, 0, 1, 0, 1) 32 parabolics, blocks,H1,H2,multiple-nonzero 742 0 39 0
+B3C2/diag(0, 0, 1, 1, 0) 32 parabolics, blocks,H1,H2,multiple-nonzero 612 0 43 164
+B3C2T/diag(0, 0, 1, 1, 0) 32 parabolics, blocks,H1,H2,multiple-nonzero 612 0 43 164
+A1^3/mu2^2 8 parabolics, blocks,H1,H2,multiple-nonzero 178 0 9 0
+A3^2/diag-mu4 64 parabolics, blocks,H1,H2,multiple-nonzero 1168 0 30 0
+A3^2/anti-mu4 64 parabolics, blocks,H1,H2,multiple-nonzero 1168 0 30 0
+T3 1 parabolics, blocks,H1,H2,multiple-nonzero 2 0 0 0
+TOTAL 46 1143 28347

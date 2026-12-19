@@ -1,0 +1,10 @@
+SL2 length 8 function span 285 transfers 120 Tate 45 orders [1, 2, 3, 4, 5, 6, 7, 8, 9] jet transfer ranks [1, 2, 4, 6, 9, 12, 16, 20] adjustments 0
+GL2 length 8 function span 165 transfers 70 Tate 25 orders [1, 0, 3, 0, 5, 0, 7, 0, 9] jet transfer ranks [4, 3, 17, 13, 43, 34, 86, 70] adjustments 0
+PGL2 length 8 function span 165 transfers 70 Tate 25 orders [1, 0, 3, 0, 5, 0, 7, 0, 9] jet transfer ranks [3, 0, 10, 0, 21, 0, 36, 0] adjustments 0
+SL3 length 5 function span 9996 transfers 4980 Tate 36 orders [1, 0, 8, 0, 27, 0] jet transfer ranks [8, 20, 100, 203, 589] adjustments 0
+GL3 length 5 function span 994 transfers 479 Tate 36 orders [1, 0, 8, 0, 27, 0] jet transfer ranks [9, 28, 137, 331, 956] adjustments 0
+PGL3 length 5 function span 3444 transfers 1704 Tate 36 orders [1, 0, 8, 0, 27, 0] jet transfer ranks [8, 20, 100, 203, 589] adjustments 0
+SL4 length 4 function span 32538 transfers 16174 Tate 190 orders [1, 0, 21, 0, 168] jet transfer ranks [15, 84, 596, 2296] adjustments 3
+GL4 length 4 function span 11732 transfers 5806 Tate 120 orders [1, 0, 15, 0, 104] jet transfer ranks [16, 105, 711, 3061] adjustments 0
+PGL4 length 4 function span 14182 transfers 7031 Tate 120 orders [1, 0, 15, 0, 104] jet transfer ranks [15, 90, 590, 2366] adjustments 3
+TOTAL 9 73501 36434 633 13656 6

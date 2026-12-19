@@ -1,0 +1,8 @@
+Both elimination methods agree: B3 4
+Both elimination methods agree: C3 5
+Both elimination methods agree: G2 5
+Both elimination methods agree: D4 4
+Both elimination methods agree: F4 4
+Both elimination methods agree: E6 4
+E7 q=0..4 weight tests=14 nonzero=9 dims=[1, 0, 133, 56, 8910]
+E8 q=0..4 weight tests=11 nonzero=8 dims=[1, 0, 248, 0, 30875]

@@ -1,0 +1,62 @@
+{
+  "GL2": {
+    "ambient_rank": 4,
+    "cases": 12,
+    "homology_rank": 2,
+    "noncycle_denominators": 11,
+    "rescaled_nonzero_boundaries": 24,
+    "squared_parameters": 2,
+    "unchanged_parameters": 0,
+    "zero_scheme_rank": 2
+  },
+  "GL2+torus": {
+    "ambient_rank": 5,
+    "cases": 17,
+    "homology_rank": 2,
+    "noncycle_denominators": 16,
+    "rescaled_nonzero_boundaries": 51,
+    "squared_parameters": 2,
+    "unchanged_parameters": 0,
+    "zero_scheme_rank": 3
+  },
+  "PGL2": {
+    "ambient_rank": 3,
+    "cases": 8,
+    "homology_rank": 2,
+    "noncycle_denominators": 7,
+    "rescaled_nonzero_boundaries": 8,
+    "squared_parameters": 1,
+    "unchanged_parameters": 1,
+    "zero_scheme_rank": 2
+  },
+  "PGL2+torus": {
+    "ambient_rank": 4,
+    "cases": 12,
+    "homology_rank": 2,
+    "noncycle_denominators": 11,
+    "rescaled_nonzero_boundaries": 24,
+    "squared_parameters": 1,
+    "unchanged_parameters": 1,
+    "zero_scheme_rank": 3
+  },
+  "SL2": {
+    "ambient_rank": 3,
+    "cases": 8,
+    "homology_rank": 2,
+    "noncycle_denominators": 4,
+    "rescaled_nonzero_boundaries": 8,
+    "squared_parameters": 1,
+    "unchanged_parameters": 1,
+    "zero_scheme_rank": 2
+  },
+  "SL2+torus": {
+    "ambient_rank": 4,
+    "cases": 12,
+    "homology_rank": 2,
+    "noncycle_denominators": 8,
+    "rescaled_nonzero_boundaries": 24,
+    "squared_parameters": 1,
+    "unchanged_parameters": 1,
+    "zero_scheme_rank": 3
+  }
+}
