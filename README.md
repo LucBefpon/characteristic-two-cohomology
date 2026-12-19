@@ -1,6 +1,6 @@
 # The cohomology ring of the first Frobenius kernel in characteristic two
 
-**Lucas Wolff** · Preprint and accompanying Lean 4 development · [Version 1.0.0](https://github.com/LucBefpon/characteristic-two-cohomology/releases/tag/v1.0.0)
+**Lucas Wolff** · Preprint and accompanying Lean 4 development · [Version 1.0.1](https://github.com/LucBefpon/characteristic-two-cohomology/releases/tag/v1.0.1)
 
 [Read the paper (PDF)](paper/cohomology.pdf) · [LaTeX source](paper/cohomology.tex) · [Standalone source ZIP](paper/cohomology.zip) · [Verification records](verification/README.md)
 
@@ -27,7 +27,7 @@ The earlier draft's theorem numbers and internal file names survive in some comm
 Use a fresh checkout, Git, a POSIX shell and [Elan](https://github.com/leanprover/elan). Lean 4.36.0 and the dependencies are pinned in [lean-toolchain](lean-toolchain) and [lake-manifest.json](lake-manifest.json). The first build downloads dependencies and can take considerable disk space and time.
 
 ```sh
-git clone --branch v1.0.0 --depth 1 https://github.com/LucBefpon/characteristic-two-cohomology.git
+git clone --branch v1.0.1 --depth 1 https://github.com/LucBefpon/characteristic-two-cohomology.git
 cd characteristic-two-cohomology
 ./verify.sh
 ```
