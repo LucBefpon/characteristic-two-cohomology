@@ -1,0 +1,2 @@
+'JointEight.splitting_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointEight.dense_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]

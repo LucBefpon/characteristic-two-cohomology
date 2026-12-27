@@ -1,0 +1,20 @@
+[
+  {
+    "module": "JointEightDense",
+    "source": "19befc74fc6dc003a9f3e32bcfdb2ec513a027c241ccb4694c88e2beed45a4d7",
+    "object": "bc25b58e1c7b4a0d38a3beba93a2bde532b334d8f4a5ce1216f6973ea9c4d0f5",
+    "log": "fa399ff8586790d3f1003d15d9609a0911830d8df3701f556b6472a88eda557f"
+  },
+  {
+    "module": "JointEightOrbits",
+    "source": "800afd696aa5d6b2fb4d579d7dd2d0b03a98e6871eddaef8ce9ca0e651f4dc89",
+    "object": "e15ecb4fd658c85683f0f9ffe8e67f148b9ad458377f1064bf7f83b2dbf2286a",
+    "log": "cc3900f9948ca43d1b55ac15dd4b3bd70ecd8709198dc24f32aecf2062d624e3"
+  },
+  {
+    "module": "Applications",
+    "source": "292628a764bc1e1c3d42ef895b9f4cf1cd7e5aecfb4c2b3cb4f2b9dae51c330b",
+    "object": "f5ffb6da56e0ed2d294918b81cfacd019231df954792d7d73b15f30aed70a9be",
+    "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

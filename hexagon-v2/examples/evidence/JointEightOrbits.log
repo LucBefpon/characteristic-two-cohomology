@@ -1,0 +1,3 @@
+'JointEight.OrbitAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointEight.paired_embeddings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointEight.involution_embeddings' depends on axioms: [propext, Classical.choice, Quot.sound]
