@@ -1,0 +1,4 @@
+'EvePair.flat_cancel_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.flat_generalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.closed_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.continuous_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

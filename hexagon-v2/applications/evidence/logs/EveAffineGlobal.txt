@@ -1,0 +1,3 @@
+'TargetBridge.Spec.coordinates_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.Spec.coordinates_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.Spec.tensor_universal' depends on axioms: [propext, Classical.choice, Quot.sound]

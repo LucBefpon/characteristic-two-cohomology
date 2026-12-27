@@ -1,0 +1,1 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.highest_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

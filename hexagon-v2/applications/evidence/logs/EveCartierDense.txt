@@ -1,0 +1,6 @@
+'EveCartier.square_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.multiplier_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.multiplier_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.dense_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.dense_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.dense_cup' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'EveCartier.dense_borel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.cartier_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.cartier_product' depends on axioms: [propext, Classical.choice, Quot.sound]

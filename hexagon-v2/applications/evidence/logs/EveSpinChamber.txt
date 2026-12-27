@@ -1,0 +1,9 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.chart_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.chamber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_heights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_based' depends on axioms: [propext, Classical.choice, Quot.sound]

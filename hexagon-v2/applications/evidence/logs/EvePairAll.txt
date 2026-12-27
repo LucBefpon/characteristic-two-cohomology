@@ -1,0 +1,174 @@
+@EvePair.pair_detects_maps : ∀ {K R A Y : Type} [inst : Field K] [inst_1 : CommRing R] [inst_2 : Algebra K R]
+  [inst_3 : CommRing A] [inst_4 : Algebra K A] {G : CharTwo.AffineGroup K A} {j : R →ₐ[K] A}
+  {hc : CharTwo.OrbitOpen.Covers j (CharTwo.OrbitOpen.charts j)} {J : G.SubgroupEquations}
+  [inst_5 : TopologicalSpace Y],
+  CharTwo.OrbitOpen.Homogeneous J (CharTwo.OrbitOpen.parameter G hc) →
+    ∀ (P : TargetBridge.LRS K Y), Function.Injective fun f => f.comp (TargetBridge.asMap (QuotAtlas.genericPair G hc))
+@EvePair.equivariant_iff_universal_pair : ∀ {K R A Y D : Type} [inst : Field K] [inst_1 : CommRing R]
+  [inst_2 : Algebra K R] [inst_3 : CommRing A] [inst_4 : Algebra K A] {G : CharTwo.AffineGroup K A}
+  {X : G.AlgebraAction R} {j : R →ₐ[K] A} {hc : CharTwo.OrbitOpen.Covers j (CharTwo.OrbitOpen.charts j)}
+  {J : G.SubgroupEquations} [inst_5 : TopologicalSpace Y] [inst_6 : TopologicalSpace D] {P : TargetBridge.LRS K Y}
+  {M : TargetBridge.LRS K D} {b : TargetBridge.Binary P (TargetBridge.Spec K A) M}
+  {i : (TargetBridge.openSpec K (QuotAtlas.zariski (CharTwo.OrbitOpen.charts j))).Hom P}
+  {k : (TargetBridge.openSpec K (QuotAtlas.zariski (QuotAtlas.overGroup G (CharTwo.OrbitOpen.charts j)))).Hom M},
+  CharTwo.OrbitOpen.Homogeneous J (CharTwo.OrbitOpen.parameter G hc) →
+    X.Equivariant G.leftRegular j →
+      b.fst.comp k = i.comp (TargetBridge.OpenProduct.fst G (CharTwo.OrbitOpen.charts j)) →
+        b.snd.comp k = TargetBridge.OpenProduct.snd G (CharTwo.OrbitOpen.charts j) →
+          ∀ (a : M.Hom P),
+            TargetBridge.Equivariant X b a i ↔
+              have F := i.comp (TargetBridge.asMap ⟨j, hc⟩);
+              have x := EvePair.representative G;
+              have g := EvePair.actor G;
+              a.comp (b.pair (F.comp (TargetBridge.Spec.map x.eval)) (TargetBridge.Spec.map g.eval)) =
+                F.comp (TargetBridge.Spec.map (g⁻¹ * x).eval)
+@EvePair.pair_descent : ∀ {K R Y : Type} [inst : Field K] [inst_1 : CommRing R] [inst_2 : Algebra K R]
+  [inst_3 : TopologicalSpace Y] {P : TargetBridge.LRS K Y} {A : Type} [inst_4 : CommRing A] [inst_5 : Algebra K A]
+  {G : CharTwo.AffineGroup K A} {j : R →ₐ[K] A} {hc : CharTwo.OrbitOpen.Covers j (CharTwo.OrbitOpen.charts j)}
+  {J : G.SubgroupEquations},
+  CharTwo.OrbitOpen.Homogeneous J (CharTwo.OrbitOpen.parameter G hc) →
+    ∀ (H : (TargetBridge.Spec K (TensorProduct K A A)).Hom P),
+      (∃! k, k.comp (TargetBridge.asMap (QuotAtlas.genericPair G hc)) = H) ↔
+        EvePair.Overlaps (QuotAtlas.genericPair G hc) H
+@EvePair.product_on_open : ∀ {K R A Y Z D : Type} [inst : Field K] [inst_1 : CommRing R] [inst_2 : Algebra K R]
+  [inst_3 : CommRing A] [inst_4 : Algebra K A] [inst_5 : TopologicalSpace Y] [inst_6 : TopologicalSpace Z]
+  [inst_7 : TopologicalSpace D] {P : TargetBridge.LRS K Y} {Q : TargetBridge.LRS K Z} {M : TargetBridge.LRS K D}
+  {G : CharTwo.AffineGroup K A} {j : R →ₐ[K] A} {hc : CharTwo.OrbitOpen.Covers j (CharTwo.OrbitOpen.charts j)}
+  {J : G.SubgroupEquations},
+  CharTwo.OrbitOpen.Homogeneous J (CharTwo.OrbitOpen.parameter G hc) →
+    ∀ (b : TargetBridge.Binary P Q M)
+      (f : (TargetBridge.openSpec K (QuotAtlas.zariski (QuotAtlas.overGroup G (CharTwo.OrbitOpen.charts j)))).Hom P)
+      (g : (TargetBridge.openSpec K (QuotAtlas.zariski (QuotAtlas.overGroup G (CharTwo.OrbitOpen.charts j)))).Hom Q),
+      ∃! k, b.fst.comp k = f ∧ b.snd.comp k = g
+@EvePair.equivariant_iff_pair : ∀ {K R A Y D : Type} [inst : Field K] [inst_1 : CommRing R] [inst_2 : Algebra K R]
+  [inst_3 : CommRing A] [inst_4 : Algebra K A] [inst_5 : TopologicalSpace Y] [inst_6 : TopologicalSpace D]
+  {P : TargetBridge.LRS K Y} {M : TargetBridge.LRS K D} {G : CharTwo.AffineGroup K A} {X : G.AlgebraAction R}
+  {j : R →ₐ[K] A} {hc : CharTwo.OrbitOpen.Covers j (CharTwo.OrbitOpen.charts j)} {J : G.SubgroupEquations},
+  CharTwo.OrbitOpen.Homogeneous J (CharTwo.OrbitOpen.parameter G hc) →
+    X.Equivariant G.leftRegular j →
+      ∀ (b : TargetBridge.Binary P (TargetBridge.Spec K A) M) (a : M.Hom P)
+        (i : (TargetBridge.openSpec K (QuotAtlas.zariski (CharTwo.OrbitOpen.charts j))).Hom P),
+        TargetBridge.Equivariant X b a i ↔
+          have F := i.comp (TargetBridge.asMap ⟨j, hc⟩);
+          have x := EvePair.representative G;
+          have g := EvePair.actor G;
+          a.comp (b.pair (F.comp (TargetBridge.Spec.map x.eval)) (TargetBridge.Spec.map g.eval)) =
+            F.comp (TargetBridge.Spec.map (g⁻¹ * x).eval)
+@EvePair.equivariant_iff_tests : ∀ {K R A Y D : Type} [inst : Field K] [inst_1 : CommRing R] [inst_2 : Algebra K R]
+  [inst_3 : CommRing A] [inst_4 : Algebra K A] [inst_5 : TopologicalSpace Y] [inst_6 : TopologicalSpace D]
+  {P : TargetBridge.LRS K Y} {M : TargetBridge.LRS K D} {G : CharTwo.AffineGroup K A} {X : G.AlgebraAction R}
+  {j : R →ₐ[K] A} {hc : CharTwo.OrbitOpen.Covers j (CharTwo.OrbitOpen.charts j)} {J : G.SubgroupEquations}
+  (m : CharTwo.OrbitOpen.Homogeneous J (CharTwo.OrbitOpen.parameter G hc)),
+  X.Equivariant G.leftRegular j →
+    ∀ (b : TargetBridge.Binary P (TargetBridge.Spec K A) M) (a : M.Hom P)
+      (i : (TargetBridge.openSpec K (QuotAtlas.zariski (CharTwo.OrbitOpen.charts j))).Hom P),
+      TargetBridge.Equivariant X b a i ↔
+        ∀ {B : Type} [inst_7 : CommRing B] [inst_8 : Algebra K B]
+          (p : CharTwo.OrbitOpen.Test K (CharTwo.OrbitOpen.charts j) B) (g : G.Point B),
+          a.comp (b.pair (i.comp (TargetBridge.asMap p)) (TargetBridge.Spec.map g.eval)) =
+            i.comp (TargetBridge.asMap (m.act g⁻¹ p))
+@EvePair.pair_pullback_descent : ∀ {K R B T Y : Type} [inst : Field K] [inst_1 : CommRing R] [inst_2 : Algebra K R]
+  [inst_3 : CommRing B] [inst_4 : Algebra K B] [inst_5 : CommRing T] [inst_6 : Algebra K T]
+  [inst_7 : TopologicalSpace Y] {P : TargetBridge.LRS K Y} {u : B →ₐ[K] T} {A : Type} [inst_8 : CommRing A]
+  [inst_9 : Algebra K A] {G : CharTwo.AffineGroup K A} {j : R →ₐ[K] A}
+  {hc : CharTwo.OrbitOpen.Covers j (CharTwo.OrbitOpen.charts j)} {J : G.SubgroupEquations}
+  {r : CharTwo.OrbitOpen.Test K (QuotAtlas.overGroup G (CharTwo.OrbitOpen.charts j)) B}
+  {z : TensorProduct K A A →ₐ[K] T},
+  CharTwo.OrbitOpen.Homogeneous J (CharTwo.OrbitOpen.parameter G hc) →
+    CharTwo.OrbitOpen.Cartesian (↑(QuotAtlas.genericPair G hc)) (↑r) u z →
+      ∀ (f : (TargetBridge.Spec K T).Hom P),
+        (∃! g, g.comp (TargetBridge.Spec.map u) = f) ↔
+          ∀ {D : Type} [inst_10 : CommRing D] [inst_11 : Algebra K D] (l r : T →ₐ[K] D),
+            l.comp u = r.comp u → f.comp (TargetBridge.Spec.map l) = f.comp (TargetBridge.Spec.map r)
+@EvePair.equivariant_factor_iff : ∀ {K R A Y D : Type} [inst : Field K] [inst_1 : CommRing R] [inst_2 : Algebra K R]
+  [inst_3 : CommRing A] [inst_4 : Algebra K A] [inst_5 : TopologicalSpace Y] [inst_6 : TopologicalSpace D]
+  {P : TargetBridge.LRS K Y} {M : TargetBridge.LRS K D} {G : CharTwo.AffineGroup K A} {X : G.AlgebraAction R}
+  {j : R →ₐ[K] A} {hc : CharTwo.OrbitOpen.Covers j (CharTwo.OrbitOpen.charts j)} {J : G.SubgroupEquations},
+  CharTwo.OrbitOpen.Homogeneous J (CharTwo.OrbitOpen.parameter G hc) →
+    X.Equivariant G.leftRegular j →
+      ∀ (b : TargetBridge.Binary P (TargetBridge.Spec K A) M) (a : M.Hom P) (F : (TargetBridge.Spec K A).Hom P),
+        (∃! i, i.comp (TargetBridge.asMap ⟨j, hc⟩) = F ∧ TargetBridge.Equivariant X b a i) ↔
+          F.comp (TargetBridge.Spec.map (CharTwo.AffineGroup.Point.eval 1)) = F.comp (TargetBridge.Spec.map J.π) ∧
+            a.comp
+                (b.pair (F.comp (TargetBridge.Spec.map (EvePair.representative G).eval))
+                  (TargetBridge.Spec.map (EvePair.actor G).eval)) =
+              F.comp (TargetBridge.Spec.map ((EvePair.actor G)⁻¹ * EvePair.representative G).eval)
+@EvePair.mono_iff_identity_fibre : ∀ {K R A Y D : Type} [inst : Field K] [inst_1 : CommRing R] [inst_2 : Algebra K R]
+  [inst_3 : CommRing A] [inst_4 : Algebra K A] [inst_5 : TopologicalSpace Y] [inst_6 : TopologicalSpace D]
+  {P : TargetBridge.LRS K Y} {M : TargetBridge.LRS K D} {G : CharTwo.AffineGroup K A} {X : G.AlgebraAction R}
+  {j : R →ₐ[K] A} {hc : CharTwo.OrbitOpen.Covers j (CharTwo.OrbitOpen.charts j)} {J : G.SubgroupEquations},
+  CharTwo.OrbitOpen.Homogeneous J (CharTwo.OrbitOpen.parameter G hc) →
+    X.Equivariant G.leftRegular j →
+      ∀ {b : TargetBridge.Binary P (TargetBridge.Spec K A) M} {a : M.Hom P}
+        {i : (TargetBridge.openSpec K (QuotAtlas.zariski (CharTwo.OrbitOpen.charts j))).Hom P},
+        TargetBridge.Equivariant X b a i →
+          ((∀ (S : Type) [inst_7 : CommRing S] [inst_8 : Algebra K S], Function.Injective fun t => i.comp t) ↔
+            have F := i.comp (TargetBridge.asMap ⟨j, hc⟩);
+            ∀ {S : Type} [inst_7 : CommRing S] [inst_8 : Algebra K S] (x : G.Point S),
+              F.comp (TargetBridge.Spec.map (CharTwo.AffineGroup.Point.eval 1)) =
+                  F.comp (TargetBridge.Spec.map x.eval) ↔
+                x ∈ J.points S)
+@EvePair.equivariant_iff_orbit : ∀ {K R A Y D : Type} [inst : Field K] [inst_1 : CommRing R] [inst_2 : Algebra K R]
+  [inst_3 : CommRing A] [inst_4 : Algebra K A] [inst_5 : TopologicalSpace Y] [inst_6 : TopologicalSpace D]
+  {P : TargetBridge.LRS K Y} {M : TargetBridge.LRS K D} {G : CharTwo.AffineGroup K A} {X : G.AlgebraAction R}
+  {j : R →ₐ[K] A} {hc : CharTwo.OrbitOpen.Covers j (CharTwo.OrbitOpen.charts j)} {J : G.SubgroupEquations},
+  CharTwo.OrbitOpen.Homogeneous J (CharTwo.OrbitOpen.parameter G hc) →
+    X.Equivariant G.leftRegular j →
+      ∀ (b : TargetBridge.Binary P (TargetBridge.Spec K A) M) (a : M.Hom P)
+        (i : (TargetBridge.openSpec K (QuotAtlas.zariski (CharTwo.OrbitOpen.charts j))).Hom P),
+        (∀ (p : (TargetBridge.Spec K (TensorProduct K A A)).Hom P) (u v : G.Point (TensorProduct K A A)),
+            EvePair.actOn b a (EvePair.actOn b a p u) v = EvePair.actOn b a p (u * v)) →
+          (TargetBridge.Equivariant X b a i ↔
+            have F := i.comp (TargetBridge.asMap ⟨j, hc⟩);
+            EvePair.actOn b a (F.comp (TargetBridge.Spec.map (CharTwo.AffineGroup.Point.eval 1))) G.generic⁻¹ = F)
+@EvePair.at_mark : ∀ {K A R B Y D : Type} [inst : Field K] [inst_1 : CommRing A] [inst_2 : Algebra K A]
+  [inst_3 : CommRing R] [inst_4 : Algebra K R] [inst_5 : CommRing B] [inst_6 : Algebra K B]
+  {G : CharTwo.AffineGroup K A} {X : G.AlgebraAction R} {j : R →ₐ[K] A} {Z : G.AlgebraAction B} {z : B →ₐ[K] K} {n : ℕ}
+  [inst_7 : TopologicalSpace Y] [inst_8 : TopologicalSpace D] {P : TargetBridge.LRS K Y} {M : TargetBridge.LRS K D}
+  (h : QuotAtlas.QuotientConclusion Z z X j n) (b : TargetBridge.Binary P (TargetBridge.Spec K A) M) (a : M.Hom P)
+  (i : (TargetBridge.openSpec K (QuotAtlas.zariski (CharTwo.OrbitOpen.charts j))).Hom P),
+  TargetBridge.Equivariant X b a i ↔
+    have F := i.comp (TargetBridge.asMap ⟨j, ⋯⟩);
+    have x := EvePair.representative G;
+    have g := EvePair.actor G;
+    a.comp (b.pair (F.comp (TargetBridge.Spec.map x.eval)) (TargetBridge.Spec.map g.eval)) =
+      F.comp (TargetBridge.Spec.map (g⁻¹ * x).eval)
+@EvePair.marked_extension : ∀ {K A R S Y D : Type} [inst : Field K] [inst_1 : CharP K 2] [inst_2 : CommRing A]
+  [inst_3 : Algebra K A] [inst_4 : Algebra.FiniteType K A] [inst_5 : CommRing R] [inst_6 : Algebra K R]
+  [inst_7 : CommRing S] [inst_8 : Algebra K S] {G : CharTwo.AffineGroup K A} {red : G.Reductive} {B : G.Flag}
+  {d : B.Data} {X : G.AlgebraAction R} {j : R →ₐ[K] A} {C : R →+ R} {H : QuotAtlas.Further X} {Z : G.AlgebraAction S}
+  {z : S →ₐ[K] K} {n : ℕ} [inst_9 : TopologicalSpace Y] [inst_10 : TopologicalSpace D] {P : TargetBridge.LRS K Y}
+  {M : TargetBridge.LRS K D} [IrreducibleSpace Y] [∀ (y : Y), IsReduced (P.stalk y)]
+  [∀ (y : Y), IsIntegrallyClosed (P.stalk y)] (q : QuotAtlas.QuotientConclusion Z z X j n),
+  Char2Atlas.Base.Splits d X C →
+    ∀ (m : FrobBridge.SourceAndTargets red d X j C H) (b : TargetBridge.Binary P (TargetBridge.Spec K A) M)
+      (a : M.Hom P) (i : (TargetBridge.openSpec K (QuotAtlas.zariski (CharTwo.OrbitOpen.charts j))).Hom P),
+      TargetBridge.AffineOpens P →
+        TargetBridge.Separated P →
+          i.IsOpenImmersion →
+            (have F := i.comp (TargetBridge.asMap ⟨j, ⋯⟩);
+              have x := EvePair.representative G;
+              have g := EvePair.actor G;
+              a.comp (b.pair (F.comp (TargetBridge.Spec.map x.eval)) (TargetBridge.Spec.map g.eval)) =
+                F.comp (TargetBridge.Spec.map (g⁻¹ * x).eval)) →
+              ∃ ψ,
+                (∀ (φ : (JointEight.absoluteSpace P).FromFrob),
+                    FrobBridge.Space.Along (JointEight.arrow i) (JointEight.marked m) φ ↔ φ = ψ) ∧
+                  CategoryTheory.CategoryStruct.comp (FrobBridge.Space.unit (JointEight.absoluteSpace P).absolute) ψ =
+                    CategoryTheory.CategoryStruct.id (JointEight.absoluteSpace P).structureModule
+'EvePair.representative' depends on axioms: [propext, Quot.sound]
+'EvePair.actor' depends on axioms: [propext, Quot.sound]
+'EvePair.Overlaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.actOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.pair_detects_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.equivariant_iff_universal_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.pair_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.product_on_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.equivariant_iff_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.equivariant_iff_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.pair_pullback_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.equivariant_factor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.mono_iff_identity_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.equivariant_iff_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.at_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.marked_extension' depends on axioms: [propext, Classical.choice, Quot.sound]

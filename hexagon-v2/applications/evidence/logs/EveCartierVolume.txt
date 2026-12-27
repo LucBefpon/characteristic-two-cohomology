@@ -1,0 +1,4 @@
+'EveCartier.trace_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.symbol_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.volume_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.invariant_volume' depends on axioms: [propext, Classical.choice, Quot.sound]

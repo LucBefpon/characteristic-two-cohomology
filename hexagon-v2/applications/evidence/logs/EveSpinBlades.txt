@@ -1,0 +1,3 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Blade.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.blade_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.blade' depends on axioms: [propext, Classical.choice, Quot.sound]

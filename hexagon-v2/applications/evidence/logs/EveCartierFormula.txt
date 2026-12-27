@@ -1,0 +1,4 @@
+'EveCartier.dual_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.volume_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.regular_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.cartier_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.levi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.levi_borel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Normalized.product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.cascade_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

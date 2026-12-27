@@ -1,0 +1,7 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.project_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.project_ad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.null_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.lift_printed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.lift_reference_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

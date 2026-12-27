@@ -1,0 +1,10 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.levi_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.levi_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

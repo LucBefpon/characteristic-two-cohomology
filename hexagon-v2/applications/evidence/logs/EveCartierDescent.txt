@@ -1,0 +1,4 @@
+'EveCartier.Central.invariant_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.Central.root_sum_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.Central.pull_highest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.Central.descent' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.moving_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.coroot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.moving_coroot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

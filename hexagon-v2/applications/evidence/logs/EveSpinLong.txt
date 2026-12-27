@@ -1,0 +1,9 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.middle_slot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.long_switch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.pair_switch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

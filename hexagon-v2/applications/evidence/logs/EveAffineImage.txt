@@ -1,0 +1,4 @@
+'TargetBridge.OpenProduct.comparison_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.OpenProduct.comparison_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.OpenProduct.comparison_emb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.OpenProduct.comparison_stalk_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]

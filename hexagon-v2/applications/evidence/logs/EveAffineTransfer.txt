@@ -1,0 +1,39 @@
+@transfer_embedding : ∀ {K R A Z : Type} [inst : Field K] [inst_1 : CommRing R] [inst_2 : Algebra K R]
+  [inst_3 : CommRing A] [inst_4 : Algebra K A] [inst_5 : TopologicalSpace Z] {L : LRS K Z} {G : AffineGroup K A}
+  {j : R →ₐ[K] A} {X : G.AlgebraAction R} {J : G.SubgroupEquations} {hc : Covers j (charts j)},
+  Homogeneous J (parameter G hc) →
+    X.Equivariant G.leftRegular j →
+      ∀ {Q : Target K} (σ : Morphism (groupFunctor G) Q),
+        Invariant J σ →
+          (∀ (T : Target K) (a : Morphism (groupFunctor G) T), Invariant J a → ∃! k, k.comp σ = a) →
+            HasCharts L →
+              ∀ (E : (S : Type) → [inst_6 : CommRing S] → [inst_7 : Algebra K S] → Q.obj S ≃ (Spec K S).Hom L),
+                (∀ {S T : Type} [inst_6 : CommRing S] [inst_7 : Algebra K S] [inst_8 : CommRing T]
+                    [inst_9 : Algebra K T] (x : Q.obj S) (v : S →ₐ[K] T),
+                    (E T) (Q.map v x) = ((E S) x).comp (Spec.map v)) →
+                  let W := openSpec K (zariski (charts j));
+                  have π := asMap ⟨j, hc⟩;
+                  have q := (E A) (σ.app G.generic);
+                  ∃ (n : Homogeneous J σ),
+                    ∃ u,
+                      u.comp π = q ∧
+                        (∀ (k : W.Hom L), k.comp π = q → k = u) ∧
+                          (∃ v, v.comp q = π ∧ v.comp u = Hom.ident W ∧ u.comp v = Hom.ident L) ∧
+                            ∀ {Y D : Type} [inst_6 : TopologicalSpace Y] [inst_7 : TopologicalSpace D] {P : LRS K Y}
+                              {M : LRS K D} (b : Binary P (Spec K A) M) (a : M.Hom P) (e : L.Hom P),
+                              e.IsOpenImmersion →
+                                (e.comp u).IsOpenImmersion ∧
+                                  (e.comp u).comp π = e.comp q ∧
+                                    (Equivariant X b a (e.comp u) ↔
+                                      ∀ {S : Type} [inst_8 : CommRing S] [inst_9 : Algebra K S] (x : Q.obj S)
+                                        (g : G.Point S),
+                                        a.comp (b.pair (e.comp ⋯) (Spec.map g.eval)) = e.comp ((E S) (n.act ⋯ x)))
+'TargetBridge.OpenProduct.transfer_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.openSpec.fromAffines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.OpenProduct.fromPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.OpenProduct.comparison_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.OpenProduct.target_test_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.Equivariant.tests_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.OpenProduct.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.OpenProduct.comparison_open_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.openSpec.compare_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'TargetBridge.HasCharts.fromAlgebras' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.openSpec.fromTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.OpenProduct.fromPairs' depends on axioms: [propext, Classical.choice, Quot.sound]

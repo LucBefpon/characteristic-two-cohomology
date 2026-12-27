@@ -1,0 +1,8 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.card_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Based.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.anti_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.dimensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

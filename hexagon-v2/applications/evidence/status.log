@@ -1,0 +1,127 @@
+JointEightDense.txt 0 13.38
+JointEightOrbits.txt 0 14.07
+Applications.txt 0 2.16
+EveCommonTransport.txt 0 4.52
+EveCommonMarks.txt 0 29.45
+EveCommon.txt 0 4.29
+EvePicard.txt 0 3.89
+EvePicardWeight.txt 0 1.77
+EvePicardMarked.txt 0 3.92
+EveSpinWedge.txt 0 2.31
+EveSpinReduction.txt 0 2.16
+EveSpinReference.txt 0 1.99
+EveSpinRank.txt 0 1.73
+EveSpinLift.txt 0 2.59
+EveSpinWeights.txt 0 2.95
+EveSpinRoots.txt 0 1.99
+EveSpinChamber.txt 0 2.55
+EveSpinSigns.txt 0 2.72
+EveSpinOpen.txt 0 2.07
+EveSpinMoving.txt 0 2.52
+EveSpinLayers.txt 0 1.75
+EveSpinCascade.txt 0 2.18
+EveSpinBlades.txt 0 2.17
+EveSpinNormalize.txt 0 2.22
+EveSpinMatch.txt 0 2.59
+EveSpinOrbit.txt 0 2.14
+EveSpinWitness.txt 0 2.02
+EveSpinSigned.txt 0 2.2
+EveSpinOrientation.txt 0 2.26
+EveSpinParity.txt 0 1.77
+EveSpinFamilies.txt 0 1.97
+EveSpinOpposite.txt 0 2.07
+EveSpinPath.txt 0 2.24
+EveSpinReflect.txt 0 1.98
+EveSpinLong.txt 0 2.26
+EveSpinShort.txt 0 2.25
+EveSpinProduct.txt 0 1.7
+EveSpinLevi.txt 0 1.88
+EveSpinChoice.txt 0 1.82
+EveSpinCount.txt 0 2.02
+EveSpinDimension.txt 0 1.89
+EveSpinSupport.txt 0 1.94
+EveSpinFixed.txt 0 1.83
+EveSpinCriterion.txt 0 1.86
+EveSpinExact.txt 0 2.13
+EveSpinCoordinates.txt 0 2.36
+EveSpinVectorSigned.txt 0 1.83
+EveSpinReverse.txt 0 1.87
+EveSpinVector.txt 0 1.62
+EveSpinDisplaced.txt 0 2.27
+EveSpinIndependence.txt 0 2.11
+EveSpinConclusion.txt 0 1.55
+EveSpinIntersection.txt 0 1.55
+EveCartierFrame.txt 0 3.95
+EveCartierCompare.txt 0 2.42
+EveCartierSymbol.txt 0 1.56
+EveCartierField.txt 0 2.04
+EveCartierVolume.txt 0 1.82
+EveCartierSource.txt 0 1.88
+EveCartierDegree.txt 0 7.06
+EveCartierOpen.txt 0 2.9
+EveCartierProjection.txt 0 2.05
+EveCartierDescent.txt 0 2.11
+EveCartierLocal.txt 0 2.19
+EveCartierOrbit.txt 0 2.42
+EveCartierTransport.txt 0 4.9
+EveCartierDivisor.txt 0 1.61
+EveCartierQuotient.txt 0 1.62
+EveCartierGauss.txt 0 1.65
+EveCartierLowest.txt 0 1.65
+EveCartierIdentity.txt 0 1.95
+EveCartierBase.txt 0 3.41
+EveCartierFormula.txt 0 2.48
+EveCartierDense.txt 0 3.67
+EveCartierResult.txt 0 2.97
+EveCartierSheaf.txt 0 2.16
+EveCartierCoefficient.txt 0 1.93
+EveCartierExact.txt 0 2.76
+EveCartierPolynomial.txt 0 4.89
+EveAffineCharts.txt 0 2.52
+EveAffineProbe.txt 0 1.71
+EveAffineRealize.txt 0 1.6
+EveAffineProduct.txt 0 1.72
+EveAffineEquivariance.txt 0 1.6
+EveAffineTests.txt 0 2.1
+EveAffineBased.txt 0 1.67
+EveAffineImage.txt 0 1.77
+EveAffineStalk.txt 0 2.04
+EveAffineGlobal.txt 0 2.8
+EveAffineCriterion.txt 0 1.55
+EveAffineUniversal.txt 0 3.61
+EveAffineQuotient.txt 0 2.09
+EveAffineTransfer.txt 0 1.66
+EvePairFlat.txt 0 1.72
+EvePairBaseChange.txt 0 1.72
+EvePairCover.txt 0 1.66
+EvePairUniversal.txt 0 2.55
+EvePairTopology.txt 0 2.49
+EvePairFibres.txt 0 1.82
+EvePairGlue.txt 0 1.5
+EvePairCoordinate.txt 0 2.32
+EvePairDescent.txt 0 1.87
+EvePairCriterion.txt 0 1.77
+EvePairSpecialize.txt 0 1.72
+EvePairFactor.txt 0 1.77
+EvePairMarked.txt 0 1.67
+EvePairExtension.txt 0 1.56
+EvePairOrbit.txt 0 1.55
+EvePairPullback.txt 0 2.07
+EvePairAll.txt 0 1.45
+GeometricApplications.txt 0 1.54
+audit.tsv 0 4.06
+walk.tsv 0 19.79
+PASS 111 project modules in 9712 imports.
+PASS 1135 constant records, 1135 distinct names, 0 repeated records checked for identical kernel data.
+PASS 1133 distinct total safe roots, 988 distinct theorem constants.
+PASS 2 compiler-generated auxiliaries checked for axioms and isolated from all logical dependencies.
+PASS 88645 graph nodes, 88643 reachable from logical roots, 3851678 direct edges and 40389 extra inductive and recursion links.
+PASS every reported axiom also occurs in the graph. Both checks use the same allowlist.
+Graph adds 0 name/axiom pairs across 0 names. See additional-paths.tsv.
+0 additional paths use only type, body and inductive-constructor references, without traversing recursor or quotient-package edges.
+PASS axiom union Classical.choice, Quot.sound, propext. No project axioms.
+Classical.choice reaches 928 logical project names. The full inventory adds 0 pairs for Classical.choice.
+Quot.sound reaches 1075 logical project names. The full inventory adds 0 pairs for Quot.sound.
+propext reaches 1091 logical project names. The full inventory adds 0 pairs for propext.
+replay.log 0 3132.29
+PASS 111 modules including the three examples, 1135 constant records including 988 theorem records. Fresh replay and final digest checks passed.

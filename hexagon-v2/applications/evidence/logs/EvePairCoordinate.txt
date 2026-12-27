@@ -1,0 +1,5 @@
+'EvePair.affine_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.Overlaps.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.flat_local_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.lift_local_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.Overlaps.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]

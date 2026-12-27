@@ -1,0 +1,3 @@
+'EvePair.orbit_of_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.specialize_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.equivariant_iff_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]

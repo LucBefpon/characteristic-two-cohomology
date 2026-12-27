@@ -1,0 +1,5 @@
+'EveCartier.perfect_of_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.recover_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.polynomial_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.cup_presentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.polynomial_test' depends on axioms: [propext, Classical.choice, Quot.sound]

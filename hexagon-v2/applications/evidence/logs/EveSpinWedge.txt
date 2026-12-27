@@ -1,0 +1,6 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.indices_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.wedge_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.printed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.swaps_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

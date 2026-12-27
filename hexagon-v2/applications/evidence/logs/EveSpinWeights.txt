@@ -1,0 +1,5 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.permutes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.shape' depends on axioms: [propext, Classical.choice, Quot.sound]

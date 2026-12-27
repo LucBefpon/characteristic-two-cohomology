@@ -1,0 +1,4 @@
+'EvePair.Overlaps.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.product_on_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.equivariant_iff_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.equivariant_iff_tests' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.realized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.realized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.choose_flag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.signed_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

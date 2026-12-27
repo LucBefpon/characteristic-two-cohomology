@@ -1,0 +1,4 @@
+'EveCartier.field_frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.field_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.symbol_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.field_trace' depends on axioms: [propext, Classical.choice, Quot.sound]

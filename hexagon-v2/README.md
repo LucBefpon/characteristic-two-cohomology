@@ -22,6 +22,8 @@ The [comparison supplement](comparisons/) adds 766 modules to the 6,753 below. I
 
 Two [worked examples](examples/README.md) apply the comparison proofs to the dense open and to paired orbits in Section 8. They have their own kernel replay and are outside the four export checks.
 
+The [geometric applications](applications/) add 107 modules and a combined import to the three example modules. They treat equivariance, compatible splittings, Picard groups and orthogonal representatives. The [verification records](applications/REPRODUCE.md) describe a separate fresh kernel replay and axiom audit. These additions are outside the comparison export checks.
+
 ## Base evidence and reproduction
 
 The [audit](verified/verification/audit/summary.log) records a fresh kernel replay of 6,753 project modules. The [axiom inventory](verified/verification/audit/axioms.log) covers 96,768 distinct project names. Only `propext`, `Classical.choice` and `Quot.sound` occur. [Four export checks](verified/verification/export/summary.log) accepted the same proof stream. They share an export format, and two share Lean code. A second clean build in the same environment reproduced the object hashes and passed a second fresh replay. The [comparison record](comparison.json) includes the matching digest of the regenerated proof stream. The four external checks ran on the first stream.

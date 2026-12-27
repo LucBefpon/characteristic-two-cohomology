@@ -1,0 +1,1247 @@
+M	JointEightDense
+C	JointEightDense	true	false	false	JointEight.dense_embedding	propext,Classical.choice,Quot.sound
+C	JointEightDense	true	false	false	JointEight.splitting_embedding	propext,Classical.choice,Quot.sound
+M	JointEightOrbits
+C	JointEightOrbits	true	false	false	JointEight.OrbitAt._proof_5	propext,Quot.sound
+C	JointEightOrbits	true	false	false	JointEight.OrbitAt._proof_15	propext,Classical.choice,Quot.sound
+C	JointEightOrbits	true	false	false	JointEight.OrbitAt._proof_12	propext,Classical.choice,Quot.sound
+C	JointEightOrbits	false	false	false	JointEight.OrbitAt	propext,Classical.choice,Quot.sound
+C	JointEightOrbits	true	false	false	JointEight.OrbitAt._proof_11	propext,Classical.choice,Quot.sound
+C	JointEightOrbits	true	false	false	JointEight.OrbitAt._proof_14	propext,Classical.choice,Quot.sound
+C	JointEightOrbits	true	false	false	JointEight.OrbitAt._proof_8	propext,Classical.choice,Quot.sound
+C	JointEightOrbits	true	false	false	JointEight.OrbitAt._proof_9	propext,Classical.choice,Quot.sound
+C	JointEightOrbits	true	false	false	JointEight.OrbitAt._proof_10	propext,Classical.choice,Quot.sound
+C	JointEightOrbits	true	false	false	JointEight.OrbitAt._proof_13	propext,Classical.choice,Quot.sound
+C	JointEightOrbits	true	false	false	JointEight.OrbitAt._proof_6	propext,Classical.choice,Quot.sound
+C	JointEightOrbits	true	false	false	JointEight.OrbitAt._proof_1	propext,Classical.choice,Quot.sound
+C	JointEightOrbits	true	false	false	JointEight.OrbitAt._proof_4	propext,Classical.choice,Quot.sound
+C	JointEightOrbits	true	false	false	JointEight.paired_embeddings	propext,Classical.choice,Quot.sound
+C	JointEightOrbits	true	false	false	JointEight.OrbitAt._proof_7	propext,Classical.choice,Quot.sound
+C	JointEightOrbits	true	false	false	JointEight.involution_embeddings	propext,Classical.choice,Quot.sound
+C	JointEightOrbits	true	false	false	JointEight.OrbitAt._proof_2	propext,Quot.sound
+C	JointEightOrbits	true	false	false	JointEight.OrbitAt._proof_3	propext,Classical.choice,Quot.sound
+M	Applications
+M	EveCommonTransport
+C	EveCommonTransport	true	false	false	_private.EveCommonTransport.0.EveCommon.source_mem	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	true	false	false	EveCommon.marked_ambient	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	true	false	false	EveCommon.Transport.same_target	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	false	false	false	EveCommon.SourceCompatibility	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	true	false	false	_private.EveCommonTransport.0.EveCommon.change_equivariant	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	false	false	false	EveCommon.changeOfMark	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	true	false	false	_private.EveCommonTransport.0.EveCommon.iso_immersion	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	true	false	false	EveCommon.transport	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	true	false	false	_private.EveCommonTransport.0.EveCommon.source_stable	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	true	false	false	EveCommon.SourceCompatibility._proof_2	
+C	EveCommonTransport	true	false	false	EveCommon.SourceCompatibility._proof_3	propext,Quot.sound
+C	EveCommonTransport	true	false	false	_private.EveCommonTransport.0.EveCommon.open_comp	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	true	false	false	_private.EveCommonTransport.0.EveCommon.sub_comp	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	true	false	false	EveCommon.SourceCompatibility._proof_5	propext,Quot.sound
+C	EveCommonTransport	false	false	false	EveCommon.Transport	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	true	false	false	_private.EveCommonTransport.0.EveCommon.localized_map	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	true	false	false	EveCommon.changeOfMark._proof_1	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	true	false	false	_private.EveCommonTransport.0.EveCommon.product_mem	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	true	false	false	EveCommon.source_compatibility	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	true	false	false	EveCommon.SourceCompatibility._proof_1	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	true	false	false	EveCommon.SourceCompatibility._proof_4	propext,Quot.sound
+C	EveCommonTransport	true	false	false	_private.EveCommonTransport.0.EveCommon.arrow_comp	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	true	false	false	EveCommon.SourceCompatibility._proof_6	propext,Classical.choice,Quot.sound
+C	EveCommonTransport	true	false	false	_private.EveCommonTransport.0.EveCommon.id_stalk	propext,Classical.choice,Quot.sound
+M	EveCommonMarks
+C	EveCommonMarks	true	false	false	EveCommon.PairAt._proof_6	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.PairAt._proof_2	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.PairAt._proof_3	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.DenseAt._proof_5	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.Extensions._proof_5	propext,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.Extensions._proof_1	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.Extensions._proof_4	propext,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.DenseAt._proof_8	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.DenseAt._proof_9	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.Ambient._proof_5	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.DenseAt._proof_7	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.Ambient._proof_2	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.Ambient._proof_3	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	_private.EveCommonMarks.0.EveCommon.overlap	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.Ambient._proof_7	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.DenseAt._proof_2	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.DenseAt._proof_3	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.DenseAt._proof_1	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.DenseAt._proof_4	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.PairAt._proof_5	propext,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.at_pair	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.Ambient._proof_4	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	false	false	false	EveCommon.Ambient	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.Ambient._proof_1	propext,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.Overlap._proof_2	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.DenseAt._proof_6	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.at_dense	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.Extensions._proof_6	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.PairAt._proof_7	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	false	false	false	EveCommon.Overlap	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.Extensions._proof_2	
+C	EveCommonMarks	true	false	false	EveCommon.Extensions._proof_3	propext,Quot.sound
+C	EveCommonMarks	false	false	false	EveCommon.DenseAt	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.Ambient._proof_6	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	false	false	false	EveCommon.Extensions	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.PairAt._proof_1	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.PairAt._proof_4	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	false	false	false	EveCommon.PairAt	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.Ambient._proof_8	propext,Classical.choice,Quot.sound
+C	EveCommonMarks	true	false	false	EveCommon.Overlap._proof_1	propext,Quot.sound
+M	EveCommon
+C	EveCommon	true	false	false	EveCommon.simultaneous_embeddings	propext,Classical.choice,Quot.sound
+M	EvePicard
+C	EvePicard	true	false	false	EvePicard.corollary10_3	propext,Classical.choice,Quot.sound
+C	EvePicard	true	false	false	EvePicard.derived_subgroup	propext,Classical.choice,Quot.sound
+M	EvePicardWeight
+C	EvePicardWeight	true	false	false	EvePicard.weyl_value	propext,Classical.choice,Quot.sound
+C	EvePicardWeight	true	false	false	EvePicard.coordinate_test	propext,Classical.choice,Quot.sound
+M	EvePicardMarked
+C	EvePicardMarked	true	false	false	EvePicard.prescribed	propext,Classical.choice,Quot.sound
+C	EvePicardMarked	true	false	false	EvePicard.group_mark	propext,Classical.choice,Quot.sound
+C	EvePicardMarked	true	false	false	EvePicard.match_iff_ideal	propext,Classical.choice,Quot.sound
+M	EveSpinWedge
+C	EveSpinWedge	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.atom	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.q_H	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.wedge	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.blocks._f	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.B_H_ne	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.blocks.match_1	
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.atom._proof_4	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.swaps_blocks	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.atom_add	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.atom._proof_1	propext,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.B_H	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.atom.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.initial_card._simp_1_3	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rad.eq_2	propext,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.indices._proof_1	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.initial.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.blocks	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.indices_set	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.initial_card	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.wedge_comm	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.blocks.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.H_slots	propext,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.B_rad	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.wedge.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.blocks.eq_2	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rad	propext,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.indices.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.atom_apply	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.indices_lt	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.indices_length	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.blocks.eq_3	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.wedge_move	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rad._proof_1	
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.wedge_self	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rad.eq_1	propext,Quot.sound
+C	EveSpinWedge	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.blocks._sunfold	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.printed	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.initial_card._simp_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.initial_card._simp_1_4	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.H	propext,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.indices_mem	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.wedge_apply	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	false	false	true	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.blocks._unsafe_rec	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.fix_rad	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.initial	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.indices._proof_2	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.indices._proof_3	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rad.match_1	
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.B_H_H	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.indices	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.atom._proof_2	propext,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.atom._proof_3	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.printed_pair	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.initial_card.match_1_5	
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.atom_add_right	propext,Classical.choice,Quot.sound
+C	EveSpinWedge	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.wedge_add	propext,Classical.choice,Quot.sound
+M	EveSpinReduction
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dense.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dense_pair	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.reduce_printed	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.tail	propext,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.B_total	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.B_H_tail	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.cast_even	propext,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.slide_apply._abel_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.total.eq_1	propext,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dense_single	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dense	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.q_tail	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.B_zero	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.total	propext,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.tail.eq_1	propext,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.blocks_dense._abel_1_4	propext,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.q_total	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.blocks_dense	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.slide.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.B_slot_tail	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.blocks_dense._proof_1_7	propext,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.slide_apply	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.double_slide._abel_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dense_pair._abel_1_4	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.slide	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.slide_special	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.double_slide	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dense_fixed	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.blocks_dense._simp_1_5	propext
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.pair_move	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.pair_move._abel_1_1	propext,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.B_right	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.atom_move	propext,Classical.choice,Quot.sound
+C	EveSpinReduction	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.blocks_dense._simp_1_6	propext
+M	EveSpinReference
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.test_coord	propext,Classical.choice,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dense_operator._simp_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.ref_dense_even._proof_1_1	propext,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.frame.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinReference	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.frame	propext,Classical.choice,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.H_rad	propext,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.mask_one	propext,Classical.choice,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.reference_blocks	propext,Classical.choice,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dense_operator._simp_1_2	propext,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.ref_dense	propext,Classical.choice,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.frame_entry	propext,Classical.choice,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dense_operator	propext,Classical.choice,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.conjugate_via	propext,Classical.choice,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.H.eq_1	propext,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.restrict_sum	propext,Classical.choice,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SO.reference.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dense_entry	propext,Classical.choice,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.mask_action	propext,Classical.choice,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.ref_dense_odd	propext,Classical.choice,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.ref_dense_even	propext,Classical.choice,Quot.sound
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.ref_dense_even._simp_1_2	propext
+C	EveSpinReference	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.reference_printed	propext,Classical.choice,Quot.sound
+M	EveSpinRank
+C	EveSpinRank	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.total_e	propext,Classical.choice,Quot.sound
+C	EveSpinRank	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.tail_e	propext,Classical.choice,Quot.sound
+C	EveSpinRank	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rank_eq	propext,Classical.choice,Quot.sound
+C	EveSpinRank	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.printed_rank	propext,Classical.choice,Quot.sound
+C	EveSpinRank	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.e_coord	propext,Quot.sound
+C	EveSpinRank	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.leftRows	propext,Classical.choice,Quot.sound
+C	EveSpinRank	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.e_coord._simp_1_1	propext,Quot.sound
+C	EveSpinRank	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.read_H	propext,Classical.choice,Quot.sound
+C	EveSpinRank	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.readSum.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinRank	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dense_e	propext,Classical.choice,Quot.sound
+C	EveSpinRank	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.readSum._abel_1	propext,Classical.choice,Quot.sound
+C	EveSpinRank	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.e_coord._simp_1_2	propext,Quot.sound
+C	EveSpinRank	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.readSum._proof_2	propext,Classical.choice,Quot.sound
+C	EveSpinRank	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.reference_rank	propext,Classical.choice,Quot.sound
+C	EveSpinRank	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dense_lower._simp_1_1	propext
+C	EveSpinRank	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.readSum._proof_1	propext,Classical.choice,Quot.sound
+C	EveSpinRank	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.readSum	propext,Classical.choice,Quot.sound
+C	EveSpinRank	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.read_tail	propext,Classical.choice,Quot.sound
+C	EveSpinRank	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dense_lower	propext,Classical.choice,Quot.sound
+M	EveSpinLift
+C	EveSpinLift	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.lift_conjugate	propext,Classical.choice,Quot.sound
+C	EveSpinLift	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.project_cone	propext,Classical.choice,Quot.sound
+C	EveSpinLift	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.project_injective	propext,Classical.choice,Quot.sound
+C	EveSpinLift	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.ambient_bounds	propext,Quot.sound
+C	EveSpinLift	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.project_lie	propext,Classical.choice,Quot.sound
+C	EveSpinLift	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.project	propext,Classical.choice,Quot.sound
+C	EveSpinLift	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.lift_printed	propext,Classical.choice,Quot.sound
+C	EveSpinLift	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.null_ext	propext,Classical.choice,Quot.sound
+C	EveSpinLift	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.project.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinLift	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.project._proof_1	propext,Quot.sound
+C	EveSpinLift	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.matrix_act	propext,Classical.choice,Quot.sound
+C	EveSpinLift	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.project_ad	propext,Classical.choice,Quot.sound
+C	EveSpinLift	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.project_mul	propext,Classical.choice,Quot.sound
+C	EveSpinLift	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.ambient_bounds._proof_1_1	propext,Quot.sound
+C	EveSpinLift	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.lift_null	propext,Classical.choice,Quot.sound
+C	EveSpinLift	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.ambient_bounds._proof_1_2	propext,Quot.sound
+C	EveSpinLift	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.lift_reference_blocks	propext,Classical.choice,Quot.sound
+M	EveSpinWeights
+C	EveSpinWeights	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.row.eq_2	propext,Classical.choice,Quot.sound
+C	EveSpinWeights	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Pos	
+C	EveSpinWeights	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.pair_shape	propext,Quot.sound
+C	EveSpinWeights	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots	propext,Classical.choice,Quot.sound
+C	EveSpinWeights	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.pm	
+C	EveSpinWeights	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.diag	propext,Classical.choice,Quot.sound
+C	EveSpinWeights	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.permutes	propext,Classical.choice,Quot.sound
+C	EveSpinWeights	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.entry	propext,Classical.choice,Quot.sound
+C	EveSpinWeights	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.slot_ne	propext,Classical.choice,Quot.sound
+C	EveSpinWeights	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.row_slot	propext,Classical.choice,Quot.sound
+C	EveSpinWeights	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.ne	propext,Classical.choice,Quot.sound
+C	EveSpinWeights	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.spec	propext,Classical.choice,Quot.sound
+C	EveSpinWeights	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.opposite_entry	propext,Classical.choice,Quot.sound
+C	EveSpinWeights	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.row.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinWeights	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix	propext,Quot.sound
+C	EveSpinWeights	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Pos.ne	propext,Classical.choice,Quot.sound
+C	EveSpinWeights	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.row.match_1	
+C	EveSpinWeights	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes	propext,Classical.choice,Quot.sound
+C	EveSpinWeights	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.signs	propext,Classical.choice,Quot.sound
+C	EveSpinWeights	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.pm.eq_1	
+C	EveSpinWeights	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.shape	propext,Classical.choice,Quot.sound
+C	EveSpinWeights	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.row	propext,Classical.choice,Quot.sound
+M	EveSpinRoots
+C	EveSpinRoots	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.long	propext,Classical.choice,Quot.sound
+C	EveSpinRoots	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.scaled_null	propext,Quot.sound
+C	EveSpinRoots	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.short	propext,Classical.choice,Quot.sound
+C	EveSpinRoots	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.long._abel_1_1	propext,Quot.sound
+C	EveSpinRoots	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.wedge_smul	propext,Classical.choice,Quot.sound
+C	EveSpinRoots	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.wedge_sq	propext,Classical.choice,Quot.sound
+C	EveSpinRoots	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.wedge_ne	propext,Classical.choice,Quot.sound
+C	EveSpinRoots	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.lift_weight	propext,Classical.choice,Quot.sound
+C	EveSpinRoots	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.signed	propext,Classical.choice,Quot.sound
+C	EveSpinRoots	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.wedge_lie	propext,Classical.choice,Quot.sound
+M	EveSpinChamber
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_heights._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.chart	propext
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.based._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.line	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.descending._proof_1_2	propext,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.descending._proof_1_3	propext,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.flip_pair	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_axes	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_based._proof_1_1	propext,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.chart_axes	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_heights	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.descending	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.chamber._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_based._proof_1_6	propext,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_based._proof_1_2	propext,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_based._proof_1_3	propext,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.chart_pair	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_based._proof_1_5	propext,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_heights._proof_1_4	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_based	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Based	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.descending._proof_1_1	propext,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.chamber	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_based._proof_1_4	propext,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_slots	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_heights._proof_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.based	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.onTorus	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_heights._proof_1_3	propext,Classical.choice,Quot.sound
+C	EveSpinChamber	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.chart_char	propext,Classical.choice,Quot.sound
+M	EveSpinSigns
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.long_iff._proof_1_2	propext,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.long_iff._proof_1_3	propext,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Pos.coordinate	propext,Classical.choice,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.positive	propext,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.four	propext,Classical.choice,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.positive._abel_1_2	propext,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.four._abel_1_2	propext,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.no_neg	propext,Classical.choice,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.omega_empty._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.positive._abel_1_1	propext,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.four._abel_1_1	propext,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.pm_flip	propext,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.omega_empty._proof_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.pm_pair	propext,Classical.choice,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.positive._proof_1_3	propext,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.omega_empty	propext,Classical.choice,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.pm_neg	
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.short_iff	propext,Classical.choice,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.long_iff._proof_1_4	propext,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.map_pm	propext,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.long_iff._abel_1_1	propext,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Based.signs	propext,Classical.choice,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.pm_ne	propext,Quot.sound
+C	EveSpinSigns	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.long_iff	propext,Classical.choice,Quot.sound
+M	EveSpinOpen
+C	EveSpinOpen	true	false	false	_private.EveSpinOpen.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.fixed_roots._proof_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinOpen	true	false	false	_private.EveSpinOpen.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.fixed_roots._proof_1_3	propext,Classical.choice,Quot.sound
+C	EveSpinOpen	false	false	false	_private.EveSpinOpen.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.fixedSimple	propext,Classical.choice,Quot.sound
+C	EveSpinOpen	true	false	false	_private.EveSpinOpen.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.fixed_roots	propext,Classical.choice,Quot.sound
+C	EveSpinOpen	true	false	false	_private.EveSpinOpen.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.same_face	propext,Classical.choice,Quot.sound
+C	EveSpinOpen	true	false	false	_private.EveSpinOpen.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.fixed_roots._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinOpen	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.open_at	propext,Classical.choice,Quot.sound
+C	EveSpinOpen	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.open_of_signs	propext,Classical.choice,Quot.sound
+C	EveSpinOpen	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.open_iff	propext,Classical.choice,Quot.sound
+M	EveSpinMoving
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.OnList.prefix_iff	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_4	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_10	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_16	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.moving_roots	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_12	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_9	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_11	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.OnList.prefix_iff._proof_1_1	propext,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.alongLevi.eq_1	propext,Quot.sound
+C	EveSpinMoving	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.OnList	
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_20	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_13	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_21	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_7	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_17	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.coroot	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_14	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.OnList.eq_1	
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_6	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_19	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_8	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.pull	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_15	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.alongLevi	propext,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_3	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_5	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coroot_formula._proof_1_18	propext,Classical.choice,Quot.sound
+C	EveSpinMoving	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.moving_coroot	propext,Classical.choice,Quot.sound
+M	EveSpinLayers
+C	EveSpinLayers	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Evaluates	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.highest_pair._proof_1_4	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.OnList.one	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.cut	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.CorrectPairs	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.highest_pair._proof_1_5	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.OnList.cons	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.highest_pair._proof_1_8	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.highest_pair._proof_1_6	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.highest_pair._proof_1_11	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.highest_pair._proof_1_9	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.highest_pair._proof_1_10	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.OnList.nil	propext,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.OnList.zero_pair	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.highest_pair	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.highest_pair._proof_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Evaluates.sum_cases	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.highest_pair._proof_1_3	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.cut.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.highest_by	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Evaluates.tail	propext,Classical.choice,Quot.sound
+C	EveSpinLayers	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.highest_pair._proof_1_7	propext,Classical.choice,Quot.sound
+M	EveSpinCascade
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.map_rootsOfBlocks	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.cascade_list	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	false	false	true	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rootsOfBlocks._unsafe_rec	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.levi_cascade	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rootsOfBlocks	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rootsOfBlocks_card	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.cascade_list._proof_1_8	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.cascade_list._simp_1_5	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.cascade	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rootsOfBlocks.eq_2	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rootsOfBlocks_zero	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rootsOfBlocks_zero._simp_1_4	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rootsOfBlocks_step	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.single_odd._proof_1_1	propext,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.tail_even._proof_1_1	propext,Quot.sound
+C	EveSpinCascade	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rootsOfBlocks._f	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.cascade_list._simp_1_6	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.cascade_list._simp_1_4	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.cascade_list._simp_1_7	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rootsOfBlocks._sunfold	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.single_odd	propext,Quot.sound
+C	EveSpinCascade	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rootsOfBlocks.match_1	
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rootsOfBlocks.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.tail_even	propext,Quot.sound
+C	EveSpinCascade	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rootsOfBlocks.eq_3	propext,Classical.choice,Quot.sound
+M	EveSpinBlades
+C	EveSpinBlades	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Blade	propext,Classical.choice,Quot.sound
+C	EveSpinBlades	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.short_long	propext,Classical.choice,Quot.sound
+C	EveSpinBlades	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.sign_inj	propext,Classical.choice,Quot.sound
+C	EveSpinBlades	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.sign_inj._proof_1_2	propext,Quot.sound
+C	EveSpinBlades	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.blade_sum	propext,Classical.choice,Quot.sound
+C	EveSpinBlades	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.sign_inj._proof_1_1	propext,Quot.sound
+C	EveSpinBlades	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.long_inj	propext,Classical.choice,Quot.sound
+C	EveSpinBlades	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Blade.unique	propext,Classical.choice,Quot.sound
+C	EveSpinBlades	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.blade	propext,Classical.choice,Quot.sound
+C	EveSpinBlades	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Blade.image	propext,Classical.choice,Quot.sound
+C	EveSpinBlades	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Blade.pull	propext,Classical.choice,Quot.sound
+M	EveSpinNormalize
+C	EveSpinNormalize	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rescale_minus	propext,Classical.choice,Quot.sound
+C	EveSpinNormalize	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Normalized.matrix	propext,Classical.choice,Quot.sound
+C	EveSpinNormalize	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Normalized	propext,Classical.choice,Quot.sound
+C	EveSpinNormalize	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.cascade_matrix	propext,Classical.choice,Quot.sound
+C	EveSpinNormalize	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.normalize	propext,Classical.choice,Quot.sound
+M	EveSpinMatch
+C	EveSpinMatch	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.swap_lift	propext,Classical.choice,Quot.sound
+C	EveSpinMatch	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.aligned	propext,Classical.choice,Quot.sound
+C	EveSpinMatch	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.matched	propext,Classical.choice,Quot.sound
+C	EveSpinMatch	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.class_conjugate	propext,Classical.choice,Quot.sound
+C	EveSpinMatch	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.cell_iff	propext,Classical.choice,Quot.sound
+C	EveSpinMatch	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.cell_of_conj	propext,Classical.choice,Quot.sound
+M	EveSpinOrbit
+C	EveSpinOrbit	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.LabelAt.orbit	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.LabelAt.cell	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.WedgeCell.recOn	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.WedgeCell.reversal	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.LabelAt.unique	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.LabelAt.mk	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.WedgeCell.rec	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.WedgeCell	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.WedgeCell.referenceCell	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.LabelAt	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.WedgeCell.casesOn	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.WedgeCell.atLift	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.LabelAt.casesOn	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.WedgeCell.lifts	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.WedgeCell.mk._flat_ctor	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.lift_blocks	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.reference_ideal	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.lift_reference	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.LabelAt.rec	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.LabelAt.mk._flat_ctor	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.orbit_kernel	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.wedge_cell	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.WedgeCell.mk	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.WedgeCell.ordered	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.WedgeCell.printedCell	propext,Classical.choice,Quot.sound
+C	EveSpinOrbit	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.LabelAt.recOn	propext,Classical.choice,Quot.sound
+M	EveSpinWitness
+C	EveSpinWitness	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.ChartTest.slots	propext,Classical.choice,Quot.sound
+C	EveSpinWitness	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.weights_pair	propext,Classical.choice,Quot.sound
+C	EveSpinWitness	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.ChartTest	propext,Classical.choice,Quot.sound
+C	EveSpinWitness	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.ChartTest.cell_iff	propext,Classical.choice,Quot.sound
+C	EveSpinWitness	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.weights_axes	propext,Classical.choice,Quot.sound
+C	EveSpinWitness	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.weights.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinWitness	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.weights	propext,Classical.choice,Quot.sound
+C	EveSpinWitness	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.reflag	propext,Classical.choice,Quot.sound
+M	EveSpinSigned
+C	EveSpinSigned	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedWedge	propext,Classical.choice,Quot.sound
+C	EveSpinSigned	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.original	propext,Classical.choice,Quot.sound
+C	EveSpinSigned	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt._proof_2	propext,Classical.choice,Quot.sound
+C	EveSpinSigned	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt	propext,Classical.choice,Quot.sound
+C	EveSpinSigned	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt._proof_1	propext,Classical.choice,Quot.sound
+C	EveSpinSigned	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.signed_iff	propext,Classical.choice,Quot.sound
+C	EveSpinSigned	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedWedge.forget	propext,Classical.choice,Quot.sound
+C	EveSpinSigned	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.ordered	propext,Classical.choice,Quot.sound
+C	EveSpinSigned	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.signed_wedge	propext,Classical.choice,Quot.sound
+C	EveSpinSigned	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.coordinates	propext,Classical.choice,Quot.sound
+M	EveSpinOrientation
+C	EveSpinOrientation	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.bad_chamber	propext,Classical.choice,Quot.sound
+C	EveSpinOrientation	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.reverse_line._proof_1_2	propext,Quot.sound
+C	EveSpinOrientation	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.reverse_line._proof_1_3	propext,Quot.sound
+C	EveSpinOrientation	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.full	propext,Quot.sound
+C	EveSpinOrientation	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.reverse_line	propext,Classical.choice,Quot.sound
+C	EveSpinOrientation	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.full	propext,Classical.choice,Quot.sound
+C	EveSpinOrientation	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.full._abel_1_1	propext,Quot.sound
+C	EveSpinOrientation	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.bad_chamber._abel_1_4	propext,Classical.choice,Quot.sound
+C	EveSpinOrientation	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.reverse_line._proof_1_1	propext,Quot.sound
+C	EveSpinOrientation	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.bad_chamber._proof_1_5	propext,Quot.sound
+C	EveSpinOrientation	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.bad_flag	propext,Classical.choice,Quot.sound
+C	EveSpinOrientation	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.bad_chamber._abel_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinOrientation	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.bad_chamber._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinOrientation	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.bad_chamber._proof_1_3	propext,Quot.sound
+M	EveSpinParity
+C	EveSpinParity	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.swap_parity	propext,Classical.choice,Quot.sound
+C	EveSpinParity	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.swaps_iff	propext,Classical.choice,Quot.sound
+C	EveSpinParity	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.swap_parity._simp_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinParity	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.printed.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinParity	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.even_singleton	propext,Classical.choice,Quot.sound
+M	EveSpinFamilies
+C	EveSpinFamilies	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.direct_wedge	propext,Classical.choice,Quot.sound
+C	EveSpinFamilies	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dim_five	propext,Classical.choice,Quot.sound
+C	EveSpinFamilies	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dim_four	propext,Classical.choice,Quot.sound
+C	EveSpinFamilies	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.released_wedge	propext,Classical.choice,Quot.sound
+C	EveSpinFamilies	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dim_three	propext,Classical.choice,Quot.sound
+C	EveSpinFamilies	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_wedge	propext,Classical.choice,Quot.sound
+C	EveSpinFamilies	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dim_four._proof_1_1	propext,Quot.sound
+M	EveSpinOpposite
+C	EveSpinOpposite	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.wrong_slot	propext,Classical.choice,Quot.sound
+C	EveSpinOpposite	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.opposite_weights	propext,Classical.choice,Quot.sound
+C	EveSpinOpposite	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.opposite	propext,Classical.choice,Quot.sound
+C	EveSpinOpposite	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.opposite._proof_1_1	propext,Quot.sound
+C	EveSpinOpposite	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_printed	propext,Classical.choice,Quot.sound
+M	EveSpinPath
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.R_mul	propext,Classical.choice,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.constant_entry._proof_1_2	propext,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.R.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinPath	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.R	propext,Classical.choice,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.linear_entry._proof_1_4	propext,Quot.sound
+C	EveSpinPath	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.level	propext,Classical.choice,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.R_one	propext,Classical.choice,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.linear_entry._proof_1_2	propext,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.linear_entry._proof_1_3	propext,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.level.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.eval_coeffPath	propext,Classical.choice,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.coeff_shift	propext,Classical.choice,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coeffPath.eq_1	propext,Classical.choice,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.first_coeffPath	propext,Classical.choice,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.constant_entry	propext,Classical.choice,Quot.sound
+C	EveSpinPath	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coeffPath	propext,Classical.choice,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.coeffPath.congr_simp	propext,Classical.choice,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.constant_entry._proof_1_1	propext,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.reflection_level._proof_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.linear_entry	propext,Classical.choice,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.reflection_level	propext,Classical.choice,Quot.sound
+C	EveSpinPath	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.coeff_level	propext,Classical.choice,Quot.sound
+M	EveSpinReflect
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.top_two._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.differential_level	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.representative_back	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.middle._proof_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.middle._proof_1_3	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.extreme._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.extreme	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.top_one._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.row_identity._simp_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.col_identity	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.row_identity	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.top_two	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.top_one	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.differential_level._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.top_one._proof_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.top_one._proof_1_3	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.extreme._proof_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.middle._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.middle	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.col_identity._simp_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.top_two._proof_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinReflect	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.top_two._proof_1_3	propext,Classical.choice,Quot.sound
+M	EveSpinLong
+C	EveSpinLong	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.pos	propext,Quot.sound
+C	EveSpinLong	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.level_bound._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinLong	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.pos.eq_1	propext,Quot.sound
+C	EveSpinLong	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.long_switch._proof_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinLong	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.long_switch._proof_1_3	propext,Classical.choice,Quot.sound
+C	EveSpinLong	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.long_switch	propext,Classical.choice,Quot.sound
+C	EveSpinLong	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.pair_switch	propext,Classical.choice,Quot.sound
+C	EveSpinLong	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.middle_slot	propext,Classical.choice,Quot.sound
+C	EveSpinLong	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.long_switch._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinLong	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.level_bound._proof_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinLong	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.slot_entry	propext,Classical.choice,Quot.sound
+C	EveSpinLong	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.level_bound	propext,Classical.choice,Quot.sound
+C	EveSpinLong	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.level_pos	propext,Classical.choice,Quot.sound
+M	EveSpinShort
+C	EveSpinShort	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.short_coroot._proof_1_1	propext,Quot.sound
+C	EveSpinShort	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.short_top	propext,Classical.choice,Quot.sound
+C	EveSpinShort	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.short_coroot	propext,Classical.choice,Quot.sound
+C	EveSpinShort	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.short_switch._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinShort	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.short_norm	propext,Classical.choice,Quot.sound
+C	EveSpinShort	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.short_switch._proof_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinShort	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.short_switch	propext,Classical.choice,Quot.sound
+C	EveSpinShort	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.short_coroot._proof_1_2	propext,Quot.sound
+C	EveSpinShort	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.short_coroot._proof_1_3	propext,Classical.choice,Quot.sound
+C	EveSpinShort	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.short_top._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinShort	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.short_top._proof_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinShort	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.short_top._proof_1_3	propext,Classical.choice,Quot.sound
+M	EveSpinProduct
+C	EveSpinProduct	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.list_product._simp_1_3	propext
+C	EveSpinProduct	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.list_product._simp_1_2	propext
+C	EveSpinProduct	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.list_product._simp_1_4	propext
+C	EveSpinProduct	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.normalized_product._simp_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinProduct	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.list_product._simp_1_5	propext,Classical.choice,Quot.sound
+C	EveSpinProduct	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.list_product	propext,Classical.choice,Quot.sound
+C	EveSpinProduct	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.list_product._simp_1_1	propext
+C	EveSpinProduct	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.normalized_product	propext,Classical.choice,Quot.sound
+M	EveSpinLevi
+C	EveSpinLevi	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.levi_borel	propext,Classical.choice,Quot.sound
+C	EveSpinLevi	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.cascade_pair	propext,Classical.choice,Quot.sound
+C	EveSpinLevi	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Normalized.product	propext,Classical.choice,Quot.sound
+C	EveSpinLevi	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.levi	propext,Classical.choice,Quot.sound
+M	EveSpinChoice
+C	EveSpinChoice	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.parameters_of_product	propext,Classical.choice,Quot.sound
+C	EveSpinChoice	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Normalized.of_equal_matrix	propext,Classical.choice,Quot.sound
+C	EveSpinChoice	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.unique_pair	propext,Classical.choice,Quot.sound
+C	EveSpinChoice	true	false	false	_private.EveSpinChoice.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.parameter_eq	propext,Classical.choice,Quot.sound
+C	EveSpinChoice	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.negative_component	propext,Classical.choice,Quot.sound
+C	EveSpinChoice	true	false	false	_private.EveSpinChoice.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.compatible	propext,Classical.choice,Quot.sound
+C	EveSpinChoice	true	false	false	_private.EveSpinChoice.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.root_eq	propext,Classical.choice,Quot.sound
+M	EveSpinCount
+C	EveSpinCount	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.grid_iff._simp_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinCount	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.fixed_iff._proof_1_1	propext,Quot.sound
+C	EveSpinCount	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.gridRoot	
+C	EveSpinCount	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.mem_grid	propext,Classical.choice,Quot.sound
+C	EveSpinCount	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.fixed_short	propext,Classical.choice,Quot.sound
+C	EveSpinCount	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.mem_grid._simp_1_3	propext,Classical.choice,Quot.sound
+C	EveSpinCount	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.fixed_long._proof_1_1	propext,Quot.sound
+C	EveSpinCount	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.grid_iff	propext,Classical.choice,Quot.sound
+C	EveSpinCount	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.grid_card	propext,Classical.choice,Quot.sound
+C	EveSpinCount	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.grid	propext,Classical.choice,Quot.sound
+C	EveSpinCount	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.fixed_long	propext,Classical.choice,Quot.sound
+C	EveSpinCount	true	false	false	_private.EveSpinCount.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.grid_form	propext,Classical.choice,Quot.sound
+C	EveSpinCount	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.grid_inj	propext,Classical.choice,Quot.sound
+C	EveSpinCount	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.fixed_iff	propext,Classical.choice,Quot.sound
+C	EveSpinCount	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.gridRoot.eq_1	
+C	EveSpinCount	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.mem_grid._simp_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinCount	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.mem_grid._simp_1_4	propext,Classical.choice,Quot.sound
+C	EveSpinCount	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.grid.eq_1	propext,Classical.choice,Quot.sound
+M	EveSpinDimension
+C	EveSpinDimension	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.anti_rank	propext,Classical.choice,Quot.sound
+C	EveSpinDimension	true	false	false	_private.EveSpinDimension.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.count_sub._proof_1_2	propext,Quot.sound
+C	EveSpinDimension	true	false	false	_private.EveSpinDimension.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.count_sub._proof_1_3	propext,Quot.sound
+C	EveSpinDimension	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Dimensions._proof_1	propext,Quot.sound
+C	EveSpinDimension	true	false	false	_private.EveSpinDimension.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.count_sub	propext,Classical.choice,Quot.sound
+C	EveSpinDimension	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Pos.eq_1	
+C	EveSpinDimension	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Based.pairs	propext,Classical.choice,Quot.sound
+C	EveSpinDimension	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Based.pairs._simp_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinDimension	true	false	false	_private.EveSpinDimension.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.count_sub._proof_1_1	propext,Quot.sound
+C	EveSpinDimension	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.dimensions	propext,Classical.choice,Quot.sound
+C	EveSpinDimension	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.card_index	propext,Classical.choice,Quot.sound
+C	EveSpinDimension	true	false	false	_private.EveSpinDimension.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.count_sub._proof_1_4	propext,Quot.sound
+C	EveSpinDimension	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Based.pairs._simp_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinDimension	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Dimensions	propext,Classical.choice,Quot.sound
+M	EveSpinSupport
+C	EveSpinSupport	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.levi_component	propext,Classical.choice,Quot.sound
+C	EveSpinSupport	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.levi_support	propext,Classical.choice,Quot.sound
+C	EveSpinSupport	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.necessary	propext,Classical.choice,Quot.sound
+C	EveSpinSupport	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.support	propext,Classical.choice,Quot.sound
+M	EveSpinFixed
+C	EveSpinFixed	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.shift_product	propext,Classical.choice,Quot.sound
+C	EveSpinFixed	true	false	false	_private.EveSpinFixed.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.normalize_components	propext,Classical.choice,Quot.sound
+C	EveSpinFixed	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.fixed_iff	propext,Classical.choice,Quot.sound
+C	EveSpinFixed	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.prescribed_product	propext,Classical.choice,Quot.sound
+M	EveSpinCriterion
+C	EveSpinCriterion	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.same_flag	propext,Classical.choice,Quot.sound
+C	EveSpinCriterion	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.simultaneous	propext,Classical.choice,Quot.sound
+M	EveSpinExact
+C	EveSpinExact	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.choose_flag	propext,Classical.choice,Quot.sound
+C	EveSpinExact	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Realized.based	propext,Classical.choice,Quot.sound
+C	EveSpinExact	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.realized	propext,Classical.choice,Quot.sound
+C	EveSpinExact	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Realized.cell	propext,Classical.choice,Quot.sound
+C	EveSpinExact	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Realized.opposite	propext,Classical.choice,Quot.sound
+C	EveSpinExact	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Realized.mk	propext,Classical.choice,Quot.sound
+C	EveSpinExact	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Realized.rank	propext,Classical.choice,Quot.sound
+C	EveSpinExact	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Realized	propext,Classical.choice,Quot.sound
+C	EveSpinExact	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Realized.casesOn	propext,Classical.choice,Quot.sound
+C	EveSpinExact	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.signed_exact	propext,Classical.choice,Quot.sound
+C	EveSpinExact	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Realized.rec	propext,Classical.choice,Quot.sound
+C	EveSpinExact	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Realized.moving	propext,Classical.choice,Quot.sound
+C	EveSpinExact	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Realized.mk._flat_ctor	propext,Classical.choice,Quot.sound
+C	EveSpinExact	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.realized	propext,Classical.choice,Quot.sound
+C	EveSpinExact	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Realized.recOn	propext,Classical.choice,Quot.sound
+C	EveSpinExact	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Realized.dimension	propext,Classical.choice,Quot.sound
+M	EveSpinCoordinates
+C	EveSpinCoordinates	false	false	false	_private.EveSpinCoordinates.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.cochange	propext,Classical.choice,Quot.sound
+C	EveSpinCoordinates	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_exponents	propext,Classical.choice,Quot.sound
+C	EveSpinCoordinates	true	false	false	_private.EveSpinCoordinates.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.cochange._proof_1	propext,Classical.choice,Quot.sound
+C	EveSpinCoordinates	true	false	false	_private.EveSpinCoordinates.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.cochange._proof_4	propext,Classical.choice,Quot.sound
+C	EveSpinCoordinates	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_chart._proof_1_1	propext,Quot.sound
+C	EveSpinCoordinates	true	false	false	_private.EveSpinCoordinates.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.cochange._proof_2	propext,Classical.choice,Quot.sound
+C	EveSpinCoordinates	true	false	false	_private.EveSpinCoordinates.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.cochange._proof_3	propext,Classical.choice,Quot.sound
+C	EveSpinCoordinates	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_chart	propext,Classical.choice,Quot.sound
+M	EveSpinVectorSigned
+C	EveSpinVectorSigned	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_signed_at	propext,Classical.choice,Quot.sound
+C	EveSpinVectorSigned	true	false	false	_private.EveSpinVectorSigned.0.PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_mark	propext,Classical.choice,Quot.sound
+M	EveSpinReverse
+C	EveSpinReverse	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.opposite_based	propext,Classical.choice,Quot.sound
+C	EveSpinReverse	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.reverse_realized	propext,Classical.choice,Quot.sound
+C	EveSpinReverse	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.oppositeFlag._proof_1	propext,Classical.choice,Quot.sound
+C	EveSpinReverse	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.pos_reverse	propext,Quot.sound
+C	EveSpinReverse	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.negate	propext,Classical.choice,Quot.sound
+C	EveSpinReverse	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Pos.negate	propext,Quot.sound
+C	EveSpinReverse	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.reverse	propext,Classical.choice,Quot.sound
+C	EveSpinReverse	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.negate	propext,Classical.choice,Quot.sound
+C	EveSpinReverse	false	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.oppositeFlag	propext,Classical.choice,Quot.sound
+C	EveSpinReverse	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.opposite_roots	propext,Classical.choice,Quot.sound
+M	EveSpinVector
+C	EveSpinVector	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_exact	propext,Classical.choice,Quot.sound
+M	EveSpinDisplaced
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.displaced	propext,Classical.choice,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.displaced._proof_1_7	propext,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.displaced._proof_1_1	propext,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.displaced._abel_1_3	propext,Classical.choice,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.displaced	propext,Classical.choice,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.displaced._proof_1_8	propext,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.displaced._proof_1_6	propext,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.displaced._proof_1_2	propext,Classical.choice,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.displaced._proof_1_11	propext,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.displaced._proof_1_5	propext,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.displaced._proof_1_13	propext,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.displaced._proof_1_14	propext,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.displaced._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.displaced._proof_1_9	propext,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.displaced._simp_1_15	propext
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.displaced._proof_1_12	propext,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.displaced._abel_1_4	propext,Classical.choice,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.displaced._proof_1_10	propext,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.displaced._proof_1_16	propext,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.displaced._proof_1_2	propext,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.displaced._proof_1_3	propext,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.restricted	propext,Classical.choice,Quot.sound
+C	EveSpinDisplaced	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.displaced._proof_1_4	propext,Quot.sound
+M	EveSpinIndependence
+C	EveSpinIndependence	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.cell_without_matrix	propext,Classical.choice,Quot.sound
+C	EveSpinIndependence	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.matrix_without_cell	propext,Classical.choice,Quot.sound
+M	EveSpinConclusion
+C	EveSpinConclusion	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Realized.distinct	propext,Classical.choice,Quot.sound
+M	EveSpinIntersection
+C	EveSpinIntersection	true	false	false	PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.moving_intersection	propext,Classical.choice,Quot.sound
+M	EveCartierFrame
+C	EveCartierFrame	true	false	false	EveCartier.frame_charts	propext,Classical.choice,Quot.sound
+C	EveCartierFrame	true	false	false	EveCartier.frame_highest	propext,Classical.choice,Quot.sound
+C	EveCartierFrame	true	false	false	EveCartier.spaces	propext,Classical.choice,Quot.sound
+C	EveCartierFrame	false	false	false	EveCartier.high	propext,Classical.choice,Quot.sound
+C	EveCartierFrame	true	false	false	EveCartier.high_one	propext,Classical.choice,Quot.sound
+C	EveCartierFrame	true	false	false	EveCartier.half_label._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveCartierFrame	true	false	false	EveCartier.half_label._proof_1_2	propext,Classical.choice,Quot.sound
+C	EveCartierFrame	true	false	false	EveCartier.high_spec	propext,Classical.choice,Quot.sound
+C	EveCartierFrame	true	false	false	EveCartier.half_label	propext,Classical.choice,Quot.sound
+C	EveCartierFrame	true	false	false	EveCartier.frame_at	propext,Classical.choice,Quot.sound
+C	EveCartierFrame	true	false	false	EveCartier.sum_label	propext,Classical.choice,Quot.sound
+C	EveCartierFrame	true	false	false	EveCartier.half_exists	propext,Classical.choice,Quot.sound
+C	EveCartierFrame	true	false	false	EveCartier.high._proof_1	propext,Quot.sound
+C	EveCartierFrame	true	false	false	EveCartier.high_cell	propext,Classical.choice,Quot.sound
+M	EveCartierCompare
+C	EveCartierCompare	true	false	false	EveCartier.section_scalar	propext,Classical.choice,Quot.sound
+C	EveCartierCompare	true	false	false	EveCartier.product_scalar	propext,Classical.choice,Quot.sound
+C	EveCartierCompare	true	false	false	EveCartier.tate_unit	propext,Classical.choice,Quot.sound
+C	EveCartierCompare	true	false	false	EveCartier.normalize	propext,Classical.choice,Quot.sound
+C	EveCartierCompare	true	false	false	EveCartier.move_line	propext,Classical.choice,Quot.sound
+C	EveCartierCompare	true	false	false	EveCartier.frames_agree	propext,Classical.choice,Quot.sound
+C	EveCartierCompare	true	false	false	EveCartier.high_square	propext,Classical.choice,Quot.sound
+C	EveCartierCompare	false	false	false	EveCartier.product	propext,Classical.choice,Quot.sound
+C	EveCartierCompare	true	false	false	EveCartier.line_scalar	propext,Classical.choice,Quot.sound
+C	EveCartierCompare	true	false	false	EveCartier.product.eq_1	propext,Classical.choice,Quot.sound
+C	EveCartierCompare	true	false	false	EveCartier.product._proof_1	propext,Quot.sound
+M	EveCartierSymbol
+C	EveCartierSymbol	true	false	false	_private.EveCartierSymbol.0.EveCartier.diagonal	propext,Classical.choice,Quot.sound
+C	EveCartierSymbol	true	false	false	EveCartier.coefficient	propext,Classical.choice,Quot.sound
+C	EveCartierSymbol	true	false	false	_private.EveCartierSymbol.0.EveCartier.adjoint	propext,Classical.choice,Quot.sound
+C	EveCartierSymbol	true	false	false	CanonicalOrbit.Commutator.squared.congr_simp	propext,Classical.choice,Quot.sound
+C	EveCartierSymbol	true	false	false	_private.EveCartierSymbol.0.EveCartier.flip	propext,Quot.sound
+C	EveCartierSymbol	true	false	false	_private.EveCartierSymbol.0.EveCartier.coefficient_aux	propext,Classical.choice,Quot.sound
+M	EveCartierField
+C	EveCartierField	true	false	false	EveCartier.symbol_base	propext,Classical.choice,Quot.sound
+C	EveCartierField	true	false	false	EveCartier.square_jacobian	propext,Classical.choice,Quot.sound
+C	EveCartierField	true	false	false	EveCartier.square_jacobian._abel_1_1	propext,Classical.choice,Quot.sound
+C	EveCartierField	true	false	false	_private.EveCartierField.0.EveCartier.integral_tests	propext,Classical.choice,Quot.sound
+C	EveCartierField	true	false	false	EveCartier.field_order	propext,Classical.choice,Quot.sound
+C	EveCartierField	true	false	false	EveCartier.field_frames	propext,Classical.choice,Quot.sound
+C	EveCartierField	true	false	false	EveCartier.field_trace	propext,Classical.choice,Quot.sound
+C	EveCartierField	false	false	false	EveCartier.squares	propext,Classical.choice,Quot.sound
+C	EveCartierField	true	false	false	EveCartier.square_rank	propext,Classical.choice,Quot.sound
+C	EveCartierField	true	false	false	EveCartier.iter_base	propext,Classical.choice,Quot.sound
+C	EveCartierField	true	false	false	EveCartier.squares._proof_1	propext,Classical.choice,Quot.sound
+C	EveCartierField	true	false	false	_private.EveCartierField.0.EveCartier.square_scalar	propext,Classical.choice,Quot.sound
+M	EveCartierVolume
+C	EveCartierVolume	true	false	false	EveCartier.chart_dimension	propext,Classical.choice,Quot.sound
+C	EveCartierVolume	true	false	false	EveCartier.symbol_invariant	propext,Classical.choice,Quot.sound
+C	EveCartierVolume	true	false	false	EveCartier.trace_order	propext,Classical.choice,Quot.sound
+C	EveCartierVolume	true	false	false	EveCartier.volume_basis	propext,Classical.choice,Quot.sound
+C	EveCartierVolume	true	false	false	EveCartier.invariant_volume	propext,Classical.choice,Quot.sound
+C	EveCartierVolume	true	false	false	_private.EveCartierVolume.0.EveCartier.seen	propext,Classical.choice,Quot.sound
+C	EveCartierVolume	true	false	false	EveCartier.symbol_cover	propext,Classical.choice,Quot.sound
+M	EveCartierSource
+C	EveCartierSource	true	false	false	EveCartier.marked_product	propext,Classical.choice,Quot.sound
+C	EveCartierSource	true	false	false	EveCartier.marked_section	propext,Classical.choice,Quot.sound
+C	EveCartierSource	true	false	false	_private.EveCartierSource.0.EveCartier.source_scalar	propext,Classical.choice,Quot.sound
+C	EveCartierSource	true	false	false	EveCartier.marked_scalar	propext,Classical.choice,Quot.sound
+C	EveCartierSource	false	false	false	EveCartier.value	propext,Classical.choice,Quot.sound
+M	EveCartierDegree
+C	EveCartierDegree	true	false	false	EveCartier.square_component._proof_1_2	propext,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.trace_degree._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.piece_stable	propext,Classical.choice,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.highest_piece	propext,Classical.choice,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.trace_square_degree	propext,Classical.choice,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.degrees_of_square	propext,Classical.choice,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.borel_formula	propext,Classical.choice,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.piece._proof_1	propext,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.piece._proof_4	propext,Classical.choice,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.multiplier_degree	propext,Classical.choice,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.splitting_odd._proof_1_1	propext,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.splitting_degree._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveCartierDegree	false	false	false	EveCartier.piece	propext,Classical.choice,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.splitting_odd	propext,Classical.choice,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.half_square	propext,Classical.choice,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.trace_degree	propext,Classical.choice,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.piece._proof_2	propext,Classical.choice,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.piece._proof_3	propext,Classical.choice,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.square_component._proof_1_1	propext,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.square_component	propext,Classical.choice,Quot.sound
+C	EveCartierDegree	true	false	false	EveCartier.splitting_degree	propext,Classical.choice,Quot.sound
+M	EveCartierOpen
+C	EveCartierOpen	true	false	false	_private.EveCartierOpen.0.EveCartier.iter_degree._proof_1_2	propext,Classical.choice,Quot.sound
+C	EveCartierOpen	true	false	false	EveCartier.dimension	propext,Classical.choice,Quot.sound
+C	EveCartierOpen	true	false	false	EveCartier.tate_char	propext,Classical.choice,Quot.sound
+C	EveCartierOpen	true	false	false	EveCartier.piece.congr_simp	propext,Classical.choice,Quot.sound
+C	EveCartierOpen	true	false	false	CharTwo.AffineGroup.untwistPart.congr_simp	propext,Classical.choice,Quot.sound
+C	EveCartierOpen	true	false	false	EveCartier.reframe	propext,Classical.choice,Quot.sound
+C	EveCartierOpen	true	false	false	_private.EveCartierOpen.0.EveCartier.iter_degree._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveCartierOpen	true	false	false	EveCartier.open_cover	propext,Classical.choice,Quot.sound
+C	EveCartierOpen	true	false	false	_private.EveCartierOpen.0.EveCartier.iter_degree	propext,Classical.choice,Quot.sound
+C	EveCartierOpen	true	false	false	EveCartier.symbol_degree	propext,Classical.choice,Quot.sound
+M	EveCartierProjection
+C	EveCartierProjection	true	false	false	EveCartier.Central.eigen._proof_1	propext,Quot.sound
+C	EveCartierProjection	true	false	false	EveCartier.Central.eigen_mul	propext,Quot.sound
+C	EveCartierProjection	true	false	false	EveCartier.Central.project_act	propext,Classical.choice,Quot.sound
+C	EveCartierProjection	true	false	false	EveCartier.Central.project_fixed	propext,Classical.choice,Quot.sound
+C	EveCartierProjection	true	false	false	EveCartier.Central.project_unique	propext,Classical.choice,Quot.sound
+C	EveCartierProjection	true	false	false	_private.EveCartierProjection.0.EveCartier.Central.evalTest_apply	propext,Quot.sound
+C	EveCartierProjection	true	false	false	EveCartier.Central.project_mem	propext,Classical.choice,Quot.sound
+C	EveCartierProjection	true	false	false	EveCartier.Central.eigen.eq_1	propext,Quot.sound
+C	EveCartierProjection	false	false	false	EveCartier.Central.project	propext,Classical.choice,Quot.sound
+C	EveCartierProjection	true	false	false	EveCartier.Central.project_mul	propext,Classical.choice,Quot.sound
+C	EveCartierProjection	true	false	false	_private.EveCartierProjection.0.EveCartier.Central.evalTest._proof_1	propext,Quot.sound
+C	EveCartierProjection	false	false	false	_private.EveCartierProjection.0.EveCartier.Central.evalTest	propext,Quot.sound
+C	EveCartierProjection	true	false	false	EveCartier.Central.eigen_stable	propext,Classical.choice,Quot.sound
+C	EveCartierProjection	true	false	false	EveCartier.Central.eigen_disjoint	propext,Classical.choice,Quot.sound
+C	EveCartierProjection	true	false	false	EveCartier.Central.weight_moving	propext,Classical.choice,Quot.sound
+C	EveCartierProjection	false	false	false	EveCartier.Central.eigen	propext,Quot.sound
+C	EveCartierProjection	true	false	false	EveCartier.Central.project_zero	propext,Classical.choice,Quot.sound
+C	EveCartierProjection	false	false	false	EveCartier.Central.moving	propext,Quot.sound
+C	EveCartierProjection	true	false	false	EveCartier.Central.complementary	propext,Classical.choice,Quot.sound
+C	EveCartierProjection	true	false	false	_private.EveCartierProjection.0.EveCartier.Central.commute	propext,Classical.choice,Quot.sound
+C	EveCartierProjection	true	false	false	EveCartier.Central.eigen_iff	propext,Quot.sound
+M	EveCartierDescent
+C	EveCartierDescent	true	false	false	EveCartier.Central.invariant_trace	propext,Classical.choice,Quot.sound
+C	EveCartierDescent	true	false	false	EveCartier.Central.root_sum_pull	propext,Classical.choice,Quot.sound
+C	EveCartierDescent	true	false	false	_private.EveCartierDescent.0.EveCartier.Central.project_product	propext,Classical.choice,Quot.sound
+C	EveCartierDescent	true	false	false	EveCartier.Central.descent	propext,Classical.choice,Quot.sound
+C	EveCartierDescent	true	false	false	EveCartier.Central.pull_act	propext,Classical.choice,Quot.sound
+C	EveCartierDescent	true	false	false	EveCartier.Central.pull_highest	propext,Classical.choice,Quot.sound
+M	EveCartierLocal
+C	EveCartierLocal	true	false	false	_private.EveCartierLocal.0.EveCartier.Central.local_mem	propext,Classical.choice,Quot.sound
+C	EveCartierLocal	false	false	false	_private.EveCartierLocal.0.EveCartier.Central.onSec	propext,Classical.choice,Quot.sound
+C	EveCartierLocal	true	false	false	EveCartier.Central.value_onOpen	propext,Classical.choice,Quot.sound
+C	EveCartierLocal	true	false	false	EveCartier.Central.localize_mul	propext,Classical.choice,Quot.sound
+C	EveCartierLocal	true	false	false	_private.EveCartierLocal.0.EveCartier.Central.onSec._proof_2	propext,Classical.choice,Quot.sound
+C	EveCartierLocal	true	false	false	_private.EveCartierLocal.0.EveCartier.Central.onSec._proof_3	propext,Classical.choice,Quot.sound
+C	EveCartierLocal	true	false	false	EveCartier.Central.square_fixed	propext,Classical.choice,Quot.sound
+C	EveCartierLocal	true	false	false	EveCartier.Central.localize_idem	propext,Classical.choice,Quot.sound
+C	EveCartierLocal	true	false	false	EveCartier.Central.localize	propext,Classical.choice,Quot.sound
+C	EveCartierLocal	true	false	false	EveCartier.Central.local_project	propext,Classical.choice,Quot.sound
+C	EveCartierLocal	false	false	false	EveCartier.Central.onOpen	propext,Classical.choice,Quot.sound
+C	EveCartierLocal	true	false	false	_private.EveCartierLocal.0.EveCartier.Central.onSec._proof_1	propext,Classical.choice,Quot.sound
+C	EveCartierLocal	true	false	false	_private.EveCartierLocal.0.EveCartier.Central.onSec._proof_4	propext,Classical.choice,Quot.sound
+C	EveCartierLocal	true	false	false	EveCartier.Central.onOpen_res	propext,Classical.choice,Quot.sound
+M	EveCartierOrbit
+C	EveCartierOrbit	true	false	false	EveCartier.Central.pull_bijective	propext,Classical.choice,Quot.sound
+C	EveCartierOrbit	true	false	false	_private.EveCartierOrbit.0.EveCartier.Central.orbit_eval	propext,Classical.choice,Quot.sound
+C	EveCartierOrbit	true	false	false	EveCartier.Central.pull_squares	propext,Classical.choice,Quot.sound
+C	EveCartierOrbit	true	false	false	_private.EveCartierOrbit.0.EveCartier.Central.group_surjective	propext,Classical.choice,Quot.sound
+C	EveCartierOrbit	true	false	false	EveCartier.Central.orbit_square	propext,Classical.choice,Quot.sound
+C	EveCartierOrbit	true	false	false	_private.EveCartierOrbit.0.EveCartier.Central.marks	propext,Classical.choice,Quot.sound
+C	EveCartierOrbit	true	false	false	EveCartier.Central.pull_inj	propext,Classical.choice,Quot.sound
+C	EveCartierOrbit	true	false	false	EveCartier.Central.open_preimage	propext,Classical.choice,Quot.sound
+M	EveCartierTransport
+C	EveCartierTransport	true	false	false	EveCartier.toTate._proof_5	propext,Classical.choice,Quot.sound
+C	EveCartierTransport	true	false	false	EveCartier.cup_trace	propext,Classical.choice,Quot.sound
+C	EveCartierTransport	false	false	false	EveCartier.toTate	propext,Classical.choice,Quot.sound
+C	EveCartierTransport	true	false	false	EveCartier.toTate._proof_6	propext,Classical.choice,Quot.sound
+C	EveCartierTransport	true	false	false	EveCartier.toTate._proof_1	propext,Classical.choice,Quot.sound
+C	EveCartierTransport	true	false	false	EveCartier.toTate._proof_4	propext,Quot.sound
+C	EveCartierTransport	true	false	false	EveCartier.cup_inverse	propext,Classical.choice,Quot.sound
+C	EveCartierTransport	true	false	false	EveCartier.marked_cup	propext,Classical.choice,Quot.sound
+C	EveCartierTransport	true	false	false	EveCartier.toTate._proof_7	propext,Classical.choice,Quot.sound
+C	EveCartierTransport	true	false	false	EveCartier.toTate._proof_2	propext,Classical.choice,Quot.sound
+C	EveCartierTransport	true	false	false	EveCartier.toTate._proof_3	propext,Classical.choice,Quot.sound
+M	EveCartierDivisor
+C	EveCartierDivisor	true	false	false	EveCartier.square_in_principal._proof_1_2	propext,Quot.sound
+C	EveCartierDivisor	true	false	false	EveCartier.square_in_principal._proof_1_3	propext,Quot.sound
+C	EveCartierDivisor	true	false	false	EveCartier.square_in_principal	propext,Classical.choice,Quot.sound
+C	EveCartierDivisor	true	false	false	EveCartier.frame_principal	propext,Classical.choice,Quot.sound
+C	EveCartierDivisor	true	false	false	EveCartier.square_in_principal._proof_1_1	propext,Quot.sound
+C	EveCartierDivisor	true	false	false	EveCartier.divisor_bound	propext,Classical.choice,Quot.sound
+M	EveCartierQuotient
+C	EveCartierQuotient	true	false	false	EveCartier.quotient_action	propext,Classical.choice,Quot.sound
+C	EveCartierQuotient	true	false	false	EveCartier.multiplier_action	propext,Classical.choice,Quot.sound
+M	EveCartierGauss
+C	EveCartierGauss	true	false	false	EveCartier.reciprocal_zero._proof_1_1	propext,Classical.choice,Quot.sound
+C	EveCartierGauss	true	false	false	EveCartier.reciprocal_zero	propext,Classical.choice,Quot.sound
+C	EveCartierGauss	true	false	false	EveCartier.parameter_inv	propext,Classical.choice,Quot.sound
+C	EveCartierGauss	true	false	false	EveCartier.root_coefficient	propext,Classical.choice,Quot.sound
+M	EveCartierLowest
+C	EveCartierLowest	true	false	false	EveCartier.borel_induction	propext,Classical.choice,Quot.sound
+C	EveCartierLowest	true	false	false	EveCartier.quotient_lowest	propext,Classical.choice,Quot.sound
+C	EveCartierLowest	true	false	false	EveCartier.orbit_vanish	propext,Classical.choice,Quot.sound
+M	EveCartierIdentity
+C	EveCartierIdentity	true	false	false	EveCartier.quotient_highest._simp_1_3	propext
+C	EveCartierIdentity	true	false	false	EveCartier.quotient_highest._simp_1_1	
+C	EveCartierIdentity	true	false	false	EveCartier.onCharts_eq	propext,Classical.choice,Quot.sound
+C	EveCartierIdentity	true	false	false	EveCartier.quotient_highest._simp_1_5	propext
+C	EveCartierIdentity	true	false	false	EveCartier.quotient_highest._simp_1_6	propext
+C	EveCartierIdentity	true	false	false	EveCartier.quotient_highest._simp_1_4	
+C	EveCartierIdentity	true	false	false	EveCartier.quotient_highest._simp_1_2	
+C	EveCartierIdentity	true	false	false	EveCartier.quotient_highest._simp_1_7	propext
+C	EveCartierIdentity	true	false	false	EveCartier.divisors_eq	propext,Classical.choice,Quot.sound
+C	EveCartierIdentity	true	false	false	EveCartier.coordinated_eq	propext,Classical.choice,Quot.sound
+C	EveCartierIdentity	true	false	false	EveCartier.quotient_highest	propext,Classical.choice,Quot.sound
+M	EveCartierBase
+C	EveCartierBase	true	false	false	EveCartier.marked_congr	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.marked_frame	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	Char2Atlas.baseOn.congr_simp	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.dense_eq	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.denseOperator._proof_7	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.denseOperator._proof_8	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.denseOperator._proof_9	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.base_eq	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.denseOperator._proof_10	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.denseOperator._proof_5	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.coordinatedSource	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.marked_choices	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.base_divisors._simp_1_1	propext
+C	EveCartierBase	true	false	false	EveCartier.base_divisors	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.canonical_restrict	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.denseSource	propext,Classical.choice,Quot.sound
+C	EveCartierBase	false	false	false	EveCartier.denseOperator	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.denseOperator._proof_2	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.denseOperator._proof_3	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.base_divisors._simp_1_2	propext
+C	EveCartierBase	true	false	false	EveCartier.denseOperator._proof_6	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.geometric_divisor	propext,Classical.choice,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.denseOperator._proof_1	propext,Quot.sound
+C	EveCartierBase	true	false	false	EveCartier.denseOperator._proof_4	propext,Classical.choice,Quot.sound
+M	EveCartierFormula
+C	EveCartierFormula	true	false	false	_private.EveCartierFormula.0.EveCartier.divide_top	propext,Classical.choice,Quot.sound
+C	EveCartierFormula	true	false	false	EveCartier.regular_coordinates	propext,Classical.choice,Quot.sound
+C	EveCartierFormula	true	false	false	EveCartier.dx._proof_2	propext,Classical.choice,Quot.sound
+C	EveCartierFormula	true	false	false	EveCartier.volume_unit	propext,Classical.choice,Quot.sound
+C	EveCartierFormula	true	false	false	EveCartier.cartier_multiple	propext,Classical.choice,Quot.sound
+C	EveCartierFormula	true	false	false	EveCartier.dual_trace	propext,Classical.choice,Quot.sound
+C	EveCartierFormula	true	false	false	EveCartier.dx._proof_1	propext,Classical.choice,Quot.sound
+C	EveCartierFormula	false	false	false	EveCartier.dx	propext,Classical.choice,Quot.sound
+M	EveCartierDense
+C	EveCartierDense	true	false	false	EveCartier.square_pair	propext,Classical.choice,Quot.sound
+C	EveCartierDense	true	false	false	EveCartier.dense_cup	propext,Classical.choice,Quot.sound
+C	EveCartierDense	true	false	false	EveCartier.fullLabel._proof_1	propext,Classical.choice,Quot.sound
+C	EveCartierDense	true	false	false	EveCartier.dense_degree	propext,Classical.choice,Quot.sound
+C	EveCartierDense	true	false	false	EveCartier.dense_volume	propext,Classical.choice,Quot.sound
+C	EveCartierDense	false	false	false	EveCartier.multiplier	propext,Classical.choice,Quot.sound
+C	EveCartierDense	true	false	false	EveCartier.multiplier._proof_1	propext,Classical.choice,Quot.sound
+C	EveCartierDense	false	false	false	EveCartier.fullLabel	propext,Classical.choice,Quot.sound
+C	EveCartierDense	true	false	false	EveCartier.multiplier_scalar	propext,Classical.choice,Quot.sound
+C	EveCartierDense	true	false	false	EveCartier.multiplier_product	propext,Classical.choice,Quot.sound
+M	EveCartierResult
+C	EveCartierResult	true	false	false	EveCartier.cartier_dense	propext,Classical.choice,Quot.sound
+C	EveCartierResult	true	false	false	EveCartier.dense_borel	propext,Classical.choice,Quot.sound
+C	EveCartierResult	true	false	false	EveCartier.cartier_product	propext,Classical.choice,Quot.sound
+M	EveCartierSheaf
+C	EveCartierSheaf	true	false	false	EveCartier.Central.marked_descent	propext,Classical.choice,Quot.sound
+C	EveCartierSheaf	true	false	false	_private.EveCartierSheaf.0.EveCartier.Central.pull_marked	propext,Classical.choice,Quot.sound
+C	EveCartierSheaf	true	false	false	_private.EveCartierSheaf.0.EveCartier.Central.pull_equation	propext,Classical.choice,Quot.sound
+C	EveCartierSheaf	true	false	false	_private.EveCartierSheaf.0.EveCartier.Central.marked_clear	propext,Classical.choice,Quot.sound
+C	EveCartierSheaf	true	false	false	EveCartier.Central.dense_descent	propext,Classical.choice,Quot.sound
+M	EveCartierCoefficient
+C	EveCartierCoefficient	true	false	false	EveCartier.coordinateCartier._proof_2	propext,Classical.choice,Quot.sound
+C	EveCartierCoefficient	true	false	false	EveCartier.coordinateCartier._proof_3	propext,Classical.choice,Quot.sound
+C	EveCartierCoefficient	true	false	false	EveCartier.coordinate_mono	propext,Classical.choice,Quot.sound
+C	EveCartierCoefficient	true	false	false	EveCartier.coordinate_linear	propext,Classical.choice,Quot.sound
+C	EveCartierCoefficient	true	false	false	EveCartier.squares.congr_simp	propext,Classical.choice,Quot.sound
+C	EveCartierCoefficient	true	false	false	EveCartier.top_square	propext,Classical.choice,Quot.sound
+C	EveCartierCoefficient	true	false	false	EveCartier.coordinate_square	propext,Classical.choice,Quot.sound
+C	EveCartierCoefficient	true	false	false	EveCartier.coordinateCartier._proof_1	propext,Classical.choice,Quot.sound
+C	EveCartierCoefficient	false	false	false	EveCartier.coordinateCartier	propext,Classical.choice,Quot.sound
+M	EveCartierExact
+C	EveCartierExact	true	false	false	EveCartier.cartier_value	propext,Classical.choice,Quot.sound
+C	EveCartierExact	true	false	false	EveCartier.cartier_iff	propext,Classical.choice,Quot.sound
+C	EveCartierExact	true	false	false	EveCartier.dense_rank	propext,Classical.choice,Quot.sound
+M	EveCartierPolynomial
+C	EveCartierPolynomial	true	false	false	EveCartier.perfect_of_adjoint	propext,Classical.choice,Quot.sound
+C	EveCartierPolynomial	true	false	false	EveCartier.polynomial_generator	propext,Classical.choice,Quot.sound
+C	EveCartierPolynomial	true	false	false	EveCartier.polynomial_test	propext,Classical.choice,Quot.sound
+C	EveCartierPolynomial	true	false	false	EveCartier.cup_presentation	propext,Classical.choice,Quot.sound
+C	EveCartierPolynomial	true	false	false	EveCartier.relative_linear	propext,Classical.choice,Quot.sound
+C	EveCartierPolynomial	true	false	false	EveCartier.recover_eq	propext,Classical.choice,Quot.sound
+M	EveAffineCharts
+C	EveAffineCharts	true	false	false	TargetBridge.openSpec.principal._proof_2	propext,Quot.sound
+C	EveAffineCharts	true	false	false	TargetBridge.openSpec.principal._proof_3	propext,Classical.choice,Quot.sound
+C	EveAffineCharts	true	false	false	TargetBridge.AffineOpens.hasCharts	propext,Classical.choice,Quot.sound
+C	EveAffineCharts	true	false	false	TargetBridge.Spec.map_stalk_localization	propext,Classical.choice,Quot.sound
+C	EveAffineCharts	true	false	false	TargetBridge.openSpec.principal_open	propext,Classical.choice,Quot.sound
+C	EveAffineCharts	true	false	false	TargetBridge.openSpec.hasCharts	propext,Classical.choice,Quot.sound
+C	EveAffineCharts	true	false	false	TargetBridge.openSpec.principal._proof_1	
+C	EveAffineCharts	true	false	false	TargetBridge.openSpec.principal._proof_4	propext,Classical.choice,Quot.sound
+C	EveAffineCharts	false	false	false	TargetBridge.openSpec.principal	propext,Classical.choice,Quot.sound
+C	EveAffineCharts	false	false	false	TargetBridge.HasCharts	propext,Classical.choice,Quot.sound
+C	EveAffineCharts	true	false	false	TargetBridge.openSpec.principal_image	propext,Classical.choice,Quot.sound
+M	EveAffineProbe
+C	EveAffineProbe	true	false	false	TargetBridge.AffineTests.stalk_data	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	false	false	false	TargetBridge.AffineTests.recOn	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	true	false	false	TargetBridge.AffineTests.mk.injEq	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	false	false	false	TargetBridge.AffineTests	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	true	false	false	TargetBridge.AffineTests.natural	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	true	false	false	TargetBridge.AffineTests.mk.inj	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	true	false	false	TargetBridge.AffineTests.Match.of_comp	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	true	false	false	TargetBridge.AffineTests.value	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	false	false	false	TargetBridge.AffineTests.rec	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	true	false	false	TargetBridge.AffineTests.mk.sizeOf_spec	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	false	false	false	TargetBridge.AffineTests.mk	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	false	false	false	TargetBridge.AffineTests.mk.noConfusion	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	true	false	false	TargetBridge.AffineTests.compare	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	false	false	false	TargetBridge.AffineTests.noConfusionType	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	false	false	false	TargetBridge.AffineTests.ctorIdx	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	false	false	false	TargetBridge.AffineTests._sizeOf_inst	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	false	false	false	TargetBridge.AffineTests.casesOn	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	false	false	false	TargetBridge.AffineTests.noConfusion	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	false	false	false	TargetBridge.AffineTests.app	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	true	false	false	TargetBridge.AffineTests.Match.comp	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	false	false	false	TargetBridge.AffineTests.Match	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	false	false	false	TargetBridge.AffineTests._sizeOf_1	propext,Classical.choice,Quot.sound
+C	EveAffineProbe	false	false	false	TargetBridge.AffineTests.mk._flat_ctor	propext,Classical.choice,Quot.sound
+M	EveAffineRealize
+C	EveAffineRealize	true	false	false	TargetBridge.HasCharts.continuous	propext,Classical.choice,Quot.sound
+C	EveAffineRealize	true	false	false	TargetBridge.openSpec.fromAffines	propext,Classical.choice,Quot.sound
+C	EveAffineRealize	true	false	false	TargetBridge.AffineTests.regular	propext,Classical.choice,Quot.sound
+C	EveAffineRealize	true	false	false	TargetBridge.AffineTests.realize	propext,Classical.choice,Quot.sound
+C	EveAffineRealize	true	false	false	TargetBridge.HasCharts.hom_ext	propext,Classical.choice,Quot.sound
+M	EveAffineProduct
+C	EveAffineProduct	true	false	false	TargetBridge.OpenProduct.comparison_pack	propext,Classical.choice,Quot.sound
+C	EveAffineProduct	true	false	false	TargetBridge.OpenProduct.comparison_spec	propext,Classical.choice,Quot.sound
+C	EveAffineProduct	true	false	false	TargetBridge.Binary.lift_spec	propext,Classical.choice,Quot.sound
+C	EveAffineProduct	true	false	false	TargetBridge.OpenProduct.comparison_unique	propext,Classical.choice,Quot.sound
+C	EveAffineProduct	false	false	false	TargetBridge.Binary.lift	propext,Classical.choice,Quot.sound
+C	EveAffineProduct	true	false	false	TargetBridge.OpenProduct.comparison_pullback	propext,Classical.choice,Quot.sound
+C	EveAffineProduct	true	false	false	TargetBridge.Binary.lift_test	propext,Classical.choice,Quot.sound
+C	EveAffineProduct	false	false	false	TargetBridge.OpenProduct.comparison	propext,Classical.choice,Quot.sound
+C	EveAffineProduct	true	false	false	TargetBridge.OpenProduct.comparison._proof_1	propext,Classical.choice,Quot.sound
+C	EveAffineProduct	true	false	false	TargetBridge.Binary.universal_of_charts	propext,Classical.choice,Quot.sound
+C	EveAffineProduct	true	false	false	TargetBridge.Binary.ext_of_charts	propext,Classical.choice,Quot.sound
+M	EveAffineEquivariance
+C	EveAffineEquivariance	true	false	false	TargetBridge.OpenProduct.square_of_tests	propext,Classical.choice,Quot.sound
+C	EveAffineEquivariance	true	false	false	TargetBridge.OpenProduct.target_test_iff	propext,Classical.choice,Quot.sound
+C	EveAffineEquivariance	true	false	false	TargetBridge.OpenProduct.hom_ext_pack	propext,Classical.choice,Quot.sound
+C	EveAffineEquivariance	true	false	false	TargetBridge.OpenProduct.equivariant_iff_square	propext,Classical.choice,Quot.sound
+M	EveAffineTests
+C	EveAffineTests	true	false	false	TargetBridge.HasCharts.fromAlgebras	propext,Classical.choice,Quot.sound
+C	EveAffineTests	true	false	false	TargetBridge.openSpec.fromTests	propext,Classical.choice,Quot.sound
+C	EveAffineTests	true	false	false	TargetBridge.OpenProduct.fromPairs	propext,Classical.choice,Quot.sound
+M	EveAffineBased
+C	EveAffineBased	true	false	false	TargetBridge.LRS.Hom.open_of_inverse	propext,Classical.choice,Quot.sound
+C	EveAffineBased	true	false	false	TargetBridge.openSpec.basedIsoOfTests	propext,Classical.choice,Quot.sound
+C	EveAffineBased	true	false	false	TargetBridge.LRS.Hom.IsOpenImmersion.comp	propext,Classical.choice,Quot.sound
+C	EveAffineBased	true	false	false	TargetBridge.OpenProduct.based_embedding	propext,Classical.choice,Quot.sound
+M	EveAffineImage
+C	EveAffineImage	true	false	false	TargetBridge.OpenProduct.comparison_range	propext,Classical.choice,Quot.sound
+C	EveAffineImage	true	false	false	TargetBridge.OpenProduct.comparison_injective	propext,Classical.choice,Quot.sound
+C	EveAffineImage	true	false	false	TargetBridge.OpenProduct.comparison_rectangle	propext,Classical.choice,Quot.sound
+C	EveAffineImage	true	false	false	TargetBridge.LRS.Hom.IsOpenImmersion.asChart_id	propext,Classical.choice,Quot.sound
+C	EveAffineImage	true	false	false	TargetBridge.OpenProduct.comparison_emb	propext,Classical.choice,Quot.sound
+C	EveAffineImage	true	false	false	TargetBridge.OpenProduct.comparison_stalk_surjective	propext,Classical.choice,Quot.sound
+C	EveAffineImage	true	false	false	TargetBridge.OpenProduct.on_rectangle	propext,Classical.choice,Quot.sound
+C	EveAffineImage	true	false	false	TargetBridge.Chart.through_immersion	propext,Classical.choice,Quot.sound
+M	EveAffineStalk
+C	EveAffineStalk	true	false	false	TargetBridge.OpenProduct.comparison_open_iff	propext,Classical.choice,Quot.sound
+C	EveAffineStalk	true	false	false	TargetBridge.OpenProduct.comparison_stalk_injective_iff	propext,Classical.choice,Quot.sound
+C	EveAffineStalk	true	false	false	TargetBridge.Binary.rectangle_split	propext,Classical.choice,Quot.sound
+C	EveAffineStalk	true	false	false	TargetBridge.Binary.rectangle_stalk_of_probe	propext,Classical.choice,Quot.sound
+C	EveAffineStalk	true	false	false	TargetBridge.OpenProduct.comparison_stalk_split	propext,Classical.choice,Quot.sound
+C	EveAffineStalk	true	false	false	TargetBridge.OpenProduct.comparison_open_of_charts	propext,Classical.choice,Quot.sound
+M	EveAffineGlobal
+C	EveAffineGlobal	true	false	false	TargetBridge.Spec.coordinates_germ	propext,Classical.choice,Quot.sound
+C	EveAffineGlobal	true	false	false	TargetBridge.Spec.coordinates._proof_1	propext,Classical.choice,Quot.sound
+C	EveAffineGlobal	true	false	false	TargetBridge.Spec.coordinates_surjective	propext,Classical.choice,Quot.sound
+C	EveAffineGlobal	true	false	false	TargetBridge.Spec.coordinates_injective	propext,Classical.choice,Quot.sound
+C	EveAffineGlobal	true	false	false	TargetBridge.Spec.tensor_universal	propext,Classical.choice,Quot.sound
+C	EveAffineGlobal	false	false	false	TargetBridge.Spec.coordinates	propext,Classical.choice,Quot.sound
+C	EveAffineGlobal	true	false	false	TargetBridge.Spec.coordinates_bijective	propext,Classical.choice,Quot.sound
+C	EveAffineGlobal	true	false	false	TargetBridge.Spec.coordinates_comp	propext,Classical.choice,Quot.sound
+M	EveAffineCriterion
+C	EveAffineCriterion	true	false	false	TargetBridge.Equivariant.tests_iff	propext,Classical.choice,Quot.sound
+C	EveAffineCriterion	true	false	false	TargetBridge.OpenProduct.preimage_iff_fields	propext,Classical.choice,Quot.sound
+M	EveAffineUniversal
+C	EveAffineUniversal	true	false	false	TargetBridge.OpenProduct.comparison_retract	propext,Classical.choice,Quot.sound
+C	EveAffineUniversal	true	false	false	TargetBridge.OpenProduct.comparison_iso	propext,Classical.choice,Quot.sound
+C	EveAffineUniversal	true	false	false	TargetBridge.OpenProduct.universal	propext,Classical.choice,Quot.sound
+M	EveAffineQuotient
+C	EveAffineQuotient	true	false	false	TargetBridge.openSpec.based_forced	propext,Classical.choice,Quot.sound
+C	EveAffineQuotient	true	false	false	TargetBridge.openSpec.compare_quotient	propext,Classical.choice,Quot.sound
+M	EveAffineTransfer
+C	EveAffineTransfer	true	false	false	TargetBridge.OpenProduct.transfer_embedding	propext,Classical.choice,Quot.sound
+M	EvePairFlat
+C	EvePairFlat	true	false	false	EvePair.cancel_stalk_cover	propext,Classical.choice,Quot.sound
+C	EvePairFlat	true	false	false	EvePair.flat_annihilator	propext,Classical.choice,Quot.sound
+C	EvePairFlat	true	false	false	EvePair.flat_stalk	propext,Classical.choice,Quot.sound
+C	EvePairFlat	true	false	false	EvePair.surjective_of_lifts	propext,Classical.choice,Quot.sound
+C	EvePairFlat	false	false	false	EvePair.flat_annihilator.match_1_1	propext,Quot.sound
+M	EvePairBaseChange
+C	EvePairBaseChange	true	false	false	EvePair.flat_cartesian	propext,Quot.sound
+C	EvePairBaseChange	true	false	false	_private.EvePairBaseChange.0.EvePair.flat_retract	propext,Quot.sound
+C	EvePairBaseChange	true	false	false	EvePair.tensor_cartesian	propext,Quot.sound
+C	EvePairBaseChange	true	false	false	EvePair.flat_tensor	propext,Quot.sound
+M	EvePairCover
+C	EvePairCover	true	false	false	EvePair.pair_surjective	propext,Classical.choice,Quot.sound
+C	EvePairCover	true	false	false	EvePair.pair_cover	propext,Classical.choice,Quot.sound
+C	EvePairCover	true	false	false	EvePair.pullback_side	propext,Quot.sound
+C	EvePairCover	true	false	false	EvePair.pair_stalk	propext,Classical.choice,Quot.sound
+C	EvePairCover	true	false	false	EvePair.quotient_detects_maps	propext,Classical.choice,Quot.sound
+C	EvePairCover	true	false	false	EvePair.quotient_cover	propext,Classical.choice,Quot.sound
+C	EvePairCover	true	false	false	EvePair.quotient_surjective	propext,Classical.choice,Quot.sound
+C	EvePairCover	true	false	false	EvePair.pair_detects_maps	propext,Classical.choice,Quot.sound
+M	EvePairUniversal
+C	EvePairUniversal	false	false	false	EvePair.representative	propext,Quot.sound
+C	EvePairUniversal	false	false	false	_private.EvePairUniversal.0.EvePair._aux_EvePairUniversal___macroRules__private_EvePairUniversal_0_EvePair_termπ_1	
+C	EvePairUniversal	false	false	false	_private.EvePairUniversal.0.EvePair._aux_EvePairUniversal___unexpand_TargetBridge_openSpec_2	
+C	EvePairUniversal	true	false	false	EvePair.pair_second	propext,Classical.choice,Quot.sound
+C	EvePairUniversal	true	false	false	EvePair.product_ext	propext,Classical.choice,Quot.sound
+C	EvePairUniversal	false	false	false	_private.EvePairUniversal.0.EvePair._aux_EvePairUniversal___unexpand_TargetBridge_asMap_2	
+C	EvePairUniversal	false	false	false	_private.EvePairUniversal.0.EvePair.termL	
+C	EvePairUniversal	false	false	false	_private.EvePairUniversal.0.EvePair._aux_EvePairUniversal___unexpand_TargetBridge_asMap_1	
+C	EvePairUniversal	true	false	false	EvePair.equivariant_iff_universal_pair	propext,Classical.choice,Quot.sound
+C	EvePairUniversal	false	false	false	_private.EvePairUniversal.0.EvePair._aux_EvePairUniversal___macroRules__private_EvePairUniversal_0_EvePair_termL_1	
+C	EvePairUniversal	false	false	false	_private.EvePairUniversal.0.EvePair._aux_EvePairUniversal___macroRules__private_EvePairUniversal_0_EvePair_termQ_1	
+C	EvePairUniversal	true	false	false	EvePair.equivariant_iff_lift_and_pair	propext,Classical.choice,Quot.sound
+C	EvePairUniversal	false	false	false	_private.EvePairUniversal.0.EvePair.termQ	
+C	EvePairUniversal	false	false	false	_private.EvePairUniversal.0.EvePair._aux_EvePairUniversal___macroRules__private_EvePairUniversal_0_EvePair_termW_1	
+C	EvePairUniversal	false	false	false	EvePair.actor	propext,Quot.sound
+C	EvePairUniversal	false	false	false	_private.EvePairUniversal.0.EvePair.termπ	
+C	EvePairUniversal	true	false	false	EvePair.pair_action	propext,Classical.choice,Quot.sound
+C	EvePairUniversal	true	false	false	EvePair.square_iff_pair	propext,Classical.choice,Quot.sound
+C	EvePairUniversal	true	false	false	EvePair.representative._proof_1	propext,Quot.sound
+C	EvePairUniversal	true	false	false	EvePair.generic_pair_pack	propext,Classical.choice,Quot.sound
+C	EvePairUniversal	false	false	false	_private.EvePairUniversal.0.EvePair._aux_EvePairUniversal___unexpand_TargetBridge_openSpec_1	
+C	EvePairUniversal	true	false	false	EvePair.projections_iff_pair	propext,Classical.choice,Quot.sound
+C	EvePairUniversal	true	false	false	EvePair.parameter_map	propext,Classical.choice,Quot.sound
+C	EvePairUniversal	false	false	false	_private.EvePairUniversal.0.EvePair.termW	
+C	EvePairUniversal	true	false	false	EvePair.pair_first	propext,Classical.choice,Quot.sound
+M	EvePairTopology
+C	EvePairTopology	true	false	false	EvePair.flat_cancel_prime	propext,Classical.choice,Quot.sound
+C	EvePairTopology	true	false	false	EvePair.closed_descent	propext,Classical.choice,Quot.sound
+C	EvePairTopology	true	false	false	EvePair.continuous_of_cover	propext,Classical.choice,Quot.sound
+C	EvePairTopology	true	false	false	EvePair.flat_generalization	propext,Classical.choice,Quot.sound
+M	EvePairFibres
+C	EvePairFibres	true	false	false	EvePair.Overlaps.fibre	propext,Classical.choice,Quot.sound
+C	EvePairFibres	false	false	false	EvePair.Overlaps	propext,Classical.choice,Quot.sound
+C	EvePairFibres	true	false	false	EvePair.Overlaps.points	propext,Classical.choice,Quot.sound
+C	EvePairFibres	true	false	false	_private.EvePairFibres.0.EvePair.contracted_residue	propext,Classical.choice,Quot.sound
+C	EvePairFibres	true	false	false	EvePair.overlaps_iff_tensor	propext,Classical.choice,Quot.sound
+C	EvePairFibres	true	false	false	_private.EvePairFibres.0.EvePair.field_amalgamation	propext,Classical.choice,Quot.sound
+M	EvePairGlue
+C	EvePairGlue	true	false	false	EvePair.descend_from_sections	propext,Classical.choice,Quot.sound
+C	EvePairGlue	true	false	false	_private.EvePairGlue.0.EvePair.factor_germs	propext,Classical.choice,Quot.sound
+C	EvePairGlue	true	false	false	EvePair.glue_lifts	propext,Classical.choice,Quot.sound
+M	EvePairCoordinate
+C	EvePairCoordinate	true	false	false	EvePair.Overlaps.fraction	propext,Classical.choice,Quot.sound
+C	EvePairCoordinate	true	false	false	EvePair.lift_local_prime	propext,Classical.choice,Quot.sound
+C	EvePairCoordinate	true	false	false	EvePair.Overlaps.coordinate	propext,Classical.choice,Quot.sound
+C	EvePairCoordinate	true	false	false	EvePair.affine_value	propext,Classical.choice,Quot.sound
+C	EvePairCoordinate	true	false	false	EvePair.flat_local_side	propext,Classical.choice,Quot.sound
+M	EvePairDescent
+C	EvePairDescent	true	false	false	EvePair.Overlaps.descend	propext,Classical.choice,Quot.sound
+C	EvePairDescent	true	false	false	EvePair.Overlaps.local_section	propext,Classical.choice,Quot.sound
+C	EvePairDescent	true	false	false	EvePair.quotient_descent	propext,Classical.choice,Quot.sound
+C	EvePairDescent	true	false	false	_private.EvePairDescent.0.EvePair.principal_near	propext,Classical.choice,Quot.sound
+C	EvePairDescent	true	false	false	EvePair.overlaps_of_factor	propext,Classical.choice,Quot.sound
+C	EvePairDescent	true	false	false	_private.EvePairDescent.0.EvePair.fraction_section	propext,Classical.choice,Quot.sound
+C	EvePairDescent	true	false	false	EvePair.pair_descent	propext,Classical.choice,Quot.sound
+M	EvePairCriterion
+C	EvePairCriterion	true	false	false	EvePair.equivariant_iff_tests	propext,Classical.choice,Quot.sound
+C	EvePairCriterion	false	false	false	_private.EvePairCriterion.0.EvePair._aux_EvePairCriterion___macroRules__private_EvePairCriterion_0_EvePair_termW_1	
+C	EvePairCriterion	true	false	false	EvePair.product_on_open	propext,Classical.choice,Quot.sound
+C	EvePairCriterion	false	false	false	_private.EvePairCriterion.0.EvePair.termW	
+C	EvePairCriterion	false	false	false	_private.EvePairCriterion.0.EvePair._aux_EvePairCriterion___unexpand_TargetBridge_openSpec_2	
+C	EvePairCriterion	true	false	false	EvePair.Overlaps.pair	propext,Classical.choice,Quot.sound
+C	EvePairCriterion	false	false	false	_private.EvePairCriterion.0.EvePair._aux_EvePairCriterion___unexpand_TargetBridge_openSpec_1	
+C	EvePairCriterion	true	false	false	EvePair.equivariant_iff_pair	propext,Classical.choice,Quot.sound
+C	EvePairCriterion	false	false	false	_private.EvePairCriterion.0.EvePair._aux_EvePairCriterion___macroRules__private_EvePairCriterion_0_EvePair_termL_1	
+C	EvePairCriterion	false	false	false	_private.EvePairCriterion.0.EvePair.termL	
+M	EvePairSpecialize
+C	EvePairSpecialize	true	false	false	EvePair.fibre_at_one	propext,Classical.choice,Quot.sound
+C	EvePairSpecialize	true	false	false	EvePair.evaluate_extend	propext,Classical.choice,Quot.sound
+C	EvePairSpecialize	true	false	false	EvePair.subgroup_test	propext,Classical.choice,Quot.sound
+C	EvePairSpecialize	true	false	false	EvePair.specialize_pair	propext,Classical.choice,Quot.sound
+M	EvePairFactor
+C	EvePairFactor	false	false	false	_private.EvePairFactor.0.EvePair._aux_EvePairFactor___macroRules__private_EvePairFactor_0_EvePair_termW_1	
+C	EvePairFactor	true	false	false	EvePair.mono_of_fibres	propext,Classical.choice,Quot.sound
+C	EvePairFactor	true	false	false	EvePair.mono_iff_identity_fibre	propext,Classical.choice,Quot.sound
+C	EvePairFactor	true	false	false	_private.EvePairFactor.0.EvePair.push_equal	propext,Classical.choice,Quot.sound
+C	EvePairFactor	false	false	false	_private.EvePairFactor.0.EvePair._aux_EvePairFactor___unexpand_TargetBridge_openSpec_1	
+C	EvePairFactor	true	false	false	EvePair.equivariant_factor_iff	propext,Classical.choice,Quot.sound
+C	EvePairFactor	false	false	false	_private.EvePairFactor.0.EvePair.termW	
+M	EvePairMarked
+C	EvePairMarked	true	false	false	EvePair.at_mark	propext,Classical.choice,Quot.sound
+C	EvePairMarked	true	false	false	EvePair.mark_cover	propext,Classical.choice,Quot.sound
+M	EvePairExtension
+C	EvePairExtension	true	false	false	EvePair.marked_extension	propext,Classical.choice,Quot.sound
+M	EvePairOrbit
+C	EvePairOrbit	true	false	false	EvePair.orbit_of_pair	propext,Classical.choice,Quot.sound
+C	EvePairOrbit	true	false	false	EvePair.specialize_orbit	propext,Classical.choice,Quot.sound
+C	EvePairOrbit	false	false	false	EvePair.actOn	propext,Classical.choice,Quot.sound
+C	EvePairOrbit	true	false	false	EvePair.equivariant_iff_orbit	propext,Classical.choice,Quot.sound
+M	EvePairPullback
+C	EvePairPullback	true	false	false	EvePair.pair_pullback_detects_maps	propext,Classical.choice,Quot.sound
+C	EvePairPullback	true	false	false	_private.EvePairPullback.0.EvePair.compatible_of_comp	propext,Classical.choice,Quot.sound
+C	EvePairPullback	true	false	false	EvePair.pair_pullback_descent	propext,Classical.choice,Quot.sound
+C	EvePairPullback	true	false	false	EvePair.pullback_descent	propext,Classical.choice,Quot.sound
+M	EvePairAll
+M	GeometricApplications
+PASS	111	1135	988

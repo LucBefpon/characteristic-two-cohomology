@@ -1,0 +1,2 @@
+'EveCartier.Central.dense_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.Central.marked_descent' depends on axioms: [propext, Classical.choice, Quot.sound]

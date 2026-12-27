@@ -1,0 +1,3 @@
+'EveCartier.borel_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.orbit_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.quotient_lowest' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'EveCartier.quotient_highest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.divisors_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.onCharts_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.coordinated_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

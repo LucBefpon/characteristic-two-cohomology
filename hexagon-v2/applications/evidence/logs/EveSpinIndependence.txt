@@ -1,0 +1,6 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.matrix_without_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.cell_without_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

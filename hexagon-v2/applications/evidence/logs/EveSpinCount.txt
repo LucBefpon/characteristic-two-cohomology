@@ -1,0 +1,8 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Axes.grid_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.grid_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.grid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Prefix.fixed_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

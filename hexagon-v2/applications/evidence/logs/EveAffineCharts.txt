@@ -1,0 +1,4 @@
+'TargetBridge.Spec.map_stalk_localization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.openSpec.principal_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.openSpec.principal_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.openSpec.hasCharts' depends on axioms: [propext, Classical.choice, Quot.sound]

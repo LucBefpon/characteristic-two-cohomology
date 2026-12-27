@@ -1,0 +1,6 @@
+'EveCartier.highest_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.borel_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.multiplier_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.trace_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.splitting_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.splitting_odd' depends on axioms: [propext, Classical.choice, Quot.sound]

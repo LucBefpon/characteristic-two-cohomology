@@ -1,0 +1,10 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.short_coroot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.short_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.short_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.short_switch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

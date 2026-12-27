@@ -1,0 +1,4 @@
+'EveCartier.section_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.product_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.frames_agree' depends on axioms: [propext, Classical.choice, Quot.sound]

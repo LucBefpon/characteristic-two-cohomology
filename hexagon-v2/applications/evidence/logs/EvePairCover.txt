@@ -1,0 +1,8 @@
+'EvePair.pullback_side' depends on axioms: [propext, Quot.sound]
+'EvePair.quotient_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.pair_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.quotient_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.pair_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.pair_stalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.quotient_detects_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.pair_detects_maps' depends on axioms: [propext, Classical.choice, Quot.sound]

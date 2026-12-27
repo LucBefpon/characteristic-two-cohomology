@@ -1,0 +1,12 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.opposite_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.opposite_based' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.SignedAt.reverse_realized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

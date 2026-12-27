@@ -6,6 +6,8 @@ The [combined theorem](hexagon-v2/verified/client/PhaseTwo/ManuscriptArticle.lea
 
 The [comparison supplement](hexagon-v2/comparisons/) extends the checked import to 7,519 project modules. Its [guide](hexagon-v2/comparisons/GUIDE.md) explains the extra hypotheses and gives direct links to the proofs.
 
+The [geometric applications](hexagon-v2/applications/) have a separate [verification record](hexagon-v2/applications/REPRODUCE.md) and include the [Section 8 examples](hexagon-v2/examples/).
+
 ## Earlier manuscript and development
 
 The files at the repository root, including the PDF in `paper/` and the root verification script, belong to the earlier edition. The instructions below describe that edition. The expanded supplement is self-contained in [hexagon-v2](hexagon-v2/).

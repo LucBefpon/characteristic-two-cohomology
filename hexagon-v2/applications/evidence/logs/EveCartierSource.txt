@@ -1,0 +1,3 @@
+'EveCartier.marked_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.marked_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.marked_product' depends on axioms: [propext, Classical.choice, Quot.sound]

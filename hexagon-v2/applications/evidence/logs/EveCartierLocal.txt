@@ -1,0 +1,7 @@
+'EveCartier.Central.localize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.Central.localize_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.Central.localize_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.Central.value_onOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.Central.onOpen_res' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.Central.square_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.Central.local_project' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'EveCartier.reframe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.tate_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.open_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.symbol_degree' depends on axioms: [propext, Classical.choice, Quot.sound]

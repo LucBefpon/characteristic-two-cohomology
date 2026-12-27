@@ -1,0 +1,3 @@
+'EveCartier.square_in_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.frame_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.divisor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

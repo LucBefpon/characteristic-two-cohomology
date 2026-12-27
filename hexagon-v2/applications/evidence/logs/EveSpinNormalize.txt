@@ -1,0 +1,12 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rescale_minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.normalize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Normalized.matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.cascade_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

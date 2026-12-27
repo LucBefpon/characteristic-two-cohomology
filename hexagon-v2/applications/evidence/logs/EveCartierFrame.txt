@@ -1,0 +1,4 @@
+'EveCartier.frame_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.frame_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.half_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.high_cell' depends on axioms: [propext, Classical.choice, Quot.sound]

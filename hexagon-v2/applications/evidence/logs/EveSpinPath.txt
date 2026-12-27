@@ -1,0 +1,12 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.coeff_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.constant_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.linear_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.reflection_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

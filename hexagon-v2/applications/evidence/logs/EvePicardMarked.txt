@@ -1,0 +1,76 @@
+@corollary10_3 : ∀ {K C : Type} [inst : Field K] [inst_1 : CharP K 2] [inst_2 : IsAlgClosed K] [inst_3 : CommRing C]
+  [inst_4 : Algebra K C] [inst_5 : Algebra.FiniteType K C] {G : AffineGroup K C} (red : G.Reductive),
+  ∃ A x x_1,
+    ∃ (_ : Algebra.FiniteType K A),
+      ∃ Y ρ,
+        ∃ (hρ : SchemeCover ρ),
+          ManuscriptSpringer.DerivedIsogeny 2 ((derIncl G).comp ρ) ∧
+            (∀ ⦃D : Type⦄ [inst_6 : CommRing D] [inst_7 : Algebra K D] [Algebra.FiniteType K D] ⦃Z : AffineGroup K D⦄
+                (π : Z.Hom (Der G)), CentralIsogeny π → ∃! f, π.comp f = ρ) ∧
+              (Unipotent.Preserves 2 (Unipotent.inclusion ρ ⋯) ∧
+                  ∃ (x_3 : IsDomain (Unipotent.Coord 2 G)),
+                    ∃! e,
+                      ∀ (X : LineSheaf (Unipotent.Coord 2 G))
+                        (χ : (Unipotent.connected ρ ⋯).scheme.Hom (splitTorus K 1)),
+                        e (sheafClass X) = χ ↔
+                          SpringerAssignment.Realized (Unipotent.pull 2 ((derIncl G).comp ρ)).toRingHom
+                            (SpringerSchemeWeights.Transforms 2 (Unipotent.inclusion ρ ⋯) χ) X) ∧
+                FullLines red ρ ∧
+                  Nonempty G.Flag ∧
+                    ∀ (H : G.Flag),
+                      Nonempty H.Data ∧
+                        ∀ (d : H.Data),
+                          ∃ b F q j,
+                            (∀ (R : Type) [inst_6 : CommRing R] [inst_7 : Algebra K R],
+                                (b.T.splitMap.hom R).range = (F.T.splitMap.hom R).range) ∧
+                              Compatible ρ d q j ∧
+                                ∀ (x_3 : Null G),
+                                  (∃ y w, H.Implements y ↑w ∧ OpenCell H (↑(expPoint red x_3)) y) ∧
+                                    ∀ (y : G.Point K) (w : H.P ≃ₗ[ℤ] H.P),
+                                      H.Implements y ↑w →
+                                        OpenCell H (↑(expPoint red x_3)) y →
+                                          ∃! v,
+                                            (∀ (a : H.P), j (w a) = v (j a)) ∧
+                                              SpringerOrbitPicard.OrbitLines red x_3 ρ q v
+@prescribed : ∀ {K C : Type} [inst : Field K] [inst_1 : CharP K 2] [inst_2 : IsAlgClosed K] [inst_3 : CommRing C]
+  [inst_4 : Algebra K C] [inst_5 : Algebra.FiniteType K C] {G : AffineGroup K C} (red : G.Reductive) {H : G.Flag}
+  (d : H.Data),
+  ∃ A x x_1,
+    ∃ (_ : Algebra.FiniteType K A),
+      ∃ Y ρ b F q j,
+        SchemeCover ρ ∧
+          FullLines red ρ ∧
+            Compatible ρ d q j ∧
+              (∀ (R : Type) [inst_6 : CommRing R] [inst_7 : Algebra K R],
+                  (b.T.splitMap.hom R).range = (F.T.splitMap.hom R).range) ∧
+                ∀ (x_3 : Null G),
+                  Match red x_3 (expPoint red x_3) ∧
+                    Subsingleton (SheafClasses ↥(ManuscriptVolume.S red x_3)) ∧
+                      ∃ w v a U ϕ n,
+                        F.Implements a ↑v ∧
+                          a ^ 2 = 1 ∧
+                            OpenAt F a ∧
+                              H.Implements ((project ρ).point a) ↑w ∧
+                                OpenAt H ((project ρ).point a) ∧
+                                  (∀ (t : Invol G),
+                                      Match red x_3 t →
+                                        groupIdeal red x_3 = groupIdealAt red t ∧
+                                          IsConj (↑t) ((project ρ).point a) ∧
+                                            OpenCell H (↑t) ((project ρ).point a) ∧
+                                              (∀ (y : G.Point K) (w' : H.P ≃ₗ[ℤ] H.P),
+                                                  H.Implements y ↑w' → OpenCell H ⋯ y → w' = w) ∧
+                                                ∀ (y : G.Point K),
+                                                  IsConj (↑t) y → H.Implements y ↑w → OpenAt H y → ∃ m, ⋯) ∧
+                                    (∀ (μ : H.P), j (w μ) = v (j μ)) ∧
+                                      (∀ (u : F.P ≃ₗ[ℤ] F.P), (∀ (μ : H.P), j (w μ) = u (j μ)) → u = v) ∧
+                                        (∀ (R : Type) [inst_6 : CommRing R] [inst_7 : Algebra K R],
+                                            U.points R = minus ρ F v R) ∧
+                                          ringKrullDim ↥(orbit_normal red x_3) = ↑n ∧
+                                            (∃! c, Represents K n c) ∧
+                                              (∃! κ, 2 • κ = ∑ r ∈ q.roots, r) ∧
+                                                (∀ (c : SheafClasses ↥(orbit_normal red x_3)),
+                                                    Represents K n c ↔ ∀ (R : Type) [inst_6 : CommRing R], ⋯) ∧
+                                                  ∀ (κ : F.P), 2 • κ = ∑ r ∈ q.roots, r → ∀ (c : SheafClasses ⋯), ⋯ ↔ ⋯
+'EvePicard.match_iff_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePicard.group_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePicard.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]

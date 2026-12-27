@@ -1,0 +1,5 @@
+'EvePair.Overlaps.local_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.Overlaps.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.overlaps_of_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.quotient_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.pair_descent' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.opposite_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.opposite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.wrong_slot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_printed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

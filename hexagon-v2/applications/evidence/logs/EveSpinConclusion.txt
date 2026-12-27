@@ -1,0 +1,3 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Realized.distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

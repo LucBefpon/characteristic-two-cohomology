@@ -1,0 +1,3 @@
+'EvePair.flat_cartesian' depends on axioms: [propext, Quot.sound]
+'EvePair.tensor_cartesian' depends on axioms: [propext, Quot.sound]
+'EvePair.flat_tensor' depends on axioms: [propext, Quot.sound]

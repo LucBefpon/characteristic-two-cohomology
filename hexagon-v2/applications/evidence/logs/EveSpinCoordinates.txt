@@ -1,0 +1,4 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.vector_exponents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

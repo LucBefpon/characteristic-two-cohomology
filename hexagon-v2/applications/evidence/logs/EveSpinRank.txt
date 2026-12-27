@@ -1,0 +1,5 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.dense_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.reference_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.printed_rank' depends on axioms: [propext, Classical.choice, Quot.sound]

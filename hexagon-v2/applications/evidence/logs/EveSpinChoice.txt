@@ -1,0 +1,12 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.parameters_of_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.negative_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Normalized.of_equal_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.unique_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

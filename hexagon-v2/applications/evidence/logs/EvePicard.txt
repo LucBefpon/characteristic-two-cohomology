@@ -1,0 +1,2 @@
+'EvePicard.derived_subgroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePicard.corollary10_3' depends on axioms: [propext, Classical.choice, Quot.sound]

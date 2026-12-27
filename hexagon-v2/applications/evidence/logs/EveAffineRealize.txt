@@ -1,0 +1,5 @@
+'TargetBridge.HasCharts.hom_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.HasCharts.continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.AffineTests.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.AffineTests.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.openSpec.fromAffines' depends on axioms: [propext, Classical.choice, Quot.sound]

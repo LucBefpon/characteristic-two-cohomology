@@ -1,0 +1,10 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.cascade_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.rootsOfBlocks_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.cascade' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.levi_cascade' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

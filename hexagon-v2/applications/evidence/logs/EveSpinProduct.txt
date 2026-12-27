@@ -1,0 +1,6 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.list_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.normalized_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

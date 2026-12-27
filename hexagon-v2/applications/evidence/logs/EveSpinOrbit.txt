@@ -1,0 +1,11 @@
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.lift_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.lift_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.orbit_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.reference_ideal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PhaseTwo.ManuscriptLate.SpinComparison.EveSpin.Slots.wedge_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

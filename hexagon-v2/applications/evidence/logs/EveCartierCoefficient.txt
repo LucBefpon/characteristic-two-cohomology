@@ -1,0 +1,4 @@
+'EveCartier.top_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.coordinate_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.coordinate_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EveCartier.coordinate_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'EvePair.flat_annihilator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.flat_stalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.surjective_of_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvePair.cancel_stalk_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

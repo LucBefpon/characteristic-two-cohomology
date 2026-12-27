@@ -1,0 +1,67 @@
+'TargetBridge.OpenProduct.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.OpenProduct.comparison_retract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.OpenProduct.comparison_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+@TargetBridge.openSpec.fromAffines : ∀ {K Y : Type} [inst : Field K] [inst_1 : TopologicalSpace Y]
+  {P : TargetBridge.LRS K Y} {R : Type} [inst_2 : CommRing R] [inst_3 : Algebra K R]
+  (W : TopologicalSpace.Opens (PrimeSpectrum R))
+  (F :
+    (S : Type) →
+      [inst_4 : CommRing S] →
+        [inst_5 : Algebra K S] →
+          (TargetBridge.Spec K S).Hom (TargetBridge.openSpec K W) → (TargetBridge.Spec K S).Hom P),
+  (∀ {S T : Type} [inst_4 : CommRing S] [inst_5 : Algebra K S] [inst_6 : CommRing T] [inst_7 : Algebra K T]
+      (t : (TargetBridge.Spec K S).Hom (TargetBridge.openSpec K W))
+      (v : (TargetBridge.Spec K T).Hom (TargetBridge.Spec K S)), F T (t.comp v) = (F S t).comp v) →
+    ∃! h,
+      ∀ {S : Type} [inst_4 : CommRing S] [inst_5 : Algebra K S]
+        (t : (TargetBridge.Spec K S).Hom (TargetBridge.openSpec K W)), h.comp t = F S t
+@TargetBridge.OpenProduct.fromPairs : ∀ {K Y : Type} [inst : Field K] [inst_1 : TopologicalSpace Y]
+  {P : TargetBridge.LRS K Y} {R A : Type} [inst_2 : CommRing R] [inst_3 : Algebra K R] [inst_4 : CommRing A]
+  [inst_5 : Algebra K A] {U : Set R} {G : CharTwo.AffineGroup K A}
+  (F :
+    (S : Type) →
+      [inst_6 : CommRing S] →
+        [inst_7 : Algebra K S] → CharTwo.OrbitOpen.Test K U S → G.Point S → (TargetBridge.Spec K S).Hom P),
+  (∀ {S T : Type} [inst_6 : CommRing S] [inst_7 : Algebra K S] [inst_8 : CommRing T] [inst_9 : Algebra K T]
+      (p : CharTwo.OrbitOpen.Test K U S) (g : G.Point S) (v : S →ₐ[K] T),
+      F T (CharTwo.OrbitOpen.push v p) ((CharTwo.AffineGroup.Point.extend v) g) =
+        (F S p g).comp (TargetBridge.Spec.map v)) →
+    ∃! h,
+      ∀ {S : Type} [inst_6 : CommRing S] [inst_7 : Algebra K S] (p : CharTwo.OrbitOpen.Test K U S) (g : G.Point S),
+        h.comp (TargetBridge.asMap (QuotAtlas.pack p g)) = F S p g
+@TargetBridge.OpenProduct.comparison_spec : ∀ {K Y D : Type} [inst : Field K] [inst_1 : TopologicalSpace Y]
+  [inst_2 : TopologicalSpace D] {P : TargetBridge.LRS K Y} {M : TargetBridge.LRS K D} {R A : Type} [inst_3 : CommRing R]
+  [inst_4 : Algebra K R] [inst_5 : CommRing A] [inst_6 : Algebra K A] (G : CharTwo.AffineGroup K A) {U : Set R}
+  (b : TargetBridge.Binary P (TargetBridge.Spec K A) M) (i : (TargetBridge.openSpec K (QuotAtlas.zariski U)).Hom P),
+  b.fst.comp (TargetBridge.OpenProduct.comparison G b i) = i.comp (TargetBridge.OpenProduct.fst G U) ∧
+    b.snd.comp (TargetBridge.OpenProduct.comparison G b i) = TargetBridge.OpenProduct.snd G U
+@TargetBridge.OpenProduct.target_test_iff : ∀ {K R A Y D : Type} [inst : Field K] [inst_1 : CommRing R]
+  [inst_2 : Algebra K R] [inst_3 : CommRing A] [inst_4 : Algebra K A] [inst_5 : TopologicalSpace Y]
+  [inst_6 : TopologicalSpace D] {P : TargetBridge.LRS K Y} {M : TargetBridge.LRS K D} {G : CharTwo.AffineGroup K A}
+  {X : G.AlgebraAction R} {b : TargetBridge.Binary P (TargetBridge.Spec K A) M} {a : M.Hom P} {j : R →ₐ[K] A}
+  {J : G.SubgroupEquations} {hc : CharTwo.OrbitOpen.Covers j (CharTwo.OrbitOpen.charts j)}
+  {i : (TargetBridge.openSpec K (QuotAtlas.zariski (CharTwo.OrbitOpen.charts j))).Hom P}
+  (m : CharTwo.OrbitOpen.Homogeneous J (CharTwo.OrbitOpen.parameter G hc)),
+  X.Equivariant G.leftRegular j →
+    (TargetBridge.Equivariant X b a i ↔
+      ∀ {S : Type} [inst_7 : CommRing S] [inst_8 : Algebra K S]
+        (p : CharTwo.OrbitOpen.Test K (CharTwo.OrbitOpen.charts j) S) (g : G.Point S),
+        a.comp (b.pair (i.comp (TargetBridge.asMap p)) (TargetBridge.Spec.map g.eval)) =
+          i.comp (TargetBridge.asMap (m.act g⁻¹ p)))
+@TargetBridge.Equivariant.tests_iff : ∀ {K R A Y D : Type} [inst : Field K] [inst_1 : CommRing R] [inst_2 : Algebra K R]
+  [inst_3 : CommRing A] [inst_4 : Algebra K A] [inst_5 : TopologicalSpace Y] [inst_6 : TopologicalSpace D]
+  {P : TargetBridge.LRS K Y} {M : TargetBridge.LRS K D} {G : CharTwo.AffineGroup K A} {X : G.AlgebraAction R}
+  {U : Set R} {b : TargetBridge.Binary P (TargetBridge.Spec K A) M} {a : M.Hom P}
+  {i : (TargetBridge.openSpec K (QuotAtlas.zariski U)).Hom P},
+  TargetBridge.Equivariant X b a i ↔
+    ∀ {S : Type} [inst_7 : CommRing S] [inst_8 : Algebra K S] (p : CharTwo.OrbitOpen.Test K U S) (g : G.Point S),
+      ∃ q,
+        ↑q = X.point (↑p) g ∧
+          a.comp (b.pair (i.comp (TargetBridge.asMap p)) (TargetBridge.Spec.map g.eval)) = i.comp (TargetBridge.asMap q)
+@TargetBridge.OpenProduct.universal : ∀ {K Z R A : Type} [inst : Field K] [inst_1 : TopologicalSpace Z]
+  [inst_2 : CommRing R] [inst_3 : Algebra K R] [inst_4 : CommRing A] [inst_5 : Algebra K A] {L : TargetBridge.LRS K Z}
+  (G : CharTwo.AffineGroup K A) (U : Set R) (l : L.Hom (TargetBridge.openSpec K (QuotAtlas.zariski U)))
+  (r : L.Hom (TargetBridge.Spec K A)),
+  ∃! t, (TargetBridge.OpenProduct.fst G U).comp t = l ∧ (TargetBridge.OpenProduct.snd G U).comp t = r
+'TargetBridge.OpenProduct.target_test_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBridge.OpenProduct.fromPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
