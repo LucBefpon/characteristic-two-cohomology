@@ -1,0 +1,32 @@
+[0.0s] Started audit 2026-12-26T04:57:04.571061+00:00
+[0.0s] PASS clean source and object seals. 6753 modules, 3155 for Manuscript.
+[0.0s] Running collector
+[191.8s] collector exit 0, 191.8 s.
+[191.9s] Running walk
+[226.7s] walk exit 0, 34.8 s.
+[235.6s] Library binaries for the actual import on this platform. {'imported_modules': 2550, 'toolchain_modules': 1721, 'reference_modules': 3886, 'recorded_files': 12750, 'missing_files': 0, 'different_files': 0}
+[235.6s] PASS all-constant checks, 96768 names and 4271 external modules.
+[235.8s] PASS source and module origins for 23617 public and 169 private PhaseTwo declarations.
+[235.8s] Running types
+[244.4s] types exit 0, 8.6 s.
+[244.4s] PASS 73 clause rows, 15 theorems, 150 definitions, 219 paths within 3039 statement dependencies.
+[244.4s] Running Statements
+[246.7s] Statements exit 0, 2.3 s.
+[246.7s] PASS 165 #print axioms checks for Statements.
+[246.7s] Running Numbered
+[252.5s] Numbered exit 0, 5.8 s.
+[252.5s] PASS 126 #print axioms checks for Numbered.
+[252.5s] Running Additional
+[254.3s] Additional exit 0, 1.8 s.
+[254.3s] PASS 50 #print axioms checks for Additional.
+[254.3s] Running Client
+[276.3s] Client exit 0, 22.0 s.
+[276.4s] PASS 10731 #print axioms checks for Client.
+[276.4s] Running Named
+[311.4s] Named exit 0, 34.9 s.
+[311.5s] PASS 12904 #print axioms checks for Named.
+[311.5s] Running fresh
+[4480.6s] fresh exit 0, 4169.1 s.
+[4480.6s] PASS fresh kernel replay of Verification including the full imported environment.
+[4495.0s] PASS sources, script seals, build evidence, project objects, imports and tools rechecked.
+[4495.0s] PASS all stages. Finished 2026-12-26T06:11:59.475201+00:00

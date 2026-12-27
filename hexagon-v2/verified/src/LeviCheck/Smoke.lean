@@ -1,0 +1,6 @@
+import Rev59.Statements
+
+#check Rev59.Overlay.theoremA_levi_surjective_field_of_good
+#check Rev59.Overlay.theoremB_levi_good_kernel_of_good
+#print axioms Rev59.Overlay.theoremA_levi_surjective_field_of_good
+#print axioms Rev59.Overlay.theoremB_levi_good_kernel_of_good

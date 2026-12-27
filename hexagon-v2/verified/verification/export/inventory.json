@@ -1,0 +1,57 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "blocks": 140775,
+  "by_kind": {
+    "axiom": 3,
+    "ctor": 2019,
+    "def": 29648,
+    "ind": 1809,
+    "opaque": 5,
+    "quot": 4,
+    "rec": 1811,
+    "thm": 109306
+  },
+  "constants": 144605,
+  "endpoints": [
+    "PhaseTwo.Manuscript.main",
+    "PhaseTwo.Manuscript.theoremA",
+    "PhaseTwo.Manuscript.geometric_torus",
+    "PhaseTwo.Manuscript.leviTests",
+    "PhaseTwo.Manuscript.theoremB",
+    "PhaseTwo.Manuscript.theoremC",
+    "PhaseTwo.Manuscript.allLocal",
+    "PhaseTwo.theoremC_hilbert",
+    "PhaseTwo.Manuscript.theoremD",
+    "PhaseTwo.Manuscript.pullback",
+    "PhaseTwo.DLevi.all_orbits",
+    "PhaseTwo.Manuscript.refinements",
+    "PhaseTwo.Manuscript.theoremD_field",
+    "PhaseTwo.Criteria.frobenius_exp",
+    "PhaseTwo.Criteria.frobenius_psi"
+  ],
+  "inductive_blocks": 1809,
+  "metadata": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "version": "4.36.0"
+    }
+  },
+  "roots": {
+    "ctor": 1090,
+    "def": 19494,
+    "ind": 1001,
+    "rec": 1001,
+    "thm": 74061
+  }
+}

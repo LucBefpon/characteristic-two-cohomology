@@ -1,0 +1,73 @@
+name = "char_two"
+defaultTargets = ["Expanded"]
+fixedToolchain = true
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Frontier"
+srcDir = "src"
+globs = ["Frontier.+"]
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "CharTwo"
+srcDir = "src"
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "Extension"
+srcDir = "src"
+globs = ["Extension.+"]
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "ExtensionA204"
+srcDir = "src"
+globs = ["ExtensionA204.+"]
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "Extension2C"
+srcDir = "src"
+globs = ["Extension2C.+"]
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "Cohomology"
+srcDir = "src"
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "AstraSprint"
+srcDir = "src"
+globs = ["AstraSprint.+"]
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "Rev59"
+srcDir = "src"
+globs = ["Rev59.+"]
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "LeviCheck"
+srcDir = "src"
+globs = ["LeviCheck.+"]
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "PhaseTwo"
+srcDir = "src"
+globs = ["PhaseTwo.+"]
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "Expanded"
+srcDir = "src"
+moreLeanArgs = ["-DwarningAsError=true"]

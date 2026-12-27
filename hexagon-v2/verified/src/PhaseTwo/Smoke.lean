@@ -1,0 +1,4 @@
+import LeviCheck.Statements
+#check LeviCheck.theoremA_levi_surjective_field
+#check Rev59.Release.theoremA_splitting_perfect
+#print axioms LeviCheck.theoremA_levi_surjective_field

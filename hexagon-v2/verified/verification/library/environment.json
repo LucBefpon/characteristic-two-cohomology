@@ -1,0 +1,17 @@
+{
+  "LEAN_NUM_THREADS": 2,
+  "compiler": "a4c5d3dfc1672faf014e59bd17724035259ff0d22a4ffbdf5a75e142f564817e",
+  "different": 0,
+  "driver": "9a9c2aee48da98c4ccb2bd6d0e81d9a3a6ecb8285943b8b8a1af5e558ea7daaf",
+  "elapsed": 5337.388,
+  "files": 19430,
+  "finished": "2026-12-26T01:30:59.263114+00:00",
+  "initial_objects": 0,
+  "lean": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "modules": 3886,
+  "search_order": [
+    "empty output directory",
+    "toolchain"
+  ],
+  "started": "2026-12-26T00:02:01.853539+00:00"
+}

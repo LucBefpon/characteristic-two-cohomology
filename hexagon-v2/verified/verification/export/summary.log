@@ -1,0 +1,22 @@
+[0.0s] Started export 2026-12-26T06:12:15.115384+00:00
+[0.0s] PASS 6753 built modules, control and object seals, complete prior audit.
+[0.0s] Running export
+[1016.2s] export exit 0, 1014.5 s.
+[1016.2s] Proof stream 92880f4f356571267c0f8df2b4a7b69951eaad90f0b06b3a109f978d7b8a94b0, 3394994052 bytes.
+[1027.9s] PASS 96647 logical roots, 144605 exported constants, 140775 declaration records, 15 named theorem bodies.
+[1027.9s] Reading all exported expressions independently of the environment walk.
+[1144.2s] PASS independent comparison of 61043004 expressions, 144605 declarations, 7535287 term edges and 72769 package edges. All logical axiom sets agree.
+[1144.2s] Running nanoda_bin
+[3540.4s] nanoda_bin exit 0, 2396.2 s.
+[3542.1s] PASS nanoda_bin on identical proof bytes.
+[3542.1s] Running leanchecker
+[8508.6s] leanchecker exit 0, 4966.5 s.
+[8510.3s] PASS leanchecker on identical proof bytes.
+[8510.3s] Running leanchecker-paranoid
+[14265.0s] leanchecker-paranoid exit 0, 5754.7 s.
+[14266.7s] PASS leanchecker-paranoid on identical proof bytes.
+[14266.7s] Running lean4lean
+[16086.7s] lean4lean exit 0, 1820.0 s.
+[16088.4s] PASS lean4lean on identical proof bytes.
+[16105.5s] PASS inputs and prior evidence rechecked. Removing only this temporary proof stream and scratch files.
+[16105.5s] PASS all stages. Finished 2026-12-26T10:40:40.854494+00:00

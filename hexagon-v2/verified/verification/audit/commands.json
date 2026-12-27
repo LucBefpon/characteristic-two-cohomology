@@ -1,0 +1,110 @@
+[
+  {
+    "command": "lean -j1 -DwarningAsError=true audit/All.lean",
+    "elapsed_seconds": 191.805,
+    "exit": 0,
+    "started_utc": "2026-12-26T04:57:04.571678+00:00",
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdin": null,
+    "stdout_bytes": 12219336,
+    "stdout_sha256": "ec8953c9a63c885698fc6b1a442662280b3ebcb63351cc277fcad5f35d099f67",
+    "step": "collector"
+  },
+  {
+    "command": "lean -j1 -DwarningAsError=true --run audit/Walk.lean Verification ../clean/evidence/all-modules.txt",
+    "elapsed_seconds": 34.823,
+    "exit": 0,
+    "started_utc": "2026-12-26T05:00:16.448119+00:00",
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdin": null,
+    "stdout_bytes": 71623202,
+    "stdout_sha256": "462aa00bd0c56cc8ec5ebbe7585ef76bcce91cde3ae904414382e03c5e34e34d",
+    "step": "walk"
+  },
+  {
+    "command": "lean -j1 -DwarningAsError=true --run audit/Types.lean Manuscript PhaseTwo.Manuscript.main PhaseTwo.Manuscript.theoremA PhaseTwo.Manuscript.geometric_torus PhaseTwo.Manuscript.leviTests PhaseTwo.Manuscript.theoremB PhaseTwo.Manuscript.theoremC PhaseTwo.Manuscript.allLocal PhaseTwo.theoremC_hilbert PhaseTwo.Manuscript.theoremD PhaseTwo.Manuscript.pullback PhaseTwo.DLevi.all_orbits PhaseTwo.Manuscript.refinements PhaseTwo.Manuscript.theoremD_field PhaseTwo.Criteria.frobenius_exp PhaseTwo.Criteria.frobenius_psi",
+    "elapsed_seconds": 8.624,
+    "exit": 0,
+    "started_utc": "2026-12-26T05:01:00.326864+00:00",
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdin": null,
+    "stdout_bytes": 1005370,
+    "stdout_sha256": "f10d8fbd641a6b2c8aaa82ed593c3efd5686e81d6c2bd5af1cc096c45f6d2d6d",
+    "step": "types"
+  },
+  {
+    "command": "lean -j1 -DwarningAsError=true audit/Statements.lean",
+    "elapsed_seconds": 2.316,
+    "exit": 0,
+    "started_utc": "2026-12-26T05:01:08.970960+00:00",
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdin": null,
+    "stdout_bytes": 197988,
+    "stdout_sha256": "0ca8caa880b788fe6865e8016cf04a5cbd7227992837397782801fd420af43bf",
+    "step": "Statements"
+  },
+  {
+    "command": "lean -j1 -DwarningAsError=true audit/Numbered.lean",
+    "elapsed_seconds": 5.807,
+    "exit": 0,
+    "started_utc": "2026-12-26T05:01:11.290527+00:00",
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdin": null,
+    "stdout_bytes": 108033,
+    "stdout_sha256": "c6d715a740c43be431a22e36e02fc5208c0facdebf8b4eb71f5dcc85c41e094d",
+    "step": "Numbered"
+  },
+  {
+    "command": "lean -j1 -DwarningAsError=true audit/Additional.lean",
+    "elapsed_seconds": 1.762,
+    "exit": 0,
+    "started_utc": "2026-12-26T05:01:17.099536+00:00",
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdin": null,
+    "stdout_bytes": 46191,
+    "stdout_sha256": "b6d3c28fdd7619fe0ef0cbd2186ed67d69328ce30b1299fbb7a4e516aa841032",
+    "step": "Additional"
+  },
+  {
+    "command": "lean -j1 -DwarningAsError=true audit/Client.lean",
+    "elapsed_seconds": 22.017,
+    "exit": 0,
+    "started_utc": "2026-12-26T05:01:18.862903+00:00",
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdin": null,
+    "stdout_bytes": 5917039,
+    "stdout_sha256": "99b4ded2442f683af3bdc3532b9700d21485d875ce9bff711f2b587e0909321a",
+    "step": "Client"
+  },
+  {
+    "command": "lean -j1 -DwarningAsError=true audit/Named.lean",
+    "elapsed_seconds": 34.948,
+    "exit": 0,
+    "started_utc": "2026-12-26T05:01:40.989550+00:00",
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdin": null,
+    "stdout_bytes": 8516402,
+    "stdout_sha256": "81dc878ccd055f3ce1c8140470e40e23a5ae8ecb15d20cc264ce910bca63c5b9",
+    "step": "Named"
+  },
+  {
+    "command": "leanchecker --fresh --verbose Verification",
+    "elapsed_seconds": 4169.055,
+    "exit": 0,
+    "started_utc": "2026-12-26T05:02:16.092881+00:00",
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdin": null,
+    "stdout_bytes": 36,
+    "stdout_sha256": "03270d1cc947a5acb1f71af3989874ba28ff9d4e6050f12540f472443fae1215",
+    "step": "fresh"
+  }
+]

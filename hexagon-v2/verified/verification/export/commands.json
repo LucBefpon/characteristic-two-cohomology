@@ -1,0 +1,62 @@
+[
+  {
+    "command": "lean -j1 -DwarningAsError=true --run audit/Export.lean Verification ../clean/evidence/all-modules.txt ../clean/export-at11xf6q/seeds.tsv",
+    "elapsed_seconds": 1014.472,
+    "exit": 0,
+    "started_utc": "2026-12-26T06:12:15.116373+00:00",
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdin": null,
+    "stdout_bytes": 3394994052,
+    "stdout_sha256": "92880f4f356571267c0f8df2b4a7b69951eaad90f0b06b3a109f978d7b8a94b0",
+    "step": "export"
+  },
+  {
+    "command": "nanoda_bin audit/nanoda.json",
+    "elapsed_seconds": 2396.19,
+    "exit": 0,
+    "started_utc": "2026-12-26T06:31:19.277559+00:00",
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdin": "../clean/export-at11xf6q/proof.ndjson",
+    "stdout_bytes": 16482,
+    "stdout_sha256": "3d3ccf9db50f13532d4f0de73977fbcae278a484597b5146da60e16602d02ea6",
+    "step": "nanoda_bin"
+  },
+  {
+    "command": "leanchecker --from-export ../clean/export-at11xf6q/proof.ndjson",
+    "elapsed_seconds": 4966.549,
+    "exit": 0,
+    "started_utc": "2026-12-26T07:11:17.201215+00:00",
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdin": null,
+    "stdout_bytes": 41,
+    "stdout_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead",
+    "step": "leanchecker"
+  },
+  {
+    "command": "leanchecker-paranoid --from-export ../clean/export-at11xf6q/proof.ndjson",
+    "elapsed_seconds": 5754.652,
+    "exit": 0,
+    "started_utc": "2026-12-26T08:34:05.688439+00:00",
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdin": null,
+    "stdout_bytes": 41,
+    "stdout_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead",
+    "step": "leanchecker-paranoid"
+  },
+  {
+    "command": "lean4lean --import ../clean/export-at11xf6q/proof.ndjson",
+    "elapsed_seconds": 1819.972,
+    "exit": 0,
+    "started_utc": "2026-12-26T10:10:02.061376+00:00",
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdin": null,
+    "stdout_bytes": 2788,
+    "stdout_sha256": "364bc54d09a64b675d5f8b83897f88999598a0355c7d5f8dc41ccc32242dc5f4",
+    "step": "lean4lean"
+  }
+]

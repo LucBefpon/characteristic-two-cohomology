@@ -1,0 +1,2916 @@
+PhaseTwo.Manuscript.main.{u_1} : ∀ (K : Type) [inst : Field.{0} K] [inst_1 : CharP.{0} K 2],
+  PhaseTwo.Manuscript.Statements.{u_1} K
+'PhaseTwo.Manuscript.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseTwo.Manuscript.theoremA.{u_1} : ∀ (K : Type) [inst : Field.{0} K] [inst_1 : CharP.{0} K 2],
+  PhaseTwo.Manuscript.Evaluation.{u_1} K
+'PhaseTwo.Manuscript.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseTwo.Manuscript.geometric_torus : ∀ {K A B : Type} [inst : Field.{0} K] [inst_1 : CommRing.{0} A]
+  [inst_2 : Algebra.{0, 0} K A] [inst_3 : CommRing.{0} B] [inst_4 : Algebra.{0, 0} K B] {G : CharTwo.AffineGroup K A}
+  {L : CharTwo.AffineGroup K B} {ι : L.Hom G} [CharP.{0} K 2] [Algebra.FiniteType.{0, 0} K A]
+  [Algebra.FiniteType.{0, 0} K B],
+  G.Reductive →
+    (PhaseTwo.ABComplement.Geometric ι ↔
+      ∃ s T,
+        PhaseTwo.ABReview.IsCentralizer (ι.scalarExtension (AlgebraicClosure.{0} K))
+          (CharTwo.AffineGroup.Hull.incl (MonoidHom.range.{0, 0} T.τ)))
+'PhaseTwo.Manuscript.geometric_torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseTwo.Manuscript.leviTests : ∀ {K A : Type} [inst : Field.{0} K] [CharP.{0} K 2] [inst_2 : CommRing.{0} A]
+  [inst_3 : Algebra.{0, 0} K A] [Algebra.FiniteType.{0, 0} K A] {G : CharTwo.AffineGroup K A},
+  G.Reductive → PhaseTwo.Manuscript.LeviTests G
+'PhaseTwo.Manuscript.leviTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseTwo.Manuscript.theoremB : ∀ (K : Type) [inst : Field.{0} K] [inst_1 : CharP.{0} K 2] [inst_2 : IsAlgClosed.{0} K],
+  PhaseTwo.Manuscript.Weights K
+'PhaseTwo.Manuscript.theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseTwo.Manuscript.theoremC.{u_1} : ∀ {K A : Type} [inst : Field.{0} K] [inst_1 : CharP.{0} K 2]
+  [inst_2 : IsAlgClosed.{0} K] [inst_3 : CommRing.{0} A] [inst_4 : Algebra.{0, 0} K A]
+  [inst_5 : Algebra.FiniteType.{0, 0} K A] {G : CharTwo.AffineGroup K A} (red : G.Reductive),
+  Nonempty.{1} G.Flag ∧ ∀ (F : G.Flag), Nonempty.{1} F.Data ∧ ∀ (d : F.Data), PhaseTwo.Manuscript.Closures.{u_1} red d
+'PhaseTwo.Manuscript.theoremC' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseTwo.Manuscript.allLocal : ∀ {K A : Type} [inst : Field.{0} K] [inst_1 : CharP.{0} K 2] [inst_2 : CommRing.{0} A]
+  [inst_3 : Algebra.{0, 0} K A] [inst_4 : Algebra.FiniteType.{0, 0} K A] {G : CharTwo.AffineGroup K A}
+  [inst_5 : IsAlgClosed.{0} K] (red : G.Reductive), PhaseTwo.Manuscript.AllLocal red
+'PhaseTwo.Manuscript.allLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseTwo.theoremC_hilbert : ∀ {K A : Type} [inst : Field.{0} K] [inst_1 : CharP.{0} K 2] [inst_2 : IsAlgClosed.{0} K]
+  [inst_3 : CommRing.{0} A] [inst_4 : Algebra.{0, 0} K A] [inst_5 : Algebra.FiniteType.{0, 0} K A]
+  {G : CharTwo.AffineGroup K A} {red : G.Reductive} {x x₀ : CharTwo.AstraSprint.Lines.Null G}
+  {c : AlgHom.{0, 0, 0} K (PhaseTwo.Orbit.GroupCoord red x) K}
+  {Lx : AlgHom.{0, 0, 0} K (CharTwo.AstraSprint.Orbit.Coord ⋯) K},
+  Eq.{1} (AlgHom.comp.{0, 0, 0, 0} c (PhaseTwo.Span.groupRestrict red x))
+      (↑(CharTwo.Extension.Integration.expPoint red x₀)).eval →
+    Eq.{1} (AlgHom.comp.{0, 0, 0, 0} Lx (PhaseTwo.Span.lieRestrict x)) (G.model.atVector ↑x₀) →
+      let m := RingHom.ker.{0, 0, 0} c;
+      let n := RingHom.ker.{0, 0, 0} Lx;
+      (∀ (q : ℕ),
+          LE.le.{0} (PhaseTwo.Multiplicity.localLength n q) (PhaseTwo.Multiplicity.localLength m q) ∧
+            Ne.{1} (PhaseTwo.Multiplicity.localLength m q) Top.top.{0}) ∧
+        ∃ d e p r,
+          PhaseTwo.Multiplicity.IsLengthPolynomial m p ∧
+            PhaseTwo.Multiplicity.IsLengthPolynomial n r ∧
+              Eq.{1} (ringKrullDim.{0} (Localization.AtPrime.{0} m)) ↑d ∧
+                Eq.{1} (ringKrullDim.{0} (Localization.AtPrime.{0} n)) ↑d ∧
+                  Eq.{1} (Polynomial.natDegree.{0} p) d ∧
+                    Eq.{1} (Polynomial.natDegree.{0} r) d ∧
+                      LT.lt.{0} 0 e ∧
+                        Eq.{1} (HMul.hMul.{0, 0, 0} (↑d.factorial) (Polynomial.leadingCoeff.{0} p)) ↑e ∧
+                          Eq.{1} (HMul.hMul.{0, 0, 0} (↑d.factorial) (Polynomial.leadingCoeff.{0} r)) ↑e ∧
+                            Eq.{1} (PhaseTwo.Multiplicity.multiplicity K m) e ∧
+                              Eq.{1} (PhaseTwo.Multiplicity.multiplicity K n) e
+'PhaseTwo.theoremC_hilbert' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseTwo.Manuscript.theoremD : ∀ {K A : Type} [inst : Field.{0} K] [inst_1 : CharP.{0} K 2] [inst_2 : CommRing.{0} A]
+  [inst_3 : Algebra.{0, 0} K A] [inst_4 : Algebra.FiniteType.{0, 0} K A] {G : CharTwo.AffineGroup K A}
+  [inst_5 : IsAlgClosed.{0} K] (red : G.Reductive), PhaseTwo.Manuscript.Integration red
+'PhaseTwo.Manuscript.theoremD' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseTwo.Manuscript.pullback : ∀ {K A : Type} [inst : Field.{0} K] [inst_1 : CharP.{0} K 2] [inst_2 : CommRing.{0} A]
+  [inst_3 : Algebra.{0, 0} K A] [inst_4 : Algebra.FiniteType.{0, 0} K A] {G : CharTwo.AffineGroup K A}
+  [inst_5 : IsAlgClosed.{0} K]
+  {f : CharTwo.AstraSprint.Lines.Null G → Subtype.{1} fun g => Eq.{1} (HPow.hPow.{0, 0, 0} g 2) 1} (red : G.Reductive),
+  PhaseTwo.Rep.IntegrationEquivariant f →
+    PhaseTwo.Rep.IntegratesGroups f →
+      ∀ (i : (Subtype.{1} fun g => Eq.{1} (HPow.hPow.{0, 0, 0} g 2) 1) → CharTwo.AstraSprint.Lines.Null G),
+        Function.RightInverse.{1, 1} i f →
+          ∀ (m : CharTwo.Direct.Maps G ⋯) (φ : AlgEquiv.{0, 0, 0} K G.FirstExt G.T),
+            CharTwo.Extension.ConstantRees.IsSplitting G red φ →
+              ∀ (y : Subtype.{1} fun g => Eq.{1} (HPow.hPow.{0, 0, 0} g 2) 1) (a : G.FirstExt),
+                Eq.{1} ((CharTwo.AffineGroup.coneEval ↑(i y) ⋯) ↑(m.cup a))
+                  ((CharTwo.AffineGroup.involutionEval ↑y ⋯) ↑(m.tate (φ a)))
+'PhaseTwo.Manuscript.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseTwo.DLevi.all_orbits : ∀ {K A : Type} [inst : Field.{0} K] [inst_1 : CharP.{0} K 2] [inst_2 : IsAlgClosed.{0} K]
+  [inst_3 : CommRing.{0} A] [inst_4 : Algebra.{0, 0} K A] [inst_5 : Algebra.FiniteType.{0, 0} K A]
+  {G : CharTwo.AffineGroup K A} {F : G.Flag} (red : G.Reductive) (d : F.Data) (x : CharTwo.AstraSprint.Lines.Null G),
+  ExistsUnique.{1} fun v =>
+    ∃ n,
+      F.Implements n ↑v ∧
+        PhaseTwo.Rep.OpenCell F (↑(CharTwo.Extension.Integration.expPoint red x)) n ∧
+          have H := PhaseTwo.Rep.moving_group F n;
+          (CharTwo.AffineGroup.Hull.scheme H).Reductive ∧
+            CharTwo.AstraSprint.Levi.IsLevi (CharTwo.AffineGroup.Hull.incl H) ∧
+              PhaseTwo.DLevi.NegatedRoots d v (CharTwo.AffineGroup.Hull.incl H) ∧
+                ∀ {B : Type} [inst_6 : CommRing.{0} B] [inst_7 : Algebra.{0, 0} K B]
+                  [inst_8 : Algebra.FiniteType.{0, 0} K B] {L : CharTwo.AffineGroup K B} (ι : L.Hom G)
+                  (redL : L.Reductive),
+                  PhaseTwo.DLevi.NegatedRoots d v ι →
+                    CharTwo.AstraSprint.Levi.IsLevi ι ∧
+                      (ExistsUnique.{1} fun u =>
+                          Eq.{1} ((CharTwo.AffineGroup.Hull.incl H).comp u.hom) ι ∧
+                            Eq.{1} (ι.comp u.inv) (CharTwo.AffineGroup.Hull.incl H)) ∧
+                        ∀ {J : L.Flag} (a : J.Data),
+                          (List.cons.{0} (PhaseTwo.Rep.OpenOrbitRational red x)
+                              (List.cons.{0} (PhaseTwo.Rep.OpenExpIso red x)
+                                (List.cons.{0} (CharTwo.AstraSprint.TheoremD.FixesKernelAt red x)
+                                  (List.cons.{0}
+                                    (CharTwo.PhaseTwo.AC.TypeAC a ∧
+                                      PhaseTwo.DerivedCover.EtaleCover (PhaseTwo.Commutator.group redL))
+                                    (List.cons.{0} (PhaseTwo.DRefine.GoodAt red d (PhaseTwo.DRefine.orbitAction red x))
+                                      (List.cons.{0} (PhaseTwo.Criteria.OrbitAbstract red x)
+                                        (List.cons.{0} (PhaseTwo.Criteria.OrbitStable red x)
+                                          (List.cons.{0} (PhaseTwo.Criteria.OrbitContract red x)
+                                            (List.cons.{0} (PhaseTwo.Rep.EqualSchemeStabilizers red x)
+                                              (List.cons.{0}
+                                                (PhaseTwo.DRefine.StableGood ⋯ d (PhaseTwo.DRefine.orbitAction red x)
+                                                  (PhaseTwo.DRefine.inclusion K (CharTwo.AstraSprint.Orbit.Coord ⋯)))
+                                                List.nil.{0})))))))))).TFAE
+'PhaseTwo.DLevi.all_orbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseTwo.Manuscript.refinements : ∀ {K A : Type} [inst : Field.{0} K] [inst_1 : CharP.{0} K 2]
+  [inst_2 : CommRing.{0} A] [inst_3 : Algebra.{0, 0} K A] [inst_4 : Algebra.FiniteType.{0, 0} K A]
+  {G : CharTwo.AffineGroup K A} [inst_5 : IsAlgClosed.{0} K] (red : G.Reductive), PhaseTwo.Manuscript.Refinements red
+'PhaseTwo.Manuscript.refinements' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseTwo.Manuscript.theoremD_field : ∀ {K A : Type} [inst : Field.{0} K] [inst_1 : CharP.{0} K 2]
+  [inst_2 : CommRing.{0} A] [inst_3 : Algebra.{0, 0} K A] [inst_4 : Algebra.FiniteType.{0, 0} K A]
+  {G : CharTwo.AffineGroup K A} (red : G.Reductive),
+  PhaseTwo.DerivedCover.Absolute red ↔ Nonempty.{1} (AlgEquiv.{0, 0, 0} K G.Involutions G.Cone)
+'PhaseTwo.Manuscript.theoremD_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseTwo.Criteria.frobenius_exp : ∀ {K A : Type} [inst : Field.{0} K] [inst_1 : CharP.{0} K 2]
+  [inst_2 : CommRing.{0} A] [inst_3 : Algebra.{0, 0} K A] [inst_4 : Algebra.FiniteType.{0, 0} K A]
+  {G : CharTwo.AffineGroup K A} [inst_5 : IsAlgClosed.{0} K] (red : G.Reductive) (x : CharTwo.AstraSprint.Lines.Null G),
+  Eq.{1} (AlgHom.comp.{0, 0, 0, 0} (CharTwo.AffineGroup.coneEval ↑x ⋯) (PhaseTwo.Criteria.after_exp red))
+    (AlgHom.comp.{0, 0, 0, 0} (CharTwo.AffineGroup.involutionEval ↑(CharTwo.Extension.Integration.expPoint red x) ⋯)
+      (CharTwo.Relative.pull K G.Involutions))
+'PhaseTwo.Criteria.frobenius_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseTwo.Criteria.frobenius_psi : ∀ {K A : Type} [inst : Field.{0} K] [inst_1 : CharP.{0} K 2]
+  [inst_2 : CommRing.{0} A] [inst_3 : Algebra.{0, 0} K A] [inst_4 : Algebra.FiniteType.{0, 0} K A]
+  {G : CharTwo.AffineGroup K A} [inst_5 : IsAlgClosed.{0} K] (red : G.Reductive)
+  (y : Subtype.{1} fun g => Eq.{1} (HPow.hPow.{0, 0, 0} g 2) 1),
+  Eq.{1} (AlgHom.comp.{0, 0, 0, 0} (CharTwo.AffineGroup.involutionEval ↑y ⋯) (PhaseTwo.Criteria.after_psi red))
+    (AlgHom.comp.{0, 0, 0, 0} (CharTwo.AffineGroup.coneEval ↑(CharTwo.Extension.Integration.psiPoint red y) ⋯)
+      (CharTwo.Relative.pull K G.Cone))
+'PhaseTwo.Criteria.frobenius_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Manuscript.Statements.{u} (K : Type) [Field K] [CharP K 2] : Prop
+number of parameters: 3
+fields:
+  PhaseTwo.Manuscript.Statements.evaluation : PhaseTwo.Manuscript.Evaluation K
+  PhaseTwo.Manuscript.Statements.levi : ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A] [Algebra.FiniteType K A]
+      (G : CharTwo.AffineGroup K A), G.Reductive → PhaseTwo.Manuscript.LeviTests G
+  PhaseTwo.Manuscript.Statements.absolute : ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A]
+      [inst_2 : Algebra.FiniteType K A] (G : CharTwo.AffineGroup K A) (red : G.Reductive),
+      PhaseTwo.DerivedCover.Absolute red ↔ Nonempty (G.Involutions ≃ₐ[K] G.Cone)
+  PhaseTwo.Manuscript.Statements.geometric : ∀ [inst : IsAlgClosed K], PhaseTwo.Manuscript.GeometricStatements K
+constructor:
+  PhaseTwo.Manuscript.Statements.mk.{u} {K : Type} [Field K] [CharP K 2] (evaluation : PhaseTwo.Manuscript.Evaluation K)
+    (levi :
+      ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A] [Algebra.FiniteType K A] (G : CharTwo.AffineGroup K A),
+        G.Reductive → PhaseTwo.Manuscript.LeviTests G)
+    (absolute :
+      ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A] [inst_2 : Algebra.FiniteType K A]
+        (G : CharTwo.AffineGroup K A) (red : G.Reductive),
+        PhaseTwo.DerivedCover.Absolute red ↔ Nonempty (G.Involutions ≃ₐ[K] G.Cone))
+    (geometric : ∀ [inst : IsAlgClosed K], PhaseTwo.Manuscript.GeometricStatements K) : PhaseTwo.Manuscript.Statements K
+'PhaseTwo.Manuscript.Statements' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Manuscript.GeometricStatements.{u} (K : Type) [Field K] [CharP K 2] [IsAlgClosed K] : Prop
+number of parameters: 4
+fields:
+  PhaseTwo.Manuscript.GeometricStatements.weights : PhaseTwo.Manuscript.Weights K
+  PhaseTwo.Manuscript.GeometricStatements.refined : ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A]
+      [inst_2 : Algebra.FiniteType K A] (G : CharTwo.AffineGroup K A) (red : G.Reductive),
+      PhaseTwo.Manuscript.Refinements red ∧ PhaseTwo.Manuscript.AllLocal red
+  PhaseTwo.Manuscript.GeometricStatements.groups : ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A]
+      [inst_2 : Algebra.FiniteType K A] (G : CharTwo.AffineGroup K A) (red : G.Reductive),
+      PhaseTwo.Manuscript.Integration red ∧
+        Nonempty G.Flag ∧
+          ∀ (F : G.Flag),
+            Nonempty F.Data ∧
+              ∀ (d : F.Data),
+                PhaseTwo.Manuscript.Closures red d ∧
+                  ∀ (x : CharTwo.AstraSprint.Lines.Null G), PhaseTwo.Manuscript.PairedTests red d x
+constructor:
+  PhaseTwo.Manuscript.GeometricStatements.mk.{u} {K : Type} [Field K] [CharP K 2] [IsAlgClosed K]
+    (weights : PhaseTwo.Manuscript.Weights K)
+    (refined :
+      ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A] [inst_2 : Algebra.FiniteType K A]
+        (G : CharTwo.AffineGroup K A) (red : G.Reductive),
+        PhaseTwo.Manuscript.Refinements red ∧ PhaseTwo.Manuscript.AllLocal red)
+    (groups :
+      ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A] [inst_2 : Algebra.FiniteType K A]
+        (G : CharTwo.AffineGroup K A) (red : G.Reductive),
+        PhaseTwo.Manuscript.Integration red ∧
+          Nonempty G.Flag ∧
+            ∀ (F : G.Flag),
+              Nonempty F.Data ∧
+                ∀ (d : F.Data),
+                  PhaseTwo.Manuscript.Closures red d ∧
+                    ∀ (x : CharTwo.AstraSprint.Lines.Null G), PhaseTwo.Manuscript.PairedTests red d x) :
+    PhaseTwo.Manuscript.GeometricStatements K
+'PhaseTwo.Manuscript.GeometricStatements' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.AffineGroup (K A : Type) [Field K] [CommRing A] [Algebra K A] : Type
+number of parameters: 5
+fields:
+  CharTwo.AffineGroup.Δ : A →ₐ[K] TensorProduct K A A
+  CharTwo.AffineGroup.ε : A →ₐ[K] K
+  CharTwo.AffineGroup.σ : A →ₐ[K] A
+  CharTwo.AffineGroup.coassoc : ∀ (x : A),
+      (Algebra.TensorProduct.assoc K K K A A A) ((Algebra.TensorProduct.map self.Δ (AlgHom.id K A)) (self.Δ x)) =
+        (Algebra.TensorProduct.map (AlgHom.id K A) self.Δ) (self.Δ x)
+  CharTwo.AffineGroup.counit_left : ∀ (x : A),
+      (Algebra.TensorProduct.productMap ((Algebra.ofId K A).comp self.ε) (AlgHom.id K A)) (self.Δ x) = x
+  CharTwo.AffineGroup.counit_right : ∀ (x : A),
+      (Algebra.TensorProduct.productMap (AlgHom.id K A) ((Algebra.ofId K A).comp self.ε)) (self.Δ x) = x
+  CharTwo.AffineGroup.antipode : ∀ (x : A),
+      (Algebra.TensorProduct.productMap self.σ (AlgHom.id K A)) (self.Δ x) = (algebraMap K A) (self.ε x)
+constructor:
+  CharTwo.AffineGroup.mk {K A : Type} [Field K] [CommRing A] [Algebra K A] (Δ : A →ₐ[K] TensorProduct K A A)
+    (ε : A →ₐ[K] K) (σ : A →ₐ[K] A)
+    (coassoc :
+      ∀ (x : A),
+        (Algebra.TensorProduct.assoc K K K A A A) ((Algebra.TensorProduct.map Δ (AlgHom.id K A)) (Δ x)) =
+          (Algebra.TensorProduct.map (AlgHom.id K A) Δ) (Δ x))
+    (counit_left : ∀ (x : A), (Algebra.TensorProduct.productMap ((Algebra.ofId K A).comp ε) (AlgHom.id K A)) (Δ x) = x)
+    (counit_right : ∀ (x : A), (Algebra.TensorProduct.productMap (AlgHom.id K A) ((Algebra.ofId K A).comp ε)) (Δ x) = x)
+    (antipode : ∀ (x : A), (Algebra.TensorProduct.productMap σ (AlgHom.id K A)) (Δ x) = (algebraMap K A) (ε x)) :
+    CharTwo.AffineGroup K A
+'CharTwo.AffineGroup' depends on axioms: [propext, Quot.sound]
+structure CharTwo.AffineGroup.Reductive {K A : Type} [Field K] [CommRing A] [Algebra K A]
+  (G : CharTwo.AffineGroup K A) : Prop
+number of parameters: 6
+fields:
+  CharTwo.AffineGroup.Reductive.smooth : G.Smooth
+  CharTwo.AffineGroup.Reductive.connected : G.GeometricallyConnected
+  CharTwo.AffineGroup.Reductive.radical : G.TrivialRadical
+constructor:
+  CharTwo.AffineGroup.Reductive.mk {K A : Type} [Field K] [CommRing A] [Algebra K A] {G : CharTwo.AffineGroup K A}
+    (smooth : G.Smooth) (connected : G.GeometricallyConnected) (radical : G.TrivialRadical) : G.Reductive
+'CharTwo.AffineGroup.Reductive' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.Smooth : {K A : Type} →
+  [inst : Field K] → [inst_1 : CommRing A] → [inst_2 : Algebra K A] → CharTwo.AffineGroup K A → Prop :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] _G =>
+  ∀ {R S : Type} [inst_3 : CommRing R] [inst_4 : Algebra K R] [inst_5 : CommRing S] [inst_6 : Algebra K S]
+    (p : R →ₐ[K] S),
+    Function.Surjective ⇑p → (∀ (x y : R), p x = 0 → p y = 0 → x * y = 0) → ∀ (f : A →ₐ[K] S), ∃ g, p.comp g = f
+'CharTwo.AffineGroup.Smooth' depends on axioms: [propext, Quot.sound]
+def CharTwo.AffineGroup.GeometricallyConnected : {K A : Type} →
+  [inst : Field K] → [inst_1 : CommRing A] → [inst_2 : Algebra K A] → CharTwo.AffineGroup K A → Prop :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] G =>
+  ∀ (L : Type) [inst_3 : Field L] [inst_4 : Algebra K L] [IsAlgClosed L], G.Connected Set.univ
+'CharTwo.AffineGroup.GeometricallyConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.TrivialRadical : {K A : Type} →
+  [inst : Field K] → [inst_1 : CommRing A] → [inst_2 : Algebra K A] → CharTwo.AffineGroup K A → Prop :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] G =>
+  ∀ (L : Type) [inst_3 : Field L] [inst_4 : Algebra K L] [IsAlgClosed L] (U : Subgroup (G.Point L)),
+    U.Normal → G.Closed ↑U → G.Connected ↑U → G.Unipotent U → U = ⊥
+'CharTwo.AffineGroup.TrivialRadical' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.AffineGroup.AlgebraAction {K A : Type} [Field K] [CommRing A] [Algebra K A]
+  (G : CharTwo.AffineGroup K A) (B : Type) [CommRing B] [Algebra K B] : Type
+number of parameters: 9
+fields:
+  CharTwo.AffineGroup.AlgebraAction.ρ : B →ₐ[K] TensorProduct K B A
+  CharTwo.AffineGroup.AlgebraAction.one : ∀ {R : Type} [inst : CommRing R] [inst_1 : Algebra K R] (p : B →ₐ[K] R),
+      CharTwo.AffineGroup.actValue self.ρ p 1 = p
+  CharTwo.AffineGroup.AlgebraAction.mul : ∀ {R : Type} [inst : CommRing R] [inst_1 : Algebra K R] (p : B →ₐ[K] R)
+      (g h : G.Point R),
+      CharTwo.AffineGroup.actValue self.ρ p (g * h) =
+        CharTwo.AffineGroup.actValue self.ρ (CharTwo.AffineGroup.actValue self.ρ p g) h
+constructor:
+  CharTwo.AffineGroup.AlgebraAction.mk {K A : Type} [Field K] [CommRing A] [Algebra K A] {G : CharTwo.AffineGroup K A}
+    {B : Type} [CommRing B] [Algebra K B] (ρ : B →ₐ[K] TensorProduct K B A)
+    (one :
+      ∀ {R : Type} [inst : CommRing R] [inst_1 : Algebra K R] (p : B →ₐ[K] R), CharTwo.AffineGroup.actValue ρ p 1 = p)
+    (mul :
+      ∀ {R : Type} [inst : CommRing R] [inst_1 : Algebra K R] (p : B →ₐ[K] R) (g h : G.Point R),
+        CharTwo.AffineGroup.actValue ρ p (g * h) =
+          CharTwo.AffineGroup.actValue ρ (CharTwo.AffineGroup.actValue ρ p g) h) :
+    G.AlgebraAction B
+'CharTwo.AffineGroup.AlgebraAction' depends on axioms: [propext, Quot.sound]
+structure PhaseTwo.Manuscript.Evaluation.{u} (K : Type) [Field K] [CharP K 2] : Prop
+number of parameters: 3
+fields:
+  PhaseTwo.Manuscript.Evaluation.comparisons : CharTwo.Direct.AOver K
+  PhaseTwo.Manuscript.Evaluation.ring : ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A]
+      [inst_2 : Algebra.FiniteType K A] (G : CharTwo.AffineGroup K A) (red : G.Reductive),
+      (∀ (e : CharTwo.Direct.Maps G ⋯) (q : ℕ) (x : G.T),
+          x ∈ G.F q ↔ ↑(e.tate x) ∈ CharTwo.Highest.involutionMaximal G ^ q) ∧
+        (∃! φ, CharTwo.Extension.ConstantRees.IsSplitting G red φ) ∧
+          PhaseTwo.Clauses.TightRegular G.FirstExt ∧ PhaseTwo.Clauses.TightRegular G.T
+  PhaseTwo.Manuscript.Evaluation.central : ∀ {A B : Type} [inst : CommRing A] [inst_1 : Algebra K A]
+      [inst_2 : Algebra.FiniteType K A] [inst_3 : CommRing B] [inst_4 : Algebra K B] [inst_5 : Algebra.FiniteType K B]
+      {G : CharTwo.AffineGroup K A} {L : CharTwo.AffineGroup K B} (red : G.Reductive) (redL : L.Reductive)
+      (π : L.Hom G),
+      CharTwo.AffineGroup.CentralIsogeny π →
+        ∀ (x : G.FirstExt), π.pullT ((PhaseTwo.splitting red) x) = (PhaseTwo.splitting redL) (π.pullExt x)
+  PhaseTwo.Manuscript.Evaluation.levi : ∀ {A B : Type} [inst : CommRing A] [inst_1 : Algebra K A]
+      [inst_2 : Algebra.FiniteType K A] [inst_3 : CommRing B] [inst_4 : Algebra K B] [inst_5 : Algebra.FiniteType K B]
+      {G : CharTwo.AffineGroup K A} {L : CharTwo.AffineGroup K B} (red : G.Reductive) (ι : L.Hom G),
+      PhaseTwo.ABComplement.Geometric ι →
+        ∃ (redL : L.Reductive),
+          (∀ (x : G.FirstExt), ι.pullT ((PhaseTwo.splitting red) x) = (PhaseTwo.splitting redL) (ι.pullExt x)) ∧
+            Function.Surjective ⇑ι.pullExt ∧
+              Function.Surjective ⇑ι.pullT ∧
+                ∀ (f : G.FirstExt →ₐ[K] L.FirstExt),
+                  L.extAction.Over G.extAction ι f →
+                    ∃! ψ,
+                      L.extAction.Equivariant L.extAction ψ ∧
+                        (∀ (q : ℕ), ∀ x ∈ L.FirstExtq q, ψ x ∈ L.FirstExtq q) ∧ f = ψ.comp ι.pullExt
+constructor:
+  PhaseTwo.Manuscript.Evaluation.mk.{u} {K : Type} [Field K] [CharP K 2] (comparisons : CharTwo.Direct.AOver K)
+    (ring :
+      ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A] [inst_2 : Algebra.FiniteType K A]
+        (G : CharTwo.AffineGroup K A) (red : G.Reductive),
+        (∀ (e : CharTwo.Direct.Maps G ⋯) (q : ℕ) (x : G.T),
+            x ∈ G.F q ↔ ↑(e.tate x) ∈ CharTwo.Highest.involutionMaximal G ^ q) ∧
+          (∃! φ, CharTwo.Extension.ConstantRees.IsSplitting G red φ) ∧
+            PhaseTwo.Clauses.TightRegular G.FirstExt ∧ PhaseTwo.Clauses.TightRegular G.T)
+    (central :
+      ∀ {A B : Type} [inst : CommRing A] [inst_1 : Algebra K A] [inst_2 : Algebra.FiniteType K A] [inst_3 : CommRing B]
+        [inst_4 : Algebra K B] [inst_5 : Algebra.FiniteType K B] {G : CharTwo.AffineGroup K A}
+        {L : CharTwo.AffineGroup K B} (red : G.Reductive) (redL : L.Reductive) (π : L.Hom G),
+        CharTwo.AffineGroup.CentralIsogeny π →
+          ∀ (x : G.FirstExt), π.pullT ((PhaseTwo.splitting red) x) = (PhaseTwo.splitting redL) (π.pullExt x))
+    (levi :
+      ∀ {A B : Type} [inst : CommRing A] [inst_1 : Algebra K A] [inst_2 : Algebra.FiniteType K A] [inst_3 : CommRing B]
+        [inst_4 : Algebra K B] [inst_5 : Algebra.FiniteType K B] {G : CharTwo.AffineGroup K A}
+        {L : CharTwo.AffineGroup K B} (red : G.Reductive) (ι : L.Hom G),
+        PhaseTwo.ABComplement.Geometric ι →
+          ∃ (redL : L.Reductive),
+            (∀ (x : G.FirstExt), ι.pullT ((PhaseTwo.splitting red) x) = (PhaseTwo.splitting redL) (ι.pullExt x)) ∧
+              Function.Surjective ⇑ι.pullExt ∧
+                Function.Surjective ⇑ι.pullT ∧
+                  ∀ (f : G.FirstExt →ₐ[K] L.FirstExt),
+                    L.extAction.Over G.extAction ι f →
+                      ∃! ψ,
+                        L.extAction.Equivariant L.extAction ψ ∧
+                          (∀ (q : ℕ), ∀ x ∈ L.FirstExtq q, ψ x ∈ L.FirstExtq q) ∧ f = ψ.comp ι.pullExt) :
+    PhaseTwo.Manuscript.Evaluation K
+'PhaseTwo.Manuscript.Evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.Direct.AOver (K : Type) [Field K] [CharP K 2] : Prop
+number of parameters: 3
+fields:
+  CharTwo.Direct.AOver.at_group : ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A]
+      [inst_2 : Algebra.FiniteType K A] (G : CharTwo.AffineGroup K A) (h : G.Reductive), CharTwo.Direct.AAt G ⋯
+  CharTwo.Direct.AOver.natural : ∀ {A B : Type} [inst : CommRing A] [inst_1 : Algebra K A]
+      [inst_2 : Algebra.FiniteType K A] [inst_3 : CommRing B] [inst_4 : Algebra K B] [inst_5 : Algebra.FiniteType K B]
+      {G : CharTwo.AffineGroup K A} {J : CharTwo.AffineGroup K B} (h : G.Reductive) (k : J.Reductive) (f : G.Hom J)
+      (e : CharTwo.Direct.Maps G ⋯) (d : CharTwo.Direct.Maps J ⋯), CharTwo.Direct.Natural f e d
+constructor:
+  CharTwo.Direct.AOver.mk {K : Type} [Field K] [CharP K 2]
+    (at_group :
+      ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A] [inst_2 : Algebra.FiniteType K A]
+        (G : CharTwo.AffineGroup K A) (h : G.Reductive), CharTwo.Direct.AAt G ⋯)
+    (natural :
+      ∀ {A B : Type} [inst : CommRing A] [inst_1 : Algebra K A] [inst_2 : Algebra.FiniteType K A] [inst_3 : CommRing B]
+        [inst_4 : Algebra K B] [inst_5 : Algebra.FiniteType K B] {G : CharTwo.AffineGroup K A}
+        {J : CharTwo.AffineGroup K B} (h : G.Reductive) (k : J.Reductive) (f : G.Hom J) (e : CharTwo.Direct.Maps G ⋯)
+        (d : CharTwo.Direct.Maps J ⋯), CharTwo.Direct.Natural f e d) :
+    CharTwo.Direct.AOver K
+'CharTwo.Direct.AOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.Direct.AAt {K A : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A]
+  (G : CharTwo.AffineGroup K A) (s : G.Smooth) : Prop
+number of parameters: 9
+fields:
+  CharTwo.Direct.AAt.maps : ∃! x, True
+  CharTwo.Direct.AAt.comparison : ∀ (e : CharTwo.Direct.Maps G ⋯), CharTwo.Direct.Equivariance e
+  CharTwo.Direct.AAt.cone : (G.coneAction ⋯).firstInvariants = (G.coneAction ⋯).lieInvariants
+  CharTwo.Direct.AAt.involutions : (G.involutionAction ⋯).firstInvariants = (G.involutionAction ⋯).lieInvariants
+  CharTwo.Direct.AAt.representative : ∀ (j : ℤ) (x : G.T),
+      x ∈ G.orderAt j ↔ ∃ a, ↑a ∈ G.m ^ j.toNat ∧ (CharTwo.Symbol.cls G.σ.toRingHom) a = x
+  CharTwo.Direct.AAt.nonpositive : ∀ j ≤ 0, G.orderAt j = ⊤
+  CharTwo.Direct.AAt.separated : ⨅ j, G.orderAt j = ⊥
+  CharTwo.Direct.AAt.product : ∀ (i j : ℤ), G.orderAt i * G.orderAt j ≤ G.orderAt (i + j)
+  CharTwo.Direct.AAt.cohomology_ring : CharTwo.NormalGorensteinDomain K G.FirstExt
+  CharTwo.Direct.AAt.tate_ring : CharTwo.NormalGorensteinDomain K G.T
+  CharTwo.Direct.AAt.ext_frobenius : ∃! X, G.extAction.Over X G.relativeFrobenius (AlgHom.id K G.FirstExt)
+  CharTwo.Direct.AAt.tate_frobenius : ∃! X, G.tateAction.Over X G.relativeFrobenius (AlgHom.id K G.T)
+constructor:
+  CharTwo.Direct.AAt.mk {K A : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A]
+    {G : CharTwo.AffineGroup K A} {s : G.Smooth} (maps : ∃! x, True)
+    (comparison : ∀ (e : CharTwo.Direct.Maps G ⋯), CharTwo.Direct.Equivariance e)
+    (cone : (G.coneAction ⋯).firstInvariants = (G.coneAction ⋯).lieInvariants)
+    (involutions : (G.involutionAction ⋯).firstInvariants = (G.involutionAction ⋯).lieInvariants)
+    (representative :
+      ∀ (j : ℤ) (x : G.T), x ∈ G.orderAt j ↔ ∃ a, ↑a ∈ G.m ^ j.toNat ∧ (CharTwo.Symbol.cls G.σ.toRingHom) a = x)
+    (nonpositive : ∀ j ≤ 0, G.orderAt j = ⊤) (separated : ⨅ j, G.orderAt j = ⊥)
+    (product : ∀ (i j : ℤ), G.orderAt i * G.orderAt j ≤ G.orderAt (i + j))
+    (cohomology_ring : CharTwo.NormalGorensteinDomain K G.FirstExt) (tate_ring : CharTwo.NormalGorensteinDomain K G.T)
+    (ext_frobenius : ∃! X, G.extAction.Over X G.relativeFrobenius (AlgHom.id K G.FirstExt))
+    (tate_frobenius : ∃! X, G.tateAction.Over X G.relativeFrobenius (AlgHom.id K G.T)) : CharTwo.Direct.AAt G s
+'CharTwo.Direct.AAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.Direct.Maps {K A : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A]
+  (G : CharTwo.AffineGroup K A) (s : G.Smooth) : Type
+number of parameters: 9
+fields:
+  CharTwo.Direct.Maps.cup : G.FirstExt ≃ₐ[K] ↥(G.coneAction ⋯).firstInvariants
+  CharTwo.Direct.Maps.tate : G.T ≃ₐ[K] ↥(G.involutionAction ⋯).firstInvariants
+  CharTwo.Direct.Maps.symbol : G.OrderSum ≃ₐ[K] G.FirstExt
+  CharTwo.Direct.Maps.cycle : ∀ (z : ↥G.polyD.cycles),
+      ↑(self.cup (G.extComparison.symm (G.polyD.cls z))) = G.polyD.restrict ↑z
+  CharTwo.Direct.Maps.fixed : ∀ (a : ↥(Frontier.Tate.fixedRing G.σ.toRingHom)),
+      ↑(self.tate ((CharTwo.Symbol.cls G.σ.toRingHom) a)) = (CharTwo.Inversion.restrict G.σ) ↑a
+  CharTwo.Direct.Maps.initial : ∀ (q : ℕ) (a : ↥(Frontier.Tate.fixedRing G.σ.toRingHom)) (ha : ↑a ∈ G.m ^ q),
+      G.extComparison (self.symbol (G.orderRepresentative a ha)) = G.polyD.cls (G.initialCycle ⋯ a ha)
+constructor:
+  CharTwo.Direct.Maps.mk {K A : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A]
+    {G : CharTwo.AffineGroup K A} {s : G.Smooth} (cup : G.FirstExt ≃ₐ[K] ↥(G.coneAction ⋯).firstInvariants)
+    (tate : G.T ≃ₐ[K] ↥(G.involutionAction ⋯).firstInvariants) (symbol : G.OrderSum ≃ₐ[K] G.FirstExt)
+    (cycle : ∀ (z : ↥G.polyD.cycles), ↑(cup (G.extComparison.symm (G.polyD.cls z))) = G.polyD.restrict ↑z)
+    (fixed :
+      ∀ (a : ↥(Frontier.Tate.fixedRing G.σ.toRingHom)),
+        ↑(tate ((CharTwo.Symbol.cls G.σ.toRingHom) a)) = (CharTwo.Inversion.restrict G.σ) ↑a)
+    (initial :
+      ∀ (q : ℕ) (a : ↥(Frontier.Tate.fixedRing G.σ.toRingHom)) (ha : ↑a ∈ G.m ^ q),
+        G.extComparison (symbol (G.orderRepresentative a ha)) = G.polyD.cls (G.initialCycle ⋯ a ha)) :
+    CharTwo.Direct.Maps G s
+'CharTwo.Direct.Maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[reducible] def CharTwo.AffineGroup.FirstExt : {K A : Type} →
+  [inst : Field K] →
+    [CharP K 2] →
+      [inst_2 : CommRing A] → [inst_3 : Algebra K A] → [Algebra.FiniteType K A] → CharTwo.AffineGroup K A → Type :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] G =>
+  CharTwo.Bar.Resolution.Ext G.aug
+'CharTwo.AffineGroup.FirstExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[reducible] def CharTwo.AffineGroup.FirstExtq : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [inst_4 : Algebra.FiniteType K A] →
+            (G : CharTwo.AffineGroup K A) → ℕ → Submodule K (CharTwo.Bar.Resolution.Ext G.aug) :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] G =>
+  CharTwo.Bar.Resolution.extDegree G.aug
+'CharTwo.AffineGroup.FirstExtq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[reducible] def CharTwo.AffineGroup.Cone : {K A : Type} →
+  [inst : Field K] →
+    [CharP K 2] →
+      [inst_2 : CommRing A] → [inst_3 : Algebra K A] → CharTwo.AffineGroup K A → [Algebra.FiniteType K A] → Type :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] G [Algebra.FiniteType K A] => G.polyD.Cone
+'CharTwo.AffineGroup.Cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.AlgebraAction.firstInvariants : {K A B : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        [inst_3 : CommRing B] →
+          [inst_4 : Algebra K B] → {G : CharTwo.AffineGroup K A} → G.AlgebraAction B → Subalgebra K B :=
+fun {K A B} [Field K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B] {G} X =>
+  {
+    carrier :=
+      {b |
+        ∀ (R : Type) [inst_5 : CommRing R] [inst_6 : Algebra K R] (p : B →ₐ[K] R) (g : G.Point R),
+          G.InFirst g → (X.point p g) b = p b},
+    mul_mem' := ⋯, one_mem' := ⋯, add_mem' := ⋯, zero_mem' := ⋯, algebraMap_mem' := ⋯ }
+'CharTwo.AffineGroup.AlgebraAction.firstInvariants' depends on axioms: [propext, Quot.sound]
+def CharTwo.AffineGroup.AlgebraAction.lieInvariants : {K A B : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        [inst_3 : CommRing B] →
+          [inst_4 : Algebra K B] → {G : CharTwo.AffineGroup K A} → G.AlgebraAction B → Subalgebra K B :=
+fun {K A B} [Field K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B] {G} X =>
+  { carrier := {b | ∀ (v : ↥G.lie), (X.deriv v) b = 0}, mul_mem' := ⋯, one_mem' := ⋯, add_mem' := ⋯, zero_mem' := ⋯,
+    algebraMap_mem' := ⋯ }
+'CharTwo.AffineGroup.AlgebraAction.lieInvariants' depends on axioms: [propext, Quot.sound]
+@[reducible] def CharTwo.AffineGroup.T : {K A : Type} →
+  [inst : Field K] → [inst_1 : CommRing A] → [inst_2 : Algebra K A] → CharTwo.AffineGroup K A → Type :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] G => CharTwo.Symbol.Tate G.σ.toRingHom
+'CharTwo.AffineGroup.T' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[reducible] def CharTwo.AffineGroup.Involutions : {K A : Type} →
+  [inst : Field K] → [inst_1 : CommRing A] → [inst_2 : Algebra K A] → CharTwo.AffineGroup K A → Type :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] G => CharTwo.Inversion.Locus G.σ
+'CharTwo.AffineGroup.Involutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.Direct.Equivariance {K A : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A]
+  [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} {s : G.Smooth} (e : CharTwo.Direct.Maps G ⋯) : Prop
+number of parameters: 10
+fields:
+  CharTwo.Direct.Equivariance.cup : ∃ X,
+      X.Equivariant (G.coneAction ⋯) (G.coneAction ⋯).firstInvariants.val ∧
+        CharTwo.AffineGroup.RationalIso G.extAction X e.cup
+  CharTwo.Direct.Equivariance.tate : ∃ X,
+      X.Equivariant (G.involutionAction ⋯) (G.involutionAction ⋯).firstInvariants.val ∧
+        CharTwo.AffineGroup.RationalIso G.tateAction X e.tate
+  CharTwo.Direct.Equivariance.symbol : ∃! X,
+      CharTwo.AffineGroup.OrderInduced X ∧
+        CharTwo.AffineGroup.RationalIso X G.extAction e.symbol ∧
+          CharTwo.AffineGroup.Representation.QuotientAction G.orderQuotient X.rep G.tateAction.rep G.orderSpace fun i =>
+            (G.higherOrder i).mkQ
+  CharTwo.Direct.Equivariance.polynomial : ∀ (q : ℕ) (x : G.FirstExt), ↑(e.cup x) ∈ G.coneDegree q ↔ x ∈ G.FirstExtq q
+  CharTwo.Direct.Equivariance.order : ∀ (q : ℕ) (x : G.OrderSum), e.symbol x ∈ G.FirstExtq q ↔ x ∈ G.orderSummand ↑q
+constructor:
+  CharTwo.Direct.Equivariance.mk {K A : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A]
+    {G : CharTwo.AffineGroup K A} {s : G.Smooth} {e : CharTwo.Direct.Maps G ⋯}
+    (cup :
+      ∃ X,
+        X.Equivariant (G.coneAction ⋯) (G.coneAction ⋯).firstInvariants.val ∧
+          CharTwo.AffineGroup.RationalIso G.extAction X e.cup)
+    (tate :
+      ∃ X,
+        X.Equivariant (G.involutionAction ⋯) (G.involutionAction ⋯).firstInvariants.val ∧
+          CharTwo.AffineGroup.RationalIso G.tateAction X e.tate)
+    (symbol :
+      ∃! X,
+        CharTwo.AffineGroup.OrderInduced X ∧
+          CharTwo.AffineGroup.RationalIso X G.extAction e.symbol ∧
+            CharTwo.AffineGroup.Representation.QuotientAction G.orderQuotient X.rep G.tateAction.rep G.orderSpace
+              fun i => (G.higherOrder i).mkQ)
+    (polynomial : ∀ (q : ℕ) (x : G.FirstExt), ↑(e.cup x) ∈ G.coneDegree q ↔ x ∈ G.FirstExtq q)
+    (order : ∀ (q : ℕ) (x : G.OrderSum), e.symbol x ∈ G.FirstExtq q ↔ x ∈ G.orderSummand ↑q) :
+    CharTwo.Direct.Equivariance e
+'CharTwo.Direct.Equivariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.Direct.Natural {K A B : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A]
+  [Algebra.FiniteType K A] [CommRing B] [Algebra K B] [Algebra.FiniteType K B] {G : CharTwo.AffineGroup K A}
+  {J : CharTwo.AffineGroup K B} {s : G.Smooth} {t : J.Smooth} (f : G.Hom J) (e : CharTwo.Direct.Maps G ⋯)
+  (d : CharTwo.Direct.Maps J ⋯) : Prop
+number of parameters: 18
+fields:
+  CharTwo.Direct.Natural.cup : ∀ (x : J.FirstExt),
+      e.cup (f.pullExt x) = (CharTwo.AffineGroup.Hom.pullNFirst ⋯ f ⋯) (d.cup x)
+  CharTwo.Direct.Natural.tate : ∀ (x : J.T), e.tate (f.pullT x) = (CharTwo.AffineGroup.Hom.pullIFirst ⋯ f ⋯) (d.tate x)
+  CharTwo.Direct.Natural.symbol : ∀ (x : J.OrderSum), e.symbol (f.pullOrderSum x) = f.pullExt (d.symbol x)
+constructor:
+  CharTwo.Direct.Natural.mk {K A B : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A]
+    [CommRing B] [Algebra K B] [Algebra.FiniteType K B] {G : CharTwo.AffineGroup K A} {J : CharTwo.AffineGroup K B}
+    {s : G.Smooth} {t : J.Smooth} {f : G.Hom J} {e : CharTwo.Direct.Maps G ⋯} {d : CharTwo.Direct.Maps J ⋯}
+    (cup : ∀ (x : J.FirstExt), e.cup (f.pullExt x) = (CharTwo.AffineGroup.Hom.pullNFirst ⋯ f ⋯) (d.cup x))
+    (tate : ∀ (x : J.T), e.tate (f.pullT x) = (CharTwo.AffineGroup.Hom.pullIFirst ⋯ f ⋯) (d.tate x))
+    (symbol : ∀ (x : J.OrderSum), e.symbol (f.pullOrderSum x) = f.pullExt (d.symbol x)) : CharTwo.Direct.Natural f e d
+'CharTwo.Direct.Natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.AlgebraAction.Over : {K A B C D : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        [inst_3 : CommRing B] →
+          [inst_4 : Algebra K B] →
+            [inst_5 : CommRing C] →
+              [inst_6 : Algebra K C] →
+                [inst_7 : CommRing D] →
+                  [inst_8 : Algebra K D] →
+                    {G : CharTwo.AffineGroup K A} →
+                      {H : CharTwo.AffineGroup K D} →
+                        G.AlgebraAction B → H.AlgebraAction C → G.Hom H → (C →ₐ[K] B) → Prop :=
+fun {K A B C D} [Field K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B] [CommRing C] [Algebra K C] [CommRing D]
+    [Algebra K D] {G} {H} X Z f p =>
+  ∀ {R : Type} [inst_9 : CommRing R] [inst_10 : Algebra K R] (q : B →ₐ[K] R) (g : G.Point R),
+    (X.point q g).comp p = Z.point (q.comp p) (f.point g)
+'CharTwo.AffineGroup.AlgebraAction.Over' depends on axioms: [propext, Quot.sound]
+def CharTwo.AffineGroup.AlgebraAction.Equivariant : {K A B C : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        [inst_3 : CommRing B] →
+          [inst_4 : Algebra K B] →
+            [inst_5 : CommRing C] →
+              [inst_6 : Algebra K C] →
+                {G : CharTwo.AffineGroup K A} → G.AlgebraAction B → G.AlgebraAction C → (B →ₐ[K] C) → Prop :=
+fun {K A B C} [Field K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B] [CommRing C] [Algebra K C] {G} X Y f =>
+  ∀ {R : Type} [inst_7 : CommRing R] [inst_8 : Algebra K R] (p : C →ₐ[K] R) (g : G.Point R),
+    (Y.point p g).comp f = X.point (p.comp f) g
+'CharTwo.AffineGroup.AlgebraAction.Equivariant' depends on axioms: [propext, Quot.sound]
+def CharTwo.AffineGroup.coneDegree : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          (G : CharTwo.AffineGroup K A) → [inst_4 : Algebra.FiniteType K A] → ℕ → Submodule K G.Cone :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] G [Algebra.FiniteType K A] q =>
+  Submodule.map G.polyD.restrict.toLinearMap (MvPolynomial.homogeneousSubmodule G.Index K q)
+'CharTwo.AffineGroup.coneDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[reducible] def CharTwo.AffineGroup.F : {K A : Type} →
+  [inst : Field K] → [inst_1 : CommRing A] → [inst_2 : Algebra K A] → (G : CharTwo.AffineGroup K A) → ℕ → Ideal G.T :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] G => CharTwo.Symbol.F G.σ.toRingHom G.m
+'CharTwo.AffineGroup.F' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.orderAt : {K A : Type} →
+  [inst : Field K] → [inst_1 : CommRing A] → [inst_2 : Algebra K A] → (G : CharTwo.AffineGroup K A) → ℤ → Ideal G.T :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] G j => G.F j.toNat
+'CharTwo.AffineGroup.orderAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[reducible] def CharTwo.AffineGroup.OrderSum : {K A : Type} →
+  [inst : Field K] → [inst_1 : CommRing A] → [inst_2 : Algebra K A] → CharTwo.AffineGroup K A → Type :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] G => DirectSum ℤ fun i => G.orderQuotient i
+'CharTwo.AffineGroup.OrderSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.orderSummand : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] → [inst_2 : Algebra K A] → (G : CharTwo.AffineGroup K A) → ℤ → Submodule K G.OrderSum :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] G i => (DirectSum.lof K ℤ G.orderQuotient i).range
+'CharTwo.AffineGroup.orderSummand' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.orderRepresentative : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        (G : CharTwo.AffineGroup K A) →
+          {q : ℕ} → (a : ↥(Frontier.Tate.fixedRing G.σ.toRingHom)) → ↑a ∈ G.m ^ q → G.OrderSum :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] G {q} a ha => G.orderTerm (↑q) ((CharTwo.Symbol.cls G.σ.toRingHom) a) ⋯
+'CharTwo.AffineGroup.orderRepresentative' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.Extension.ConstantRees.IsSplitting {K A : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A]
+  [Algebra.FiniteType K A] (G : CharTwo.AffineGroup K A) (red : G.Reductive) (φ : G.FirstExt ≃ₐ[K] G.T) : Prop
+number of parameters: 10
+fields:
+  CharTwo.Extension.ConstantRees.IsSplitting.equivariant : CharTwo.AffineGroup.RationalIso G.extAction G.tateAction φ
+  CharTwo.Extension.ConstantRees.IsSplitting.lifts : ∀ (q : ℕ),
+      ∀ x ∈ G.FirstExtq q, ∃ (hx : φ x ∈ G.F q), (CharTwo.Direct.maps red).symbol (G.orderTerm (↑q) (φ x) ⋯) = x
+constructor:
+  CharTwo.Extension.ConstantRees.IsSplitting.mk {K A : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A]
+    [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} {red : G.Reductive} {φ : G.FirstExt ≃ₐ[K] G.T}
+    (equivariant : CharTwo.AffineGroup.RationalIso G.extAction G.tateAction φ)
+    (lifts :
+      ∀ (q : ℕ),
+        ∀ x ∈ G.FirstExtq q, ∃ (hx : φ x ∈ G.F q), (CharTwo.Direct.maps red).symbol (G.orderTerm (↑q) (φ x) ⋯) = x) :
+    CharTwo.Extension.ConstantRees.IsSplitting G red φ
+'CharTwo.Extension.ConstantRees.IsSplitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.splitting : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [inst_4 : Algebra.FiniteType K A] → {G : CharTwo.AffineGroup K A} → G.Reductive → G.FirstExt ≃ₐ[K] G.T :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red => Exists.choose ⋯
+'PhaseTwo.splitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.AffineGroup.CentralIsogeny {K A B : Type} [Field K] [CommRing A] [Algebra K A] [CommRing B]
+  [Algebra K B] {L : CharTwo.AffineGroup K A} {G : CharTwo.AffineGroup K B} (π : L.Hom G) : Prop
+number of parameters: 11
+fields:
+  CharTwo.AffineGroup.CentralIsogeny.finite : Module.Finite B A
+  CharTwo.AffineGroup.CentralIsogeny.faithful : CharTwo.OrbitOpen.FaithfullyFlat π.pull.toRingHom
+  CharTwo.AffineGroup.CentralIsogeny.central : ∀ (R : Type) [inst : CommRing R] [inst_1 : Algebra K R] (c : L.Point R),
+      π.point c = 1 → c ∈ Subgroup.center (L.Point R)
+constructor:
+  CharTwo.AffineGroup.CentralIsogeny.mk {K A B : Type} [Field K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B]
+    {L : CharTwo.AffineGroup K A} {G : CharTwo.AffineGroup K B} {π : L.Hom G} (finite : Module.Finite B A)
+    (faithful : CharTwo.OrbitOpen.FaithfullyFlat π.pull.toRingHom)
+    (central :
+      ∀ (R : Type) [inst : CommRing R] [inst_1 : Algebra K R] (c : L.Point R),
+        π.point c = 1 → c ∈ Subgroup.center (L.Point R)) :
+    CharTwo.AffineGroup.CentralIsogeny π
+'CharTwo.AffineGroup.CentralIsogeny' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.Hom.pullExt : {K A B : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [inst_4 : CommRing B] →
+            [inst_5 : Algebra K B] →
+              [inst_6 : Algebra.FiniteType K A] →
+                [inst_7 : Algebra.FiniteType K B] →
+                  {G : CharTwo.AffineGroup K A} →
+                    {J : CharTwo.AffineGroup K B} → G.Hom J → J.FirstExt →ₐ[K] G.FirstExt :=
+fun {K A B} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B] [Algebra.FiniteType K A]
+    [Algebra.FiniteType K B] {G} {J} f =>
+  CharTwo.Bar.Resolution.restrictExt f.first.dual ⋯
+'CharTwo.AffineGroup.Hom.pullExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.Hom.pullT : {K A B : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        [inst_3 : CommRing B] →
+          [inst_4 : Algebra K B] →
+            {G : CharTwo.AffineGroup K A} → {H : CharTwo.AffineGroup K B} → G.Hom H → H.T →ₐ[K] G.T :=
+fun {K A B} [Field K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B] {G} {H} f =>
+  let __RingHom := CharTwo.Symbol.mapTate f.pull.toRingHom ⋯;
+  { toRingHom := __RingHom, commutes' := ⋯ }
+'CharTwo.AffineGroup.Hom.pullT' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.ABComplement.Geometric : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        {G : CharTwo.AffineGroup K A} →
+          {B : Type} →
+            [inst_3 : CommRing B] → [inst_4 : Algebra K B] → {L : CharTwo.AffineGroup K B} → L.Hom G → Prop :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} {B} [CommRing B] [Algebra K B] {L} ι =>
+  ∃ μ, PhaseTwo.ABComplement.SchemeComplement μ (ι.scalarExtension (AlgebraicClosure K))
+'PhaseTwo.ABComplement.Geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.ABComplement.SchemeComplement : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        {G : CharTwo.AffineGroup K A} →
+          {B : Type} →
+            [inst_3 : CommRing B] →
+              [inst_4 : Algebra K B] →
+                {L : CharTwo.AffineGroup K B} → (CharTwo.AffineGroup.splitTorus K 1).Hom G → L.Hom G → Prop :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} {B} [CommRing B] [Algebra K B] {L} ρ ι =>
+  ∀ (R : Type) [inst_5 : CommRing R] [inst_6 : Algebra K R], PhaseTwo.ABComplement.Factors ρ ι R
+'PhaseTwo.ABComplement.SchemeComplement' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.ABReview.IsCentralizer {K A B C : Type} [Field K] [CommRing A] [Algebra K A] [CommRing B]
+  [Algebra K B] [CommRing C] [Algebra K C] {L : CharTwo.AffineGroup K A} {G : CharTwo.AffineGroup K B}
+  {T : CharTwo.AffineGroup K C} (ι : L.Hom G) (τ : T.Hom G) : Prop
+number of parameters: 16
+fields:
+  PhaseTwo.ABReview.IsCentralizer.mono : ∀ {R : Type} [inst : CommRing R] [inst_1 : Algebra K R],
+      Function.Injective ⇑ι.point
+  PhaseTwo.ABReview.IsCentralizer.image : ∀ {R : Type} [inst : CommRing R] [inst_1 : Algebra K R] (x : G.Point R),
+      x ∈ ι.point.range ↔ PhaseTwo.ABReview.Centralizes τ x
+constructor:
+  PhaseTwo.ABReview.IsCentralizer.mk {K A B C : Type} [Field K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B]
+    [CommRing C] [Algebra K C] {L : CharTwo.AffineGroup K A} {G : CharTwo.AffineGroup K B} {T : CharTwo.AffineGroup K C}
+    {ι : L.Hom G} {τ : T.Hom G}
+    (mono : ∀ {R : Type} [inst : CommRing R] [inst_1 : Algebra K R], Function.Injective ⇑ι.point)
+    (image :
+      ∀ {R : Type} [inst : CommRing R] [inst_1 : Algebra K R] (x : G.Point R),
+        x ∈ ι.point.range ↔ PhaseTwo.ABReview.Centralizes τ x) :
+    PhaseTwo.ABReview.IsCentralizer ι τ
+'PhaseTwo.ABReview.IsCentralizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Manuscript.LeviTests : {K A : Type} →
+  [inst : Field K] → [inst_1 : CommRing A] → [inst_2 : Algebra K A] → CharTwo.AffineGroup K A → Prop :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] G =>
+  ∀ {B : Type} [inst_3 : CommRing B] [inst_4 : Algebra K B] [Algebra.FiniteType K B] {L : CharTwo.AffineGroup K B}
+    (ι : L.Hom G),
+    (PhaseTwo.ABComplement.Geometric ι ↔
+        L.Reductive ∧ CharTwo.AstraSprint.Levi.IsLevi (ι.scalarExtension (AlgebraicClosure K))) ∧
+      (PhaseTwo.ABComplement.Geometric ι ↔
+        ∃ s T,
+          PhaseTwo.ABReview.IsCentralizer (ι.scalarExtension (AlgebraicClosure K))
+            (CharTwo.AffineGroup.Hull.incl T.τ.range))
+'PhaseTwo.Manuscript.LeviTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.NormalGorensteinDomain (K R : Type) [Field K] [CharP K 2] [CommRing R] [Algebra K R] : Prop
+number of parameters: 6
+parents:
+  CharTwo.NormalGorensteinDomain.toRingConclusion : CharTwo.RingConclusion K R
+fields:
+  CharTwo.RingConclusion.finite : Algebra.FiniteType K R
+  CharTwo.RingConclusion.domain : IsDomain R
+  CharTwo.RingConclusion.normal : IsIntegrallyClosed R
+  CharTwo.RingConclusion.gorenstein : CharTwo.Gorenstein R
+  CharTwo.NormalGorensteinDomain.at_prime : ∀ (P : Ideal R) [inst : P.IsPrime],
+      CharTwo.Gorenstein (Localization.AtPrime P)
+  CharTwo.NormalGorensteinDomain.ext : ∃ n,
+      ∀ (q : ℕ),
+        n < q → ∀ (X : Type) [inst : AddCommGroup X] [inst_1 : Module R X], Subsingleton (CharTwo.Canonical.Ext K R X q)
+constructor:
+  CharTwo.NormalGorensteinDomain.mk {K R : Type} [Field K] [CharP K 2] [CommRing R] [Algebra K R]
+    (toRingConclusion : CharTwo.RingConclusion K R)
+    (at_prime : ∀ (P : Ideal R) [inst : P.IsPrime], CharTwo.Gorenstein (Localization.AtPrime P))
+    (ext :
+      ∃ n,
+        ∀ (q : ℕ),
+          n < q →
+            ∀ (X : Type) [inst : AddCommGroup X] [inst_1 : Module R X], Subsingleton (CharTwo.Canonical.Ext K R X q)) :
+    CharTwo.NormalGorensteinDomain K R
+field notation resolution order:
+  CharTwo.NormalGorensteinDomain, CharTwo.RingConclusion
+'CharTwo.NormalGorensteinDomain' depends on axioms: [propext, Quot.sound]
+def CharTwo.Gorenstein : (R : Type) → [CommRing R] → Prop :=
+fun R [CommRing R] => IsNoetherianRing R ∧ ∃ n, CharTwo.InjDimLE R n R
+'CharTwo.Gorenstein' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Clauses.TightRegular.{u} (R : Type) [CommRing R] : Prop
+number of parameters: 2
+fields:
+  PhaseTwo.Clauses.TightRegular.char : CharP R 2
+  PhaseTwo.Clauses.TightRegular.closed : ∀ (M : Type u) [inst : AddCommGroup M] [inst_1 : Module R M]
+      (N : Submodule R M), PhaseTwo.Clauses.tightClosure N = ↑N
+constructor:
+  PhaseTwo.Clauses.TightRegular.mk.{u} {R : Type} [CommRing R] (char : CharP R 2)
+    (closed :
+      ∀ (M : Type u) [inst : AddCommGroup M] [inst_1 : Module R M] (N : Submodule R M),
+        PhaseTwo.Clauses.tightClosure N = ↑N) :
+    PhaseTwo.Clauses.TightRegular R
+'PhaseTwo.Clauses.TightRegular' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Clauses.tightClosure.{u} : {R : Type} →
+  [inst : CommRing R] →
+    [CharP R 2] → {M : Type u} → [inst_2 : AddCommGroup M] → [inst_3 : Module R M] → Submodule R M → Set M :=
+fun {R} [CommRing R] [CharP R 2] {M} [AddCommGroup M] [Module R M] N =>
+  {x | ∃ c, (∀ p ∈ minimalPrimes R, c ∉ p) ∧ ∃ e₀, 0 < e₀ ∧ ∀ e ≥ e₀, N.mkQ x ⊗ₜ[R] (CharTwo.Push.put e) c = 0}
+'PhaseTwo.Clauses.tightClosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.relativeFrobenius : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [inst_2 : CommRing A] → [inst_3 : Algebra K A] → (G : CharTwo.AffineGroup K A) → G.Hom G.frobeniusTwist :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] G => { pull := CharTwo.Relative.pull K A, product := ⋯ }
+'CharTwo.AffineGroup.relativeFrobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Manuscript.Weights (K : Type) [Field K] [CharP K 2] [IsAlgClosed K] : Prop
+number of parameters: 4
+fields:
+  PhaseTwo.Manuscript.Weights.presentations : CharTwo.Direct.BOver K
+  PhaseTwo.Manuscript.Weights.at_flag : ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A]
+      [inst_2 : Algebra.FiniteType K A] (G : CharTwo.AffineGroup K A) (red : G.Reductive) {F : G.Flag} (d : F.Data),
+      (∃ J, PhaseTwo.Rep.StrictToEnd J ∧ J.Rational ⋯) ∧
+        (∃ J, PhaseTwo.Rep.StrictToEnd J ∧ J.Rational ⋯) ∧
+          Rev59.Release.CanonicalPackage G d.D ∧ PhaseTwo.ABCanonical.Classification ⋯ d.D ↑d.D
+  PhaseTwo.Manuscript.Weights.kernels : ∀ {A B : Type} [inst : CommRing A] [inst_1 : Algebra K A]
+      [inst_2 : Algebra.FiniteType K A] [inst_3 : CommRing B] [inst_4 : Algebra K B] [inst_5 : Algebra.FiniteType K B]
+      {G : CharTwo.AffineGroup K A} {L : CharTwo.AffineGroup K B} (red : G.Reductive) (ι : L.Hom G),
+      (∃ ρ, PhaseTwo.ABComplement.SchemeComplement ρ ι) →
+        ∃ (redL : L.Reductive),
+          Nonempty L.Flag ∧
+            ∀ (F : L.Flag),
+              Nonempty F.Data ∧
+                ∀ (d : F.Data),
+                  LeviCheck.RationalRestriction d ⋯ ((G.extUntwist ⋯).alongHom ι) (L.extUntwist ⋯)
+                      (CharTwo.Untwist.extend ι.pullExt) ∧
+                    LeviCheck.RationalRestriction d ⋯ ((G.tateUntwist ⋯).alongHom ι) (L.tateUntwist ⋯)
+                      (CharTwo.Untwist.extend ι.pullT)
+constructor:
+  PhaseTwo.Manuscript.Weights.mk {K : Type} [Field K] [CharP K 2] [IsAlgClosed K]
+    (presentations : CharTwo.Direct.BOver K)
+    (at_flag :
+      ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A] [inst_2 : Algebra.FiniteType K A]
+        (G : CharTwo.AffineGroup K A) (red : G.Reductive) {F : G.Flag} (d : F.Data),
+        (∃ J, PhaseTwo.Rep.StrictToEnd J ∧ J.Rational ⋯) ∧
+          (∃ J, PhaseTwo.Rep.StrictToEnd J ∧ J.Rational ⋯) ∧
+            Rev59.Release.CanonicalPackage G d.D ∧ PhaseTwo.ABCanonical.Classification ⋯ d.D ↑d.D)
+    (kernels :
+      ∀ {A B : Type} [inst : CommRing A] [inst_1 : Algebra K A] [inst_2 : Algebra.FiniteType K A] [inst_3 : CommRing B]
+        [inst_4 : Algebra K B] [inst_5 : Algebra.FiniteType K B] {G : CharTwo.AffineGroup K A}
+        {L : CharTwo.AffineGroup K B} (red : G.Reductive) (ι : L.Hom G),
+        (∃ ρ, PhaseTwo.ABComplement.SchemeComplement ρ ι) →
+          ∃ (redL : L.Reductive),
+            Nonempty L.Flag ∧
+              ∀ (F : L.Flag),
+                Nonempty F.Data ∧
+                  ∀ (d : F.Data),
+                    LeviCheck.RationalRestriction d ⋯ ((G.extUntwist ⋯).alongHom ι) (L.extUntwist ⋯)
+                        (CharTwo.Untwist.extend ι.pullExt) ∧
+                      LeviCheck.RationalRestriction d ⋯ ((G.tateUntwist ⋯).alongHom ι) (L.tateUntwist ⋯)
+                        (CharTwo.Untwist.extend ι.pullT)) :
+    PhaseTwo.Manuscript.Weights K
+'PhaseTwo.Manuscript.Weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.Direct.BOver (K : Type) [Field K] [CharP K 2] [IsAlgClosed K] : Prop
+number of parameters: 4
+fields:
+  CharTwo.Direct.BOver.at_group : ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A]
+      [inst_2 : Algebra.FiniteType K A] (G : CharTwo.AffineGroup K A) (h : G.Reductive),
+      Nonempty G.Flag ∧ ∀ (H : G.Flag), Nonempty H.Data ∧ ∀ (d : H.Data), CharTwo.Direct.BAt d h
+  CharTwo.Direct.BOver.at_pair : ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A]
+      [inst_2 : Algebra.FiniteType K A] (G : CharTwo.AffineGroup K A) (h : G.SchemeCriterion),
+      (∃ r, Nonempty (G.SchemePairs r)) ∧
+        ∀ {r : ℕ} (f : G.SplitMap r) (hf : f.ClosedImmersion) (hm : f.Maximal) (U : G.SubgroupEquations)
+          (hu : U.SchemeBorel),
+          f.InSubgroup U →
+            ∃! V,
+              ∃ (hv : V.SchemeBorel) (e : f.Opposite U V),
+                let H := CharTwo.AffineGroup.SplitMap.flag hf ⋯ hu hv ⋯;
+                U.ideal ⊔ V.ideal = RingHom.ker f.pull.toRingHom ∧
+                  Nonempty H.Data ∧ ∀ (d : H.Data), d.InputTests ⋯ f ∧ CharTwo.Direct.BAt d ⋯
+constructor:
+  CharTwo.Direct.BOver.mk {K : Type} [Field K] [CharP K 2] [IsAlgClosed K]
+    (at_group :
+      ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A] [inst_2 : Algebra.FiniteType K A]
+        (G : CharTwo.AffineGroup K A) (h : G.Reductive),
+        Nonempty G.Flag ∧ ∀ (H : G.Flag), Nonempty H.Data ∧ ∀ (d : H.Data), CharTwo.Direct.BAt d h)
+    (at_pair :
+      ∀ {A : Type} [inst : CommRing A] [inst_1 : Algebra K A] [inst_2 : Algebra.FiniteType K A]
+        (G : CharTwo.AffineGroup K A) (h : G.SchemeCriterion),
+        (∃ r, Nonempty (G.SchemePairs r)) ∧
+          ∀ {r : ℕ} (f : G.SplitMap r) (hf : f.ClosedImmersion) (hm : f.Maximal) (U : G.SubgroupEquations)
+            (hu : U.SchemeBorel),
+            f.InSubgroup U →
+              ∃! V,
+                ∃ (hv : V.SchemeBorel) (e : f.Opposite U V),
+                  let H := CharTwo.AffineGroup.SplitMap.flag hf ⋯ hu hv ⋯;
+                  U.ideal ⊔ V.ideal = RingHom.ker f.pull.toRingHom ∧
+                    Nonempty H.Data ∧ ∀ (d : H.Data), d.InputTests ⋯ f ∧ CharTwo.Direct.BAt d ⋯) :
+    CharTwo.Direct.BOver K
+'CharTwo.Direct.BOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.Direct.BAt {K A : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A]
+  {G : CharTwo.AffineGroup K A} [IsAlgClosed K] {F : G.Flag} (d : F.Data) (h : G.Reductive) : Prop
+number of parameters: 12
+fields:
+  CharTwo.Direct.BAt.indices : d.IndexConventions h
+  CharTwo.Direct.BAt.induction : ∀ (a : F.P),
+      d.RationalInduction h a (CharTwo.AffineGroup.Hull.incl F.minus) (d.lowerCharacter h a)
+  CharTwo.Direct.BAt.ext_dimension : ringKrullDim G.FirstExt = ↑(d.N + d.r)
+  CharTwo.Direct.BAt.tate_dimension : ringKrullDim G.T = ↑(d.N + d.r)
+  CharTwo.Direct.BAt.ext_twist : d.InverseScalar G.extAction (G.extUntwist ⋯)
+  CharTwo.Direct.BAt.tate_twist : d.InverseScalar G.tateAction (G.tateUntwist ⋯)
+  CharTwo.Direct.BAt.ext_upper : d.UpperPresentation (G.extUntwist ⋯)
+  CharTwo.Direct.BAt.tate_upper : d.UpperPresentation (G.tateUntwist ⋯)
+  CharTwo.Direct.BAt.tate_height : ∃ e, d.HeightPresentation (G.tateUntwist ⋯) ⋯ e
+  CharTwo.Direct.BAt.ext_height_and_degree : ∃ e,
+      d.HeightPresentation (G.extUntwist ⋯) ⋯ e ∧
+        d.DegreePresentation (G.extUntwist ⋯) e fun q => CharTwo.Untwist.sub (G.FirstExtq q)
+  CharTwo.Direct.BAt.ext_good : ∃ J, J.Rational ⋯
+  CharTwo.Direct.BAt.tate_good : ∃ J, J.Rational ⋯
+  CharTwo.Direct.BAt.exponent : ∀ (i : ↥d.Λ),
+      ↑(d.charDegree i) = CharTwo.Lattice.pair (↑i) (∑ b ∈ d.cascade, d.coroot b)
+  CharTwo.Direct.BAt.finite_sections : ∀ (i : ↥d.Λ), Module.Finite K ↥(d.nabla ↑i)
+  CharTwo.Direct.BAt.finite_degree : ∀ (q : ℕ), Module.Finite K ↥(CharTwo.Untwist.sub (G.FirstExtq q))
+  CharTwo.Direct.BAt.series : CharTwo.Formal.sum (d.extChar h) id CharTwo.Formal.locallyFinite_id =
+      CharTwo.Formal.sum (d.nablaChar h) d.charDegree ⋯
+  CharTwo.Direct.BAt.canonical : ⋯.ModuleShift G.extInternal d.D ↑d.D
+constructor:
+  CharTwo.Direct.BAt.mk {K A : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A]
+    {G : CharTwo.AffineGroup K A} [IsAlgClosed K] {F : G.Flag} {d : F.Data} {h : G.Reductive}
+    (indices : d.IndexConventions h)
+    (induction : ∀ (a : F.P), d.RationalInduction h a (CharTwo.AffineGroup.Hull.incl F.minus) (d.lowerCharacter h a))
+    (ext_dimension : ringKrullDim G.FirstExt = ↑(d.N + d.r)) (tate_dimension : ringKrullDim G.T = ↑(d.N + d.r))
+    (ext_twist : d.InverseScalar G.extAction (G.extUntwist ⋯))
+    (tate_twist : d.InverseScalar G.tateAction (G.tateUntwist ⋯)) (ext_upper : d.UpperPresentation (G.extUntwist ⋯))
+    (tate_upper : d.UpperPresentation (G.tateUntwist ⋯)) (tate_height : ∃ e, d.HeightPresentation (G.tateUntwist ⋯) ⋯ e)
+    (ext_height_and_degree :
+      ∃ e,
+        d.HeightPresentation (G.extUntwist ⋯) ⋯ e ∧
+          d.DegreePresentation (G.extUntwist ⋯) e fun q => CharTwo.Untwist.sub (G.FirstExtq q))
+    (ext_good : ∃ J, J.Rational ⋯) (tate_good : ∃ J, J.Rational ⋯)
+    (exponent : ∀ (i : ↥d.Λ), ↑(d.charDegree i) = CharTwo.Lattice.pair (↑i) (∑ b ∈ d.cascade, d.coroot b))
+    (finite_sections : ∀ (i : ↥d.Λ), Module.Finite K ↥(d.nabla ↑i))
+    (finite_degree : ∀ (q : ℕ), Module.Finite K ↥(CharTwo.Untwist.sub (G.FirstExtq q)))
+    (series :
+      CharTwo.Formal.sum (d.extChar h) id CharTwo.Formal.locallyFinite_id =
+        CharTwo.Formal.sum (d.nablaChar h) d.charDegree ⋯)
+    (canonical : ⋯.ModuleShift G.extInternal d.D ↑d.D) : CharTwo.Direct.BAt d h
+'CharTwo.Direct.BAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.AffineGroup.Flag.Data.IndexConventions {K A : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A]
+  [Algebra K A] [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} {F : G.Flag} (d : F.Data) (h : G.Reductive) :
+  Prop
+number of parameters: 12
+fields:
+  CharTwo.AffineGroup.Flag.Data.IndexConventions.cascade : ∀ (S : Finset F.P),
+      d.ComponentCascade d.roots S ↔ S = d.cascade
+  CharTwo.AffineGroup.Flag.Data.IndexConventions.dominant : ∀ (i : F.P),
+      d.Dominant i ↔ ∀ b ∈ CharTwo.AffineGroup.Flag.Data.simpleRoots d.roots, 0 ≤ CharTwo.Lattice.pair i (d.coroot b)
+  CharTwo.AffineGroup.Flag.Data.IndexConventions.sections : ∀ (i : F.P) (f : G.Point K → K),
+      f ∈ d.nabla i ↔
+        G.Regular f ∧ ∀ (g : G.Point K) (b : ↥F.minus), f (g * (↑b)⁻¹) = ↑((d.oppositeCharacter h i) b) * f g
+constructor:
+  CharTwo.AffineGroup.Flag.Data.IndexConventions.mk {K A : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A]
+    [Algebra K A] [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} {F : G.Flag} {d : F.Data} {h : G.Reductive}
+    (cascade : ∀ (S : Finset F.P), d.ComponentCascade d.roots S ↔ S = d.cascade)
+    (dominant :
+      ∀ (i : F.P),
+        d.Dominant i ↔ ∀ b ∈ CharTwo.AffineGroup.Flag.Data.simpleRoots d.roots, 0 ≤ CharTwo.Lattice.pair i (d.coroot b))
+    (sections :
+      ∀ (i : F.P) (f : G.Point K → K),
+        f ∈ d.nabla i ↔
+          G.Regular f ∧ ∀ (g : G.Point K) (b : ↥F.minus), f (g * (↑b)⁻¹) = ↑((d.oppositeCharacter h i) b) * f g) :
+    d.IndexConventions h
+'CharTwo.AffineGroup.Flag.Data.IndexConventions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.Flag.Data.N : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] → [inst_2 : Algebra K A] → {G : CharTwo.AffineGroup K A} → {F : G.Flag} → F.Data → ℕ :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} {F} d => d.roots.card
+'CharTwo.AffineGroup.Flag.Data.N' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.Flag.Data.r : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] → [inst_2 : Algebra K A] → {G : CharTwo.AffineGroup K A} → {F : G.Flag} → F.Data → ℕ :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} {F} d => Module.finrank ℤ ↥d.Γ
+'CharTwo.AffineGroup.Flag.Data.r' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.Flag.Data.D : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] → [inst_2 : Algebra K A] → {G : CharTwo.AffineGroup K A} → {F : G.Flag} → F.Data → ℕ :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} {F} d => d.N + d.r
+'CharTwo.AffineGroup.Flag.Data.D' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.AffineGroup.Flag.Data.InverseScalar {K A B : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A]
+  [CommRing B] [Algebra K B] {G : CharTwo.AffineGroup K A} [IsAlgClosed K] {F : G.Flag} (d : F.Data)
+  (X : G.AlgebraAction B) (Z : G.AlgebraAction (CharTwo.Untwist K B)) : Prop
+number of parameters: 15
+fields:
+  CharTwo.AffineGroup.Flag.Data.InverseScalar.action : ∃! Y,
+      X.Over Y G.relativeFrobenius (AlgHom.id K B) ∧
+        (∀ (b : B),
+            (G.untwistTensor B) (Z.ρ ((CharTwo.Untwist.of K B) b)) =
+              (CharTwo.Untwist.of K (TensorProduct K B (CharTwo.Relative.Twist K A))) (Y.ρ b)) ∧
+          ∀ (S : Type) [inst : CommRing S] [inst_1 : Algebra K S] (p : B →ₐ[K] S) (g : G.frobeniusTwist.Point S),
+            Z.point (CharTwo.Untwist.forward p) ((G.untwistPoint S) g) = CharTwo.Untwist.forward (Y.point p g)
+  CharTwo.AffineGroup.Flag.Data.InverseScalar.even : ∀ (a : F.P), ∀ x ∈ d.schemeWeight X.rep a, x ≠ 0 → ∃ b, a = b + b
+  CharTwo.AffineGroup.Flag.Data.InverseScalar.half : ∀ (a : F.P),
+      d.schemeWeight Z.rep a = CharTwo.Untwist.sub (d.schemeWeight X.rep (a + a))
+  CharTwo.AffineGroup.Flag.Data.InverseScalar.height_change : ∀ (m : ℤ),
+      d.W Z.rep m = CharTwo.Untwist.sub (d.W X.rep (2 * m))
+  CharTwo.AffineGroup.Flag.Data.InverseScalar.height : ∀ (m : ℤ), IsGreatest (d.belowHeight Z.rep m) (d.W Z.rep m)
+constructor:
+  CharTwo.AffineGroup.Flag.Data.InverseScalar.mk {K A B : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A]
+    [CommRing B] [Algebra K B] {G : CharTwo.AffineGroup K A} [IsAlgClosed K] {F : G.Flag} {d : F.Data}
+    {X : G.AlgebraAction B} {Z : G.AlgebraAction (CharTwo.Untwist K B)}
+    (action :
+      ∃! Y,
+        X.Over Y G.relativeFrobenius (AlgHom.id K B) ∧
+          (∀ (b : B),
+              (G.untwistTensor B) (Z.ρ ((CharTwo.Untwist.of K B) b)) =
+                (CharTwo.Untwist.of K (TensorProduct K B (CharTwo.Relative.Twist K A))) (Y.ρ b)) ∧
+            ∀ (S : Type) [inst : CommRing S] [inst_1 : Algebra K S] (p : B →ₐ[K] S) (g : G.frobeniusTwist.Point S),
+              Z.point (CharTwo.Untwist.forward p) ((G.untwistPoint S) g) = CharTwo.Untwist.forward (Y.point p g))
+    (even : ∀ (a : F.P), ∀ x ∈ d.schemeWeight X.rep a, x ≠ 0 → ∃ b, a = b + b)
+    (half : ∀ (a : F.P), d.schemeWeight Z.rep a = CharTwo.Untwist.sub (d.schemeWeight X.rep (a + a)))
+    (height_change : ∀ (m : ℤ), d.W Z.rep m = CharTwo.Untwist.sub (d.W X.rep (2 * m)))
+    (height : ∀ (m : ℤ), IsGreatest (d.belowHeight Z.rep m) (d.W Z.rep m)) : d.InverseScalar X Z
+'CharTwo.AffineGroup.Flag.Data.InverseScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.Flag.Data.UpperPresentation : {K A B : Type} →
+  [inst : Field K] →
+    [IsAlgClosed K] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [inst_4 : CommRing B] →
+            [inst_5 : Algebra K B] → {G : CharTwo.AffineGroup K A} → {F : G.Flag} → F.Data → G.AlgebraAction B → Prop :=
+fun {K A B} [Field K] [IsAlgClosed K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B] {G} {F} d X =>
+  ∃ e,
+    CharTwo.AffineGroup.RationalIso e.upperAction e.monomialAction e.equiv ∧
+      e.upperAction.Equivariant (X.alongHom (CharTwo.AffineGroup.Hull.incl F.T.τ.range)) (d.upperInvariants X).val ∧
+        ∀ (i : ↥d.Λ) (c : K),
+          e.monomialAction.ρ (AddMonoidAlgebra.single i c) = AddMonoidAlgebra.single i c ⊗ₜ[K] F.T.characterCoord ↑i
+'CharTwo.AffineGroup.Flag.Data.UpperPresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.Flag.Data.Λ : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] → {G : CharTwo.AffineGroup K A} → {F : G.Flag} → F.Data → AddSubmonoid F.P :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} {F} d =>
+  { carrier := {a | a ∈ d.Γ ∧ d.Dominant a}, add_mem' := ⋯, zero_mem' := ⋯ }
+'CharTwo.AffineGroup.Flag.Data.Λ' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.AffineGroup.Flag.Data.HeightPresentation {K A B : Type} [Field K] [IsAlgClosed K] [CommRing A]
+  [Algebra K A] [CommRing B] [Algebra K B] {G : CharTwo.AffineGroup K A} {F : G.Flag} (d : F.Data)
+  (X : G.AlgebraAction B) (hd : G.separating) (e : d.HeightSum X ≃ₐ[K] d.SectionSum) : Prop
+number of parameters: 15
+fields:
+  CharTwo.AffineGroup.Flag.Data.HeightPresentation.height : ∀ (m : ℤ) (z : d.HeightSum X),
+      (∀ (i : ↥d.Λ), d.height ↑i ≠ m → (e z) i = 0) ↔ z ∈ (d.heightFiltration X).stepSummand m
+  CharTwo.AffineGroup.Flag.Data.HeightPresentation.negative : ∀ m < 0, d.W X.rep m = ⊥
+  CharTwo.AffineGroup.Flag.Data.HeightPresentation.vanishing : ∀ m < 0,
+      Subsingleton ((d.heightFiltration X).stepQuotient m)
+  CharTwo.AffineGroup.Flag.Data.HeightPresentation.zero : ∀ (x : B), x ∈ d.W X.rep 0 ↔ ∃ c, (algebraMap K B) c = x
+  CharTwo.AffineGroup.Flag.Data.HeightPresentation.zero_class : Function.Bijective
+      ⇑(LinearMap.toSpanSingleton K ((d.heightFiltration X).stepQuotient 0)
+          (((d.heightFiltration X).stepClass 0) ⟨1, ⋯⟩))
+  CharTwo.AffineGroup.Flag.Data.HeightPresentation.rational : ∃ Y Z,
+      (d.heightFiltration X).StepInduced X Y ∧
+        CharTwo.AffineGroup.Flag.Data.SectionAction hd Z ∧
+          CharTwo.AffineGroup.RationalIso Y Z e ∧
+            Y.rep.TestMap Z.rep e.toLinearMap ∧
+              Z.rep.TestMap Y.rep e.symm.toLinearMap ∧
+                CharTwo.AffineGroup.Representation.QuotientAction (d.heightFiltration X).stepQuotient Y.rep X.rep
+                    (d.heightFiltration X).space (d.heightFiltration X).stepClass ∧
+                  ∀ (i : ↥d.Λ),
+                    (CharTwo.AffineGroup.Induced.rep hd d.weights ↑i).TestMap Y.rep
+                      (e.symm.toLinearMap ∘ₗ d.sectionEntry i)
+constructor:
+  CharTwo.AffineGroup.Flag.Data.HeightPresentation.mk {K A B : Type} [Field K] [IsAlgClosed K] [CommRing A]
+    [Algebra K A] [CommRing B] [Algebra K B] {G : CharTwo.AffineGroup K A} {F : G.Flag} {d : F.Data}
+    {X : G.AlgebraAction B} {hd : G.separating} {e : d.HeightSum X ≃ₐ[K] d.SectionSum}
+    (height :
+      ∀ (m : ℤ) (z : d.HeightSum X),
+        (∀ (i : ↥d.Λ), d.height ↑i ≠ m → (e z) i = 0) ↔ z ∈ (d.heightFiltration X).stepSummand m)
+    (negative : ∀ m < 0, d.W X.rep m = ⊥) (vanishing : ∀ m < 0, Subsingleton ((d.heightFiltration X).stepQuotient m))
+    (zero : ∀ (x : B), x ∈ d.W X.rep 0 ↔ ∃ c, (algebraMap K B) c = x)
+    (zero_class :
+      Function.Bijective
+        ⇑(LinearMap.toSpanSingleton K ((d.heightFiltration X).stepQuotient 0)
+            (((d.heightFiltration X).stepClass 0) ⟨1, ⋯⟩)))
+    (rational :
+      ∃ Y Z,
+        (d.heightFiltration X).StepInduced X Y ∧
+          CharTwo.AffineGroup.Flag.Data.SectionAction hd Z ∧
+            CharTwo.AffineGroup.RationalIso Y Z e ∧
+              Y.rep.TestMap Z.rep e.toLinearMap ∧
+                Z.rep.TestMap Y.rep e.symm.toLinearMap ∧
+                  CharTwo.AffineGroup.Representation.QuotientAction (d.heightFiltration X).stepQuotient Y.rep X.rep
+                      (d.heightFiltration X).space (d.heightFiltration X).stepClass ∧
+                    ∀ (i : ↥d.Λ),
+                      (CharTwo.AffineGroup.Induced.rep hd d.weights ↑i).TestMap Y.rep
+                        (e.symm.toLinearMap ∘ₗ d.sectionEntry i)) :
+    d.HeightPresentation X hd e
+'CharTwo.AffineGroup.Flag.Data.HeightPresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[reducible] def CharTwo.AffineGroup.Flag.Data.HeightSum : {K A B : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        [inst_3 : CommRing B] →
+          [inst_4 : Algebra K B] →
+            {G : CharTwo.AffineGroup K A} → {F : G.Flag} → [Infinite K] → F.Data → G.AlgebraAction B → Type :=
+fun {K A B} [Field K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B] {G} {F} [Infinite K] d X =>
+  (d.heightFiltration X).StepSum
+'CharTwo.AffineGroup.Flag.Data.HeightSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[reducible] def CharTwo.AffineGroup.Flag.Data.SectionSum : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] → {G : CharTwo.AffineGroup K A} → {F : G.Flag} → [Infinite K] → F.Data → Type :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} {F} [Infinite K] d => d.cartanFamily.SectionSum
+'CharTwo.AffineGroup.Flag.Data.SectionSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.Flag.Data.RationalInduction : {K A B : Type} →
+  [inst : Field K] →
+    [IsAlgClosed K] →
+      [CharP K 2] →
+        [inst_3 : CommRing A] →
+          [inst_4 : Algebra K A] →
+            [Algebra.FiniteType K A] →
+              [inst_6 : CommRing B] →
+                [inst_7 : Algebra K B] →
+                  {G : CharTwo.AffineGroup K A} →
+                    {F : G.Flag} →
+                      {D : CharTwo.AffineGroup K B} →
+                        F.Data → G.Reductive → F.P → D.Hom G → D.NaturalCharacter → Prop :=
+fun {K A B} [Field K] [IsAlgClosed K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] [CommRing B]
+    [Algebra K B] {G} {F} {D} d red a j χ =>
+  (∃! q,
+      CharTwo.Bar.FiniteGroup.Comodule.Intertwines (d.costandard red a) (j.inductionRep χ) ↑q ∧
+        ∀ (x : ↥(d.nabla a)), ↑(q x) = (d.sectionCoordinate red a) x) ∧
+    ∀ {M : Type} [inst_8 : AddCommGroup M] [inst_9 : Module K M] (V : G.Representation M),
+      ∃! e,
+        (∀ (p : ↥(V.homSpace (d.costandard red a))) (x : M), ↑(e p) x = ↑(↑p x) 1) ∧
+          (∀ (l : ↥((V.pullAlong j).homSpace χ.line)) (x : M),
+              (d.sectionCoordinate red a) (↑(e.symm l) x) = G.σ ((V.coeff ↑l) x)) ∧
+            (∀ (l : ↥((V.pullAlong j).homSpace χ.line)) (x : M) (g : G.Point K),
+                ↑(↑(e.symm l) x) g = ↑l ((V.onPoints g⁻¹) x)) ∧
+              ∀ (l : ↥((V.pullAlong j).homSpace χ.line)) (x : M) (S : Type) [inst_10 : CommRing S]
+                [inst_11 : Algebra K S] (g : G.Point S),
+                g.eval ((d.sectionCoordinate red a) (↑(e.symm l) x)) =
+                  (CharTwo.AffineGroup.Representation.scalar S ↑l) (((V.onTest S) g⁻¹) (1 ⊗ₜ[K] x))
+'CharTwo.AffineGroup.Flag.Data.RationalInduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[reducible] def CharTwo.AffineGroup.Flag.Data.nabla : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        {G : CharTwo.AffineGroup K A} → {F : G.Flag} → F.Data → [Infinite K] → F.P → Submodule K (G.Point K → K) :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} {F} d [Infinite K] a => G.Induced d.weights a
+'CharTwo.AffineGroup.Flag.Data.nabla' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.AffineGroup.Flag.Data.GoodFiltration {K A B : Type} [Field K] [CommRing A] [Algebra K A] [CommRing B]
+  [Algebra K B] {G : CharTwo.AffineGroup K A} {F : G.Flag} (d : F.Data) (X : G.AlgebraAction B) [Infinite K] : Type
+number of parameters: 13
+fields:
+  CharTwo.AffineGroup.Flag.Data.GoodFiltration.stage : ℕ → Submodule K B
+  CharTwo.AffineGroup.Flag.Data.GoodFiltration.zero : self.stage 0 = ⊥
+  CharTwo.AffineGroup.Flag.Data.GoodFiltration.mono : Monotone self.stage
+  CharTwo.AffineGroup.Flag.Data.GoodFiltration.exhaustive : ∀ (x : B), ∃ n, x ∈ self.stage n
+  CharTwo.AffineGroup.Flag.Data.GoodFiltration.stable : ∀ (n : ℕ) (g : G.Point K),
+      ∀ x ∈ self.stage n, (X.act g) x ∈ self.stage n
+  CharTwo.AffineGroup.Flag.Data.GoodFiltration.factor : ∀ (n : ℕ),
+      self.stage n = self.stage (n + 1) ∨
+        ∃ a,
+          d.Dominant a ∧
+            ∃ p,
+              Function.Surjective ⇑p ∧
+                (∀ (x : ↥(self.stage (n + 1))), p x = 0 ↔ ↑x ∈ self.stage n) ∧
+                  ∀ (g : G.Point K) (x : ↥(self.stage (n + 1))),
+                    p ⟨(X.act g) ↑x, ⋯⟩ = ((CharTwo.AffineGroup.inducedAct d.weights a) g) (p x)
+constructor:
+  CharTwo.AffineGroup.Flag.Data.GoodFiltration.mk {K A B : Type} [Field K] [CommRing A] [Algebra K A] [CommRing B]
+    [Algebra K B] {G : CharTwo.AffineGroup K A} {F : G.Flag} {d : F.Data} {X : G.AlgebraAction B} [Infinite K]
+    (stage : ℕ → Submodule K B) (zero : stage 0 = ⊥) (mono : Monotone stage) (exhaustive : ∀ (x : B), ∃ n, x ∈ stage n)
+    (stable : ∀ (n : ℕ) (g : G.Point K), ∀ x ∈ stage n, (X.act g) x ∈ stage n)
+    (factor :
+      ∀ (n : ℕ),
+        stage n = stage (n + 1) ∨
+          ∃ a,
+            d.Dominant a ∧
+              ∃ p,
+                Function.Surjective ⇑p ∧
+                  (∀ (x : ↥(stage (n + 1))), p x = 0 ↔ ↑x ∈ stage n) ∧
+                    ∀ (g : G.Point K) (x : ↥(stage (n + 1))),
+                      p ⟨(X.act g) ↑x, ⋯⟩ = ((CharTwo.AffineGroup.inducedAct d.weights a) g) (p x)) :
+    d.GoodFiltration X
+'CharTwo.AffineGroup.Flag.Data.GoodFiltration' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.AffineGroup.Flag.Data.GoodFiltration.Rational {K A B : Type} [Field K] [Infinite K] [CommRing A]
+  [Algebra K A] [CommRing B] [Algebra K B] {G : CharTwo.AffineGroup K A} {F : G.Flag} {d : F.Data}
+  {X : G.AlgebraAction B} (J : d.GoodFiltration X) (hd : G.separating) : Prop
+number of parameters: 15
+fields:
+  CharTwo.AffineGroup.Flag.Data.GoodFiltration.Rational.ambient : ∀ (n : ℕ),
+      CharTwo.Bar.FiniteGroup.Comodule.Intertwines (J.rep hd n) X.rep (J.stage n).subtype
+  CharTwo.AffineGroup.Flag.Data.GoodFiltration.Rational.nested : ∀ {m n : ℕ} (h : m ≤ n),
+      CharTwo.Bar.FiniteGroup.Comodule.Intertwines (J.rep hd m) (J.rep hd n) (Submodule.inclusion ⋯)
+  CharTwo.AffineGroup.Flag.Data.GoodFiltration.Rational.factor : ∀ (n : ℕ),
+      J.stage n = J.stage (n + 1) ∨
+        ∃ a,
+          d.Dominant a ∧
+            ∃ p,
+              Function.Surjective ⇑p ∧
+                Function.Exact ⇑(J.step n) ⇑p ∧
+                  CharTwo.Bar.FiniteGroup.Comodule.Intertwines (J.rep hd (n + 1))
+                      (CharTwo.AffineGroup.Induced.rep hd d.weights a) p ∧
+                    (J.rep hd (n + 1)).TestMap (CharTwo.AffineGroup.Induced.rep hd d.weights a) p ∧
+                      ∀ (S : Type) [inst : CommRing S] [inst_1 : Algebra K S],
+                        Function.Injective ⇑(LinearMap.baseChange S (J.step n)) ∧
+                          Function.Exact ⇑(LinearMap.baseChange S (J.step n)) ⇑(LinearMap.baseChange S p) ∧
+                            Function.Surjective ⇑(LinearMap.baseChange S p)
+constructor:
+  CharTwo.AffineGroup.Flag.Data.GoodFiltration.Rational.mk {K A B : Type} [Field K] [Infinite K] [CommRing A]
+    [Algebra K A] [CommRing B] [Algebra K B] {G : CharTwo.AffineGroup K A} {F : G.Flag} {d : F.Data}
+    {X : G.AlgebraAction B} {J : d.GoodFiltration X} {hd : G.separating}
+    (ambient : ∀ (n : ℕ), CharTwo.Bar.FiniteGroup.Comodule.Intertwines (J.rep hd n) X.rep (J.stage n).subtype)
+    (nested :
+      ∀ {m n : ℕ} (h : m ≤ n),
+        CharTwo.Bar.FiniteGroup.Comodule.Intertwines (J.rep hd m) (J.rep hd n) (Submodule.inclusion ⋯))
+    (factor :
+      ∀ (n : ℕ),
+        J.stage n = J.stage (n + 1) ∨
+          ∃ a,
+            d.Dominant a ∧
+              ∃ p,
+                Function.Surjective ⇑p ∧
+                  Function.Exact ⇑(J.step n) ⇑p ∧
+                    CharTwo.Bar.FiniteGroup.Comodule.Intertwines (J.rep hd (n + 1))
+                        (CharTwo.AffineGroup.Induced.rep hd d.weights a) p ∧
+                      (J.rep hd (n + 1)).TestMap (CharTwo.AffineGroup.Induced.rep hd d.weights a) p ∧
+                        ∀ (S : Type) [inst : CommRing S] [inst_1 : Algebra K S],
+                          Function.Injective ⇑(LinearMap.baseChange S (J.step n)) ∧
+                            Function.Exact ⇑(LinearMap.baseChange S (J.step n)) ⇑(LinearMap.baseChange S p) ∧
+                              Function.Surjective ⇑(LinearMap.baseChange S p)) :
+    J.Rational hd
+'CharTwo.AffineGroup.Flag.Data.GoodFiltration.Rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Rep.StrictToEnd : {K A B : Type} →
+  [inst : Field K] →
+    [inst_1 : Infinite K] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [inst_4 : CommRing B] →
+            [inst_5 : Algebra K B] →
+              {G : CharTwo.AffineGroup K A} →
+                {F : G.Flag} → {d : F.Data} → {X : G.AlgebraAction B} → d.GoodFiltration X → Prop :=
+fun {K A B} [Field K] [Infinite K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B] {G} {F} {d} {X} J =>
+  ∀ (n : ℕ), J.stage n = ⊤ ∨ J.stage n < J.stage (n + 1)
+'PhaseTwo.Rep.StrictToEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure LeviCheck.RationalRestriction {K A C D : Type} [Field K] [CommRing A] [Algebra K A] [CommRing C] [Algebra K C]
+  [CommRing D] [Algebra K D] {L : CharTwo.AffineGroup K A} {F : L.Flag} [IsAlgClosed K] (d : F.Data)
+  (sep : L.separating) (X : L.AlgebraAction C) (Y : L.AlgebraAction D) (f : C →ₐ[K] D) : Prop
+number of parameters: 19
+fields:
+  LeviCheck.RationalRestriction.source : ∃ J, J.Rational sep ∧ LeviCheck.StrictStages ⊤ J.stage
+  LeviCheck.RationalRestriction.equivariant : X.rep.TestMap Y.rep f.toLinearMap
+  LeviCheck.RationalRestriction.onto : Function.Surjective ⇑f
+  LeviCheck.RationalRestriction.kernel : ∃ J,
+      LeviCheck.RationalSub J sep ∧
+        LeviCheck.StrictStages f.toLinearMap.ker J.stage ∧
+          ∀ (R : Type) [inst : CommRing R] [inst_1 : Algebra K R] (x : TensorProduct K R C),
+            (∃ n, x ∈ LeviCheck.SubStages.over J R n) ↔ x ∈ (LinearMap.baseChange R f.toLinearMap).ker
+constructor:
+  LeviCheck.RationalRestriction.mk {K A C D : Type} [Field K] [CommRing A] [Algebra K A] [CommRing C] [Algebra K C]
+    [CommRing D] [Algebra K D] {L : CharTwo.AffineGroup K A} {F : L.Flag} [IsAlgClosed K] {d : F.Data}
+    {sep : L.separating} {X : L.AlgebraAction C} {Y : L.AlgebraAction D} {f : C →ₐ[K] D}
+    (source : ∃ J, J.Rational sep ∧ LeviCheck.StrictStages ⊤ J.stage) (equivariant : X.rep.TestMap Y.rep f.toLinearMap)
+    (onto : Function.Surjective ⇑f)
+    (kernel :
+      ∃ J,
+        LeviCheck.RationalSub J sep ∧
+          LeviCheck.StrictStages f.toLinearMap.ker J.stage ∧
+            ∀ (R : Type) [inst : CommRing R] [inst_1 : Algebra K R] (x : TensorProduct K R C),
+              (∃ n, x ∈ LeviCheck.SubStages.over J R n) ↔ x ∈ (LinearMap.baseChange R f.toLinearMap).ker) :
+    LeviCheck.RationalRestriction d sep X Y f
+'LeviCheck.RationalRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure LeviCheck.RationalSub {K A M : Type} [Field K] [IsAlgClosed K] [CommRing A] [Algebra K A] [AddCommGroup M]
+  [Module K M] {L : CharTwo.AffineGroup K A} {F : L.Flag} {d : F.Data} {V : L.Representation M} {S : Submodule K M}
+  (J : CharTwo.ExtensionA204.OrbitAndOrdinary.GoodFiltrationSub d V S) (sep : L.separating) : Prop
+number of parameters: 16
+fields:
+  LeviCheck.RationalSub.ambient : ∀ (n : ℕ),
+      CharTwo.Bar.FiniteGroup.Comodule.Intertwines (LeviCheck.SubStages.rep J sep n) V (J.stage n).subtype
+  LeviCheck.RationalSub.nested : ∀ {m n : ℕ} (h : m ≤ n),
+      CharTwo.Bar.FiniteGroup.Comodule.Intertwines (LeviCheck.SubStages.rep J sep m) (LeviCheck.SubStages.rep J sep n)
+        (Submodule.inclusion ⋯)
+  LeviCheck.RationalSub.factor : ∀ (n : ℕ),
+      J.stage n = J.stage (n + 1) ∨
+        ∃ a,
+          d.Dominant a ∧
+            ∃ p,
+              Function.Surjective ⇑p ∧
+                Function.Exact ⇑(LeviCheck.SubStages.step J n) ⇑p ∧
+                  CharTwo.Bar.FiniteGroup.Comodule.Intertwines (LeviCheck.SubStages.rep J sep (n + 1))
+                      (CharTwo.AffineGroup.Induced.rep sep d.weights a) p ∧
+                    (LeviCheck.SubStages.rep J sep (n + 1)).TestMap (CharTwo.AffineGroup.Induced.rep sep d.weights a)
+                        p ∧
+                      ∀ (R : Type) [inst : CommRing R] [inst_1 : Algebra K R],
+                        Function.Injective ⇑(LinearMap.baseChange R (LeviCheck.SubStages.step J n)) ∧
+                          Function.Exact ⇑(LinearMap.baseChange R (LeviCheck.SubStages.step J n))
+                              ⇑(LinearMap.baseChange R p) ∧
+                            Function.Surjective ⇑(LinearMap.baseChange R p)
+  LeviCheck.RationalSub.stable : ∀ (R : Type) [inst : CommRing R] [inst_1 : Algebra K R] (n : ℕ) (g : L.Point R),
+      ∀ x ∈ LeviCheck.SubStages.over J R n, ((V.onTest R) g) x ∈ LeviCheck.SubStages.over J R n
+  LeviCheck.RationalSub.exhaustive : ∀ (R : Type) [inst : CommRing R] [inst_1 : Algebra K R] (x : TensorProduct K R M),
+      (∃ n, x ∈ LeviCheck.SubStages.over J R n) ↔ x ∈ (LinearMap.baseChange R S.subtype).range
+constructor:
+  LeviCheck.RationalSub.mk {K A M : Type} [Field K] [IsAlgClosed K] [CommRing A] [Algebra K A] [AddCommGroup M]
+    [Module K M] {L : CharTwo.AffineGroup K A} {F : L.Flag} {d : F.Data} {V : L.Representation M} {S : Submodule K M}
+    {J : CharTwo.ExtensionA204.OrbitAndOrdinary.GoodFiltrationSub d V S} {sep : L.separating}
+    (ambient :
+      ∀ (n : ℕ), CharTwo.Bar.FiniteGroup.Comodule.Intertwines (LeviCheck.SubStages.rep J sep n) V (J.stage n).subtype)
+    (nested :
+      ∀ {m n : ℕ} (h : m ≤ n),
+        CharTwo.Bar.FiniteGroup.Comodule.Intertwines (LeviCheck.SubStages.rep J sep m) (LeviCheck.SubStages.rep J sep n)
+          (Submodule.inclusion ⋯))
+    (factor :
+      ∀ (n : ℕ),
+        J.stage n = J.stage (n + 1) ∨
+          ∃ a,
+            d.Dominant a ∧
+              ∃ p,
+                Function.Surjective ⇑p ∧
+                  Function.Exact ⇑(LeviCheck.SubStages.step J n) ⇑p ∧
+                    CharTwo.Bar.FiniteGroup.Comodule.Intertwines (LeviCheck.SubStages.rep J sep (n + 1))
+                        (CharTwo.AffineGroup.Induced.rep sep d.weights a) p ∧
+                      (LeviCheck.SubStages.rep J sep (n + 1)).TestMap (CharTwo.AffineGroup.Induced.rep sep d.weights a)
+                          p ∧
+                        ∀ (R : Type) [inst : CommRing R] [inst_1 : Algebra K R],
+                          Function.Injective ⇑(LinearMap.baseChange R (LeviCheck.SubStages.step J n)) ∧
+                            Function.Exact ⇑(LinearMap.baseChange R (LeviCheck.SubStages.step J n))
+                                ⇑(LinearMap.baseChange R p) ∧
+                              Function.Surjective ⇑(LinearMap.baseChange R p))
+    (stable :
+      ∀ (R : Type) [inst : CommRing R] [inst_1 : Algebra K R] (n : ℕ) (g : L.Point R),
+        ∀ x ∈ LeviCheck.SubStages.over J R n, ((V.onTest R) g) x ∈ LeviCheck.SubStages.over J R n)
+    (exhaustive :
+      ∀ (R : Type) [inst : CommRing R] [inst_1 : Algebra K R] (x : TensorProduct K R M),
+        (∃ n, x ∈ LeviCheck.SubStages.over J R n) ↔ x ∈ (LinearMap.baseChange R S.subtype).range) :
+    LeviCheck.RationalSub J sep
+'LeviCheck.RationalSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LeviCheck.StrictStages : {K M : Type} →
+  [inst : Field K] → [inst_1 : AddCommGroup M] → [inst_2 : Module K M] → Submodule K M → (ℕ → Submodule K M) → Prop :=
+fun {K M} [Field K] [AddCommGroup M] [Module K M] S f => ∀ (n : ℕ), Module.Finite K ↥(f n) ∧ (f n = S ∨ f n < f (n + 1))
+'LeviCheck.StrictStages' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure CharTwo.AffineGroup.Flag.Data.DegreePresentation {K A B : Type} [Field K] [IsAlgClosed K] [CommRing A]
+  [Algebra K A] [CommRing B] [Algebra K B] {G : CharTwo.AffineGroup K A} {F : G.Flag} (d : F.Data)
+  (X : G.AlgebraAction B) (e : d.HeightSum X ≃ₐ[K] d.SectionSum) (P : ℕ → Submodule K B) : Prop
+number of parameters: 15
+fields:
+  CharTwo.AffineGroup.Flag.Data.DegreePresentation.coefficients : ∀ (q : ℕ) (z : d.HeightSum X),
+      (∀ (i : ↥d.Λ), d.degree ↑i ≠ ↑q → (e z) i = 0) ↔ z ∈ (d.heightFiltration X).stepPart (P q)
+  CharTwo.AffineGroup.Flag.Data.DegreePresentation.sections : ∀ (q : ℕ) (i : ↥d.Λ) (x : ↥(d.nabla ↑i)),
+      x ≠ 0 → (e.symm ((d.sectionEntry i) x) ∈ (d.heightFiltration X).stepPart (P q) ↔ d.degree ↑i = ↑q)
+constructor:
+  CharTwo.AffineGroup.Flag.Data.DegreePresentation.mk {K A B : Type} [Field K] [IsAlgClosed K] [CommRing A]
+    [Algebra K A] [CommRing B] [Algebra K B] {G : CharTwo.AffineGroup K A} {F : G.Flag} {d : F.Data}
+    {X : G.AlgebraAction B} {e : d.HeightSum X ≃ₐ[K] d.SectionSum} {P : ℕ → Submodule K B}
+    (coefficients :
+      ∀ (q : ℕ) (z : d.HeightSum X),
+        (∀ (i : ↥d.Λ), d.degree ↑i ≠ ↑q → (e z) i = 0) ↔ z ∈ (d.heightFiltration X).stepPart (P q))
+    (sections :
+      ∀ (q : ℕ) (i : ↥d.Λ) (x : ↥(d.nabla ↑i)),
+        x ≠ 0 → (e.symm ((d.sectionEntry i) x) ∈ (d.heightFiltration X).stepPart (P q) ↔ d.degree ↑i = ↑q)) :
+    d.DegreePresentation X e P
+'CharTwo.AffineGroup.Flag.Data.DegreePresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.Flag.Data.charDegree : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] → {G : CharTwo.AffineGroup K A} → {F : G.Flag} → (d : F.Data) → ↥d.Λ → ℕ :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} {F} d i => (d.degree ↑i).toNat
+'CharTwo.AffineGroup.Flag.Data.charDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.Formal.sum : {R I : Type} →
+  [CommSemiring R] → (I → R) → (d : I → ℕ) → CharTwo.Formal.LocallyFinite d → CharTwo.Formal.Series R :=
+fun {R I} [CommSemiring R] a d x n =>
+  ∑ᶠ (i : I), (MvPowerSeries.coeff n) (MvPowerSeries.C (a i) * MvPowerSeries.X () ^ d i)
+'CharTwo.Formal.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.Flag.Data.extChar : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        {G : CharTwo.AffineGroup K A} →
+          {F : G.Flag} →
+            F.Data →
+              [CharP K 2] → [IsAlgClosed K] → [Algebra.FiniteType K A] → G.Reductive → ℕ → AddMonoidAlgebra ℤ F.P :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} {F} d [CharP K 2] [IsAlgClosed K] [Algebra.FiniteType K A] h q =>
+  d.integralChar (G.extUntwist ⋯).rep (CharTwo.Untwist.sub (G.FirstExtq q)) ⋯
+'CharTwo.AffineGroup.Flag.Data.extChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.Flag.Data.nablaChar : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        {G : CharTwo.AffineGroup K A} →
+          {F : G.Flag} →
+            (d : F.Data) →
+              [CharP K 2] → [IsAlgClosed K] → [Algebra.FiniteType K A] → G.Reductive → ↥d.Λ → AddMonoidAlgebra ℤ F.P :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} {F} d [CharP K 2] [IsAlgClosed K] [Algebra.FiniteType K A] h i =>
+  d.integralCharOf (CharTwo.AffineGroup.Induced.rep ⋯ d.weights ↑i) ⋯
+'CharTwo.AffineGroup.Flag.Data.nablaChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.Canonical.Graded.ModuleShift : {K R A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing R] →
+      [inst_2 : Algebra K R] →
+        [inst_3 : CommRing A] →
+          [inst_4 : Algebra K A] →
+            {G : CharTwo.AffineGroup K A} →
+              {X : G.AlgebraAction R} →
+                {U : CharTwo.IndexedAlgebra K R ℤ} →
+                  CharTwo.Canonical.Graded U X → CharTwo.Canonical.Internal U → ℕ → ℤ → Prop :=
+fun {K R A} [Field K] [CommRing R] [Algebra K R] [CommRing A] [Algebra K A] {G} {X} {U} h L D p =>
+  ∃ w M,
+    ∃ (x : IsScalarTower K R ↥(CharTwo.Canonical.sections U D)),
+      ∃ e Y,
+        CharTwo.Canonical.Generates w ∧
+          CharTwo.Canonical.SectionMultiplication M ∧
+            (∀ (x : R) (i : ℤ), ↑(e x) (i + p) = CharTwo.Canonical.omegaMul ((L.projection i) x) w) ∧
+              ↑(e 1) p = w ∧
+                (∀ (j : ℤ), j ≠ p → ↑(e 1) j = 0) ∧
+                  (∀ (g : G.Point K) (z : ↥(CharTwo.Canonical.sections U D)) (j : ℤ),
+                      ↑((Y.onPoints g) z) j = ((h.omegaAction D j) g) (↑z j)) ∧
+                    Y.coact (e 1) = e 1 ⊗ₜ[K] 1 ∧
+                      X.rep.TestMap Y ↑(LinearEquiv.restrictScalars K e) ∧
+                        Y.TestMap X.rep ↑(LinearEquiv.restrictScalars K e).symm
+'CharTwo.Canonical.Graded.ModuleShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Rev59.Release.CanonicalPackage : {K A : Type} →
+  [inst : Field K] →
+    [CharP K 2] →
+      [inst_2 : CommRing A] → [inst_3 : Algebra K A] → [Algebra.FiniteType K A] → CharTwo.AffineGroup K A → ℕ → Prop :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] G D =>
+  ∃ w M,
+    ∃ (x : IsScalarTower K G.FirstExt ↥(CharTwo.Canonical.sections G.extGrading D)),
+      ∃ e Y,
+        CharTwo.Canonical.Generates w ∧
+          CharTwo.Canonical.SectionMultiplication M ∧
+            (∀ (x : G.FirstExt) (i : ℤ),
+                ↑(e x) (i + ↑D) = CharTwo.Canonical.omegaMul ((G.extInternal.projection i) x) w) ∧
+              ↑(e 1) ↑D = w ∧
+                (∀ (j : ℤ), j ≠ ↑D → ↑(e 1) j = 0) ∧
+                  (∀ (g : G.Point K) (z : ↥(CharTwo.Canonical.sections G.extGrading D)) (j : ℤ),
+                      ↑((Y.onPoints g) z) j = ((⋯.omegaAction D j) g) (↑z j)) ∧
+                    Y.coact (e 1) = e 1 ⊗ₜ[K] 1 ∧
+                      G.extAction.rep.TestMap Y ↑(LinearEquiv.restrictScalars K e) ∧
+                        Y.TestMap G.extAction.rep ↑(LinearEquiv.restrictScalars K e).symm
+'Rev59.Release.CanonicalPackage' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.ABCanonical.Classification {K A R : Type} [Field K] [CommRing A] [Algebra K A] [CommRing R]
+  [Algebra K R] {U : CharTwo.IndexedAlgebra K R ℤ} {G : CharTwo.AffineGroup K A} {X : G.AlgebraAction R}
+  (hx : CharTwo.Canonical.Graded U X) (D : ℕ) (p : ℤ) : Prop
+number of parameters: 14
+fields:
+  PhaseTwo.ABCanonical.Classification.line : ∃ w,
+      CharTwo.Canonical.Generates w ∧ ∀ (z : CharTwo.Canonical.Omega U D p), ∃! c, z = c • w
+  PhaseTwo.ABCanonical.Classification.generators : ∀ (j : ℤ) (z : CharTwo.Canonical.Omega U D j),
+      CharTwo.Canonical.Generates z ↔ j = p ∧ z ≠ 0
+  PhaseTwo.ABCanonical.Classification.below : ∀ j < p, ∀ (z : CharTwo.Canonical.Omega U D j), z = 0
+  PhaseTwo.ABCanonical.Classification.total : ∃! Y,
+      ∀ (g : G.Point K) (z : ↥(CharTwo.Canonical.sections U D)) (j : ℤ),
+        ↑((Y.onPoints g) z) j = ((hx.omegaAction D j) g) (↑z j)
+  PhaseTwo.ABCanonical.Classification.scheme : ∃! Y,
+      (∀ (g : G.Point K) (x : CharTwo.Canonical.Omega U D p), (Y.onPoints g) x = ((hx.omegaAction D p) g) x) ∧
+        (∀ (x : CharTwo.Canonical.Omega U D p), Y.coact x = x ⊗ₜ[K] 1) ∧
+          ∀ (S : Type) [inst : CommRing S] [inst_1 : Algebra K S] (g : G.Point S)
+            (x : TensorProduct K S (CharTwo.Canonical.Omega U D p)), ((Y.onTest S) g) x = x
+constructor:
+  PhaseTwo.ABCanonical.Classification.mk {K A R : Type} [Field K] [CommRing A] [Algebra K A] [CommRing R] [Algebra K R]
+    {U : CharTwo.IndexedAlgebra K R ℤ} {G : CharTwo.AffineGroup K A} {X : G.AlgebraAction R}
+    {hx : CharTwo.Canonical.Graded U X} {D : ℕ} {p : ℤ}
+    (line : ∃ w, CharTwo.Canonical.Generates w ∧ ∀ (z : CharTwo.Canonical.Omega U D p), ∃! c, z = c • w)
+    (generators : ∀ (j : ℤ) (z : CharTwo.Canonical.Omega U D j), CharTwo.Canonical.Generates z ↔ j = p ∧ z ≠ 0)
+    (below : ∀ j < p, ∀ (z : CharTwo.Canonical.Omega U D j), z = 0)
+    (total :
+      ∃! Y,
+        ∀ (g : G.Point K) (z : ↥(CharTwo.Canonical.sections U D)) (j : ℤ),
+          ↑((Y.onPoints g) z) j = ((hx.omegaAction D j) g) (↑z j))
+    (scheme :
+      ∃! Y,
+        (∀ (g : G.Point K) (x : CharTwo.Canonical.Omega U D p), (Y.onPoints g) x = ((hx.omegaAction D p) g) x) ∧
+          (∀ (x : CharTwo.Canonical.Omega U D p), Y.coact x = x ⊗ₜ[K] 1) ∧
+            ∀ (S : Type) [inst : CommRing S] [inst_1 : Algebra K S] (g : G.Point S)
+              (x : TensorProduct K S (CharTwo.Canonical.Omega U D p)), ((Y.onTest S) g) x = x) :
+    PhaseTwo.ABCanonical.Classification hx D p
+'PhaseTwo.ABCanonical.Classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Manuscript.Closures.{u} {K A : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A]
+  [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} (red : G.Reductive) {F : G.Flag} (d : F.Data) : Prop
+number of parameters: 12
+fields:
+  PhaseTwo.Manuscript.Closures.orbits : PhaseTwo.OrbitClosures red d
+  PhaseTwo.Manuscript.Closures.restriction : ∀ (x : CharTwo.AstraSprint.Lines.Null G), PhaseTwo.Manuscript.Descent red x
+  PhaseTwo.Manuscript.Closures.products : ∀ (x x₀ : CharTwo.AstraSprint.Lines.Null G)
+      (c : PhaseTwo.Orbit.GroupCoord red x →ₐ[K] K) (Lx : CharTwo.AstraSprint.Orbit.Coord ⋯ →ₐ[K] K),
+      c.comp (PhaseTwo.Span.groupRestrict red x) = (↑(CharTwo.Extension.Integration.expPoint red x₀)).eval →
+        Lx.comp (PhaseTwo.Span.lieRestrict x) = G.model.atVector ↑x₀ →
+          ↑(CharTwo.Extension.Integration.expPoint red x₀) ≠ 1 → PhaseTwo.EtaleNeighborhood.SchemeProducts d x₀ c Lx
+  PhaseTwo.Manuscript.Closures.characters : ∀ (x : CharTwo.AstraSprint.Lines.Null G),
+      ∃! J,
+        CharTwo.Extension.FaceData.OppositionStable d J ∧
+          PhaseTwo.Orbit.FaceConclusion red d J (PhaseTwo.Orbit.lieAct red x) (PhaseTwo.Orbit.lieU red x) ∧
+            PhaseTwo.Orbit.FaceConclusion red d J (PhaseTwo.Orbit.groupAction red x) (PhaseTwo.Orbit.groupU red x) ∧
+              PhaseTwo.Rep.SchemeFaceCharacter red d x J
+constructor:
+  PhaseTwo.Manuscript.Closures.mk.{u} {K A : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A]
+    [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} {red : G.Reductive} {F : G.Flag} {d : F.Data}
+    (orbits : PhaseTwo.OrbitClosures red d)
+    (restriction : ∀ (x : CharTwo.AstraSprint.Lines.Null G), PhaseTwo.Manuscript.Descent red x)
+    (products :
+      ∀ (x x₀ : CharTwo.AstraSprint.Lines.Null G) (c : PhaseTwo.Orbit.GroupCoord red x →ₐ[K] K)
+        (Lx : CharTwo.AstraSprint.Orbit.Coord ⋯ →ₐ[K] K),
+        c.comp (PhaseTwo.Span.groupRestrict red x) = (↑(CharTwo.Extension.Integration.expPoint red x₀)).eval →
+          Lx.comp (PhaseTwo.Span.lieRestrict x) = G.model.atVector ↑x₀ →
+            ↑(CharTwo.Extension.Integration.expPoint red x₀) ≠ 1 → PhaseTwo.EtaleNeighborhood.SchemeProducts d x₀ c Lx)
+    (characters :
+      ∀ (x : CharTwo.AstraSprint.Lines.Null G),
+        ∃! J,
+          CharTwo.Extension.FaceData.OppositionStable d J ∧
+            PhaseTwo.Orbit.FaceConclusion red d J (PhaseTwo.Orbit.lieAct red x) (PhaseTwo.Orbit.lieU red x) ∧
+              PhaseTwo.Orbit.FaceConclusion red d J (PhaseTwo.Orbit.groupAction red x) (PhaseTwo.Orbit.groupU red x) ∧
+                PhaseTwo.Rep.SchemeFaceCharacter red d x J) :
+    PhaseTwo.Manuscript.Closures red d
+'PhaseTwo.Manuscript.Closures' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.OrbitClosures.{u} {K A : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A]
+  [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} {F : G.Flag} (red : G.Reductive) (d : F.Data) : Prop
+number of parameters: 12
+fields:
+  PhaseTwo.OrbitClosures.order_cone : ∀ (I : ↑(PhaseTwo.Orbit.groupClosures red)),
+      (RingHom.ker (PhaseTwo.Orbit.initialMap G ↑I).toRingHom).radical =
+        Ideal.comap G.polyD.restrict.toRingHom ↑((PhaseTwo.Orbit.order red) I)
+  PhaseTwo.OrbitClosures.simultaneous : ∃ S T,
+      PhaseTwo.RestrictionSplitting (G.coneAction ⋯) S ∧
+        PhaseTwo.RestrictionSplitting (G.involutionAction ⋯) T ∧
+          ∀ (x : G.FirstExt),
+            T ((PhaseTwo.groupEvalLie red) ((PhaseTwo.splitting red) x)) =
+              (PhaseTwo.groupEvalLie red)
+                ((PhaseTwo.splitting red) ((PhaseTwo.coneEvalLie red).symm (S ((PhaseTwo.coneEvalLie red) x))))
+  PhaseTwo.OrbitClosures.paired : ∀ (x : CharTwo.AstraSprint.Lines.Null G), PhaseTwo.Orbit.PairedAlgebras red d x
+  PhaseTwo.OrbitClosures.span : ∀ (x : CharTwo.AstraSprint.Lines.Null G), PhaseTwo.Span.Vertex red x
+  PhaseTwo.OrbitClosures.incidence : ∀ (x x₀ : CharTwo.AstraSprint.Lines.Null G),
+      PhaseTwo.Interval.On red x ↑(CharTwo.Extension.Integration.expPoint red x₀) ↔ ↑x₀ ∈ PhaseTwo.Span.closure x
+  PhaseTwo.OrbitClosures.invariants : ∀ (x : CharTwo.AstraSprint.Lines.Null G),
+      PhaseTwo.Orbit.groupRing red x = (PhaseTwo.Orbit.groupAction red x).lieInvariants ∧
+        PhaseTwo.Orbit.lieRing red x = (PhaseTwo.Orbit.lieAct red x).lieInvariants ∧
+          Function.Bijective PhaseTwo.Spectrum.groupMark ∧ Function.Bijective (PhaseTwo.Spectrum.lieMark red)
+  PhaseTwo.OrbitClosures.marks : ∀ (x : CharTwo.AstraSprint.Lines.Null G)
+      (e : ↥(PhaseTwo.Orbit.lieRing red x) ≃ₐ[K] ↥(PhaseTwo.Orbit.groupRing red x)),
+      PhaseTwo.Orbit.RestrictedSplitting red x e →
+        ∀ (c : PhaseTwo.Orbit.GroupCoord red x →ₐ[K] K) (Lx : CharTwo.AstraSprint.Orbit.Coord ⋯ →ₐ[K] K),
+          (PhaseTwo.Spectrum.pairOf e) c = Lx ↔
+            ∃ x₀,
+              c.comp (PhaseTwo.Span.groupRestrict red x) = (↑(CharTwo.Extension.Integration.expPoint red x₀)).eval ∧
+                Lx.comp (PhaseTwo.Span.lieRestrict x) = G.model.atVector ↑x₀
+  PhaseTwo.OrbitClosures.local_results : ∀ (x x₀ : CharTwo.AstraSprint.Lines.Null G)
+      (c : PhaseTwo.Orbit.GroupCoord red x →ₐ[K] K) (Lx : CharTwo.AstraSprint.Orbit.Coord ⋯ →ₐ[K] K),
+      c.comp (PhaseTwo.Span.groupRestrict red x) = (↑(CharTwo.Extension.Integration.expPoint red x₀)).eval →
+        Lx.comp (PhaseTwo.Span.lieRestrict x) = G.model.atVector ↑x₀ →
+          PhaseTwo.Multiplicity.EqualAt c Lx ∧
+            (↑(CharTwo.Extension.Integration.expPoint red x₀) ≠ 1 → PhaseTwo.Spectrum.Products d x₀ c Lx)
+constructor:
+  PhaseTwo.OrbitClosures.mk.{u} {K A : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A]
+    [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} {F : G.Flag} {red : G.Reductive} {d : F.Data}
+    (order_cone :
+      ∀ (I : ↑(PhaseTwo.Orbit.groupClosures red)),
+        (RingHom.ker (PhaseTwo.Orbit.initialMap G ↑I).toRingHom).radical =
+          Ideal.comap G.polyD.restrict.toRingHom ↑((PhaseTwo.Orbit.order red) I))
+    (simultaneous :
+      ∃ S T,
+        PhaseTwo.RestrictionSplitting (G.coneAction ⋯) S ∧
+          PhaseTwo.RestrictionSplitting (G.involutionAction ⋯) T ∧
+            ∀ (x : G.FirstExt),
+              T ((PhaseTwo.groupEvalLie red) ((PhaseTwo.splitting red) x)) =
+                (PhaseTwo.groupEvalLie red)
+                  ((PhaseTwo.splitting red) ((PhaseTwo.coneEvalLie red).symm (S ((PhaseTwo.coneEvalLie red) x)))))
+    (paired : ∀ (x : CharTwo.AstraSprint.Lines.Null G), PhaseTwo.Orbit.PairedAlgebras red d x)
+    (span : ∀ (x : CharTwo.AstraSprint.Lines.Null G), PhaseTwo.Span.Vertex red x)
+    (incidence :
+      ∀ (x x₀ : CharTwo.AstraSprint.Lines.Null G),
+        PhaseTwo.Interval.On red x ↑(CharTwo.Extension.Integration.expPoint red x₀) ↔ ↑x₀ ∈ PhaseTwo.Span.closure x)
+    (invariants :
+      ∀ (x : CharTwo.AstraSprint.Lines.Null G),
+        PhaseTwo.Orbit.groupRing red x = (PhaseTwo.Orbit.groupAction red x).lieInvariants ∧
+          PhaseTwo.Orbit.lieRing red x = (PhaseTwo.Orbit.lieAct red x).lieInvariants ∧
+            Function.Bijective PhaseTwo.Spectrum.groupMark ∧ Function.Bijective (PhaseTwo.Spectrum.lieMark red))
+    (marks :
+      ∀ (x : CharTwo.AstraSprint.Lines.Null G)
+        (e : ↥(PhaseTwo.Orbit.lieRing red x) ≃ₐ[K] ↥(PhaseTwo.Orbit.groupRing red x)),
+        PhaseTwo.Orbit.RestrictedSplitting red x e →
+          ∀ (c : PhaseTwo.Orbit.GroupCoord red x →ₐ[K] K) (Lx : CharTwo.AstraSprint.Orbit.Coord ⋯ →ₐ[K] K),
+            (PhaseTwo.Spectrum.pairOf e) c = Lx ↔
+              ∃ x₀,
+                c.comp (PhaseTwo.Span.groupRestrict red x) = (↑(CharTwo.Extension.Integration.expPoint red x₀)).eval ∧
+                  Lx.comp (PhaseTwo.Span.lieRestrict x) = G.model.atVector ↑x₀)
+    (local_results :
+      ∀ (x x₀ : CharTwo.AstraSprint.Lines.Null G) (c : PhaseTwo.Orbit.GroupCoord red x →ₐ[K] K)
+        (Lx : CharTwo.AstraSprint.Orbit.Coord ⋯ →ₐ[K] K),
+        c.comp (PhaseTwo.Span.groupRestrict red x) = (↑(CharTwo.Extension.Integration.expPoint red x₀)).eval →
+          Lx.comp (PhaseTwo.Span.lieRestrict x) = G.model.atVector ↑x₀ →
+            PhaseTwo.Multiplicity.EqualAt c Lx ∧
+              (↑(CharTwo.Extension.Integration.expPoint red x₀) ≠ 1 → PhaseTwo.Spectrum.Products d x₀ c Lx)) :
+    PhaseTwo.OrbitClosures red d
+'PhaseTwo.OrbitClosures' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Orbit.groupClosures : {K A : Type} →
+  [inst : Field K] →
+    [CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [Algebra.FiniteType K A] → {G : CharTwo.AffineGroup K A} → G.Reductive → Set (Ideal G.Involutions) :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red =>
+  Set.range fun y => PhaseTwo.Orbit.ideal (G.involutionAction ⋯) (CharTwo.AffineGroup.involutionEval ↑y ⋯)
+'PhaseTwo.Orbit.groupClosures' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Orbit.order : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [IsAlgClosed K] →
+        [inst_3 : CommRing A] →
+          [inst_4 : Algebra K A] →
+            [inst_5 : Algebra.FiniteType K A] →
+              {G : CharTwo.AffineGroup K A} →
+                (red : G.Reductive) → ↑(PhaseTwo.Orbit.groupClosures red) ≃o ↑(Set.range PhaseTwo.Orbit.coneIdeal) :=
+fun {K A} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red =>
+  let f := fun I => ⟨CharTwo.Extension.TangentAndRees.psiIdeal red (PhaseTwo.splitting red) ↑I, ⋯⟩;
+  have rel := ⋯;
+  OrderIso.ofSurjective (OrderEmbedding.ofMapLEIff f rel) ⋯
+'PhaseTwo.Orbit.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Orbit.initialMap : {K A : Type} →
+  [inst : Field K] →
+    [CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [Algebra.FiniteType K A] →
+            (G : CharTwo.AffineGroup K A) →
+              (I : Ideal G.Involutions) →
+                G.Q →ₐ[K] CharTwo.Symbol.Gr (CharTwo.Symbol.adic (CharTwo.Extension.TangentAndRees.nZ I)) :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] G I =>
+  (PhaseTwo.Orbit.gradedQuot (Ideal.Quotient.mkₐ K I) (CharTwo.Highest.involutionMaximal G)).comp
+    (CharTwo.Highest.tangentConeMap G)
+'PhaseTwo.Orbit.initialMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Orbit.PairedAlgebras.{u} {K A : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A]
+  [Algebra K A] [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} {F : G.Flag} (red : G.Reductive) (d : F.Data)
+  (x : CharTwo.AstraSprint.Lines.Null G) : Prop
+number of parameters: 13
+fields:
+  PhaseTwo.Orbit.PairedAlgebras.stabilizers : ((G.involutionAction ⋯).schemeStabilizer
+            (PhaseTwo.Orbit.atE red x)).ideal.radical =
+      ((G.coneAction ⋯).schemeStabilizer (CharTwo.AffineGroup.coneEval ↑x ⋯)).ideal.radical
+  PhaseTwo.Orbit.PairedAlgebras.connected : G.Connected
+      ↑((G.coneAction ⋯).stabilizer (CharTwo.AffineGroup.coneEval ↑x ⋯))
+  PhaseTwo.Orbit.PairedAlgebras.ranks : Module.finrank K
+        ↥((G.involutionAction ⋯).orbitDifferential (PhaseTwo.Orbit.atE red x)).range =
+      Module.finrank K ↥((G.coneAction ⋯).orbitDifferential (CharTwo.AffineGroup.coneEval ↑x ⋯)).range
+  PhaseTwo.Orbit.PairedAlgebras.cone : ∀ (p : G.Q),
+      (PhaseTwo.Orbit.tangentMap red x) ((PhaseTwo.Orbit.initialMap G (PhaseTwo.Orbit.groupIdeal red x)) p) =
+        (CharTwo.AstraSprint.Orbit.quotient ⋯) (G.polyD.restrict p)
+  PhaseTwo.Orbit.PairedAlgebras.reduction : ∀ (z : PhaseTwo.Orbit.tangent red x),
+      (PhaseTwo.Orbit.tangentMap red x) z = 0 ↔ z ^ 2 = 0
+  PhaseTwo.Orbit.PairedAlgebras.lie_res : Subalgebra.map (CharTwo.AstraSprint.Orbit.quotient ⋯)
+        (G.coneAction ⋯).lieInvariants =
+      (PhaseTwo.Orbit.lieAct red x).lieInvariants
+  PhaseTwo.Orbit.PairedAlgebras.group_res : Subalgebra.map (PhaseTwo.Orbit.groupRes red x)
+        (G.involutionAction ⋯).lieInvariants =
+      (PhaseTwo.Orbit.groupAction red x).lieInvariants
+  PhaseTwo.Orbit.PairedAlgebras.lie_chain : PhaseTwo.Orbit.Chain (PhaseTwo.Orbit.lieAct red x)
+      (CharTwo.AstraSprint.Orbit.atRep ⋯)
+  PhaseTwo.Orbit.PairedAlgebras.group_chain : PhaseTwo.Orbit.Chain (PhaseTwo.Orbit.groupAction red x)
+      (PhaseTwo.Orbit.groupPoint red x)
+  PhaseTwo.Orbit.PairedAlgebras.splitting : ∃! e, PhaseTwo.Orbit.RestrictedSplitting red x e
+  PhaseTwo.Orbit.PairedAlgebras.face : ∃! J,
+      CharTwo.Extension.FaceData.OppositionStable d J ∧
+        PhaseTwo.Orbit.FaceConclusion red d J (PhaseTwo.Orbit.lieAct red x) (PhaseTwo.Orbit.lieU red x) ∧
+          PhaseTwo.Orbit.FaceConclusion red d J (PhaseTwo.Orbit.groupAction red x) (PhaseTwo.Orbit.groupU red x)
+constructor:
+  PhaseTwo.Orbit.PairedAlgebras.mk.{u} {K A : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A]
+    [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} {F : G.Flag} {red : G.Reductive} {d : F.Data}
+    {x : CharTwo.AstraSprint.Lines.Null G}
+    (stabilizers :
+      ((G.involutionAction ⋯).schemeStabilizer (PhaseTwo.Orbit.atE red x)).ideal.radical =
+        ((G.coneAction ⋯).schemeStabilizer (CharTwo.AffineGroup.coneEval ↑x ⋯)).ideal.radical)
+    (connected : G.Connected ↑((G.coneAction ⋯).stabilizer (CharTwo.AffineGroup.coneEval ↑x ⋯)))
+    (ranks :
+      Module.finrank K ↥((G.involutionAction ⋯).orbitDifferential (PhaseTwo.Orbit.atE red x)).range =
+        Module.finrank K ↥((G.coneAction ⋯).orbitDifferential (CharTwo.AffineGroup.coneEval ↑x ⋯)).range)
+    (cone :
+      ∀ (p : G.Q),
+        (PhaseTwo.Orbit.tangentMap red x) ((PhaseTwo.Orbit.initialMap G (PhaseTwo.Orbit.groupIdeal red x)) p) =
+          (CharTwo.AstraSprint.Orbit.quotient ⋯) (G.polyD.restrict p))
+    (reduction : ∀ (z : PhaseTwo.Orbit.tangent red x), (PhaseTwo.Orbit.tangentMap red x) z = 0 ↔ z ^ 2 = 0)
+    (lie_res :
+      Subalgebra.map (CharTwo.AstraSprint.Orbit.quotient ⋯) (G.coneAction ⋯).lieInvariants =
+        (PhaseTwo.Orbit.lieAct red x).lieInvariants)
+    (group_res :
+      Subalgebra.map (PhaseTwo.Orbit.groupRes red x) (G.involutionAction ⋯).lieInvariants =
+        (PhaseTwo.Orbit.groupAction red x).lieInvariants)
+    (lie_chain : PhaseTwo.Orbit.Chain (PhaseTwo.Orbit.lieAct red x) (CharTwo.AstraSprint.Orbit.atRep ⋯))
+    (group_chain : PhaseTwo.Orbit.Chain (PhaseTwo.Orbit.groupAction red x) (PhaseTwo.Orbit.groupPoint red x))
+    (splitting : ∃! e, PhaseTwo.Orbit.RestrictedSplitting red x e)
+    (face :
+      ∃! J,
+        CharTwo.Extension.FaceData.OppositionStable d J ∧
+          PhaseTwo.Orbit.FaceConclusion red d J (PhaseTwo.Orbit.lieAct red x) (PhaseTwo.Orbit.lieU red x) ∧
+            PhaseTwo.Orbit.FaceConclusion red d J (PhaseTwo.Orbit.groupAction red x) (PhaseTwo.Orbit.groupU red x)) :
+    PhaseTwo.Orbit.PairedAlgebras red d x
+'PhaseTwo.Orbit.PairedAlgebras' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.AlgebraAction.schemeStabilizer : {K A B : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        [inst_3 : CommRing B] →
+          [inst_4 : Algebra K B] →
+            {G : CharTwo.AffineGroup K A} → G.AlgebraAction B → (B →ₐ[K] K) → G.SubgroupEquations :=
+fun {K A B} [Field K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B] {G} X y =>
+  { ideal := Ideal.span (Set.range fun b => (X.orbitAt y) b - (algebraMap K A) (y b)),
+    points := fun S x x_1 =>
+      let p := (Algebra.ofId K S).comp y;
+      { carrier := {g | X.point p g⁻¹ = p}, mul_mem' := ⋯, one_mem' := ⋯, inv_mem' := ⋯ },
+    test := ⋯ }
+'CharTwo.AffineGroup.AlgebraAction.schemeStabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.AlgebraAction.orbitDifferential : {K A R : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        [inst_3 : CommRing R] →
+          [inst_4 : Algebra K R] →
+            {G : CharTwo.AffineGroup K A} → G.AlgebraAction R → (R →ₐ[K] K) → ↥G.lie →ₗ[K] Module.Dual K R :=
+fun {K A R} [Field K] [CommRing A] [Algebra K A] [CommRing R] [Algebra K R] {G} Y y =>
+  { toFun := fun i => y.toLinearMap ∘ₗ (CharTwo.Bar.FiniteGroup.Comodule.action Y.rep) ↑i, map_add' := ⋯,
+    map_smul' := ⋯ }
+'CharTwo.AffineGroup.AlgebraAction.orbitDifferential' depends on axioms: [propext, Quot.sound]
+structure PhaseTwo.Manuscript.Descent {K A : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A]
+  [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} (red : G.Reductive) (x : CharTwo.AstraSprint.Lines.Null G) :
+  Prop
+number of parameters: 11
+fields:
+  PhaseTwo.Manuscript.Descent.comparison : ∀ (m : CharTwo.Direct.Maps G ⋯),
+      (∀ (a : G.FirstExt), ↑((PhaseTwo.Orbit.fromExt red x) a) = (CharTwo.AstraSprint.Orbit.quotient ⋯) ↑(m.cup a)) ∧
+        (∀ (t : G.T), ↑((PhaseTwo.Orbit.fromTate red x) t) = (PhaseTwo.Orbit.groupRes red x) ↑(m.tate t)) ∧
+          ∀ (b : G.OrderSum),
+            (PhaseTwo.Orbit.actualSymbols red x) ((PhaseTwo.Manuscript.restrictOrder red x) b) =
+              (PhaseTwo.Orbit.fromExt red x) (m.symbol b)
+  PhaseTwo.Manuscript.Descent.onto : Function.Surjective ⇑(PhaseTwo.Orbit.fromExt red x) ∧
+      Function.Surjective ⇑(PhaseTwo.Orbit.fromTate red x) ∧
+        Function.Surjective ⇑(PhaseTwo.Manuscript.restrictOrder red x)
+  PhaseTwo.Manuscript.Descent.polynomial_degree : ∀ (q : ℕ) (z : ↥(PhaseTwo.Orbit.lieRing red x)),
+      z ∈ PhaseTwo.Orbit.polynomial red x q ↔ ∃ a ∈ G.FirstExtq q, (PhaseTwo.Orbit.fromExt red x) a = z
+  PhaseTwo.Manuscript.Descent.filtered : ∀ (q : ℕ) (b : ↥(PhaseTwo.Orbit.groupRing red x)),
+      b ∈ PhaseTwo.Orbit.orderAtOne red x q ↔ ∃ t ∈ G.F q, (PhaseTwo.Orbit.fromTate red x) t = b
+  PhaseTwo.Manuscript.Descent.graded : ∀ (q : ℕ) (b : CharTwo.Symbol.Gr (PhaseTwo.Orbit.orderAtOne red x)),
+      ((PhaseTwo.Orbit.actualSymbols red x) b ∈ PhaseTwo.Orbit.polynomial red x q ↔
+          b ∈ CharTwo.Symbol.grade K (PhaseTwo.Orbit.orderAtOne red x) q) ∧
+        (b ∈ CharTwo.Symbol.grade K (PhaseTwo.Orbit.orderAtOne red x) q ↔
+          ∃ a ∈ G.orderSummand ↑q, (PhaseTwo.Manuscript.restrictOrder red x) a = b)
+  PhaseTwo.Manuscript.Descent.actions : G.extAction.Equivariant (PhaseTwo.Orbit.onLieRing red x)
+        (PhaseTwo.Orbit.fromExt red x) ∧
+      G.tateAction.Equivariant (PhaseTwo.Orbit.onGroupRing red x) (PhaseTwo.Orbit.fromTate red x) ∧
+        ∃ Y,
+          PhaseTwo.Orbit.InducedOrder red x Y ∧
+            CharTwo.AffineGroup.RationalIso Y (PhaseTwo.Orbit.onLieRing red x) (PhaseTwo.Orbit.actualSymbols red x) ∧
+              ∀ (X : G.AlgebraAction G.OrderSum),
+                CharTwo.AffineGroup.OrderInduced X → X.Equivariant Y (PhaseTwo.Manuscript.restrictOrder red x)
+  PhaseTwo.Manuscript.Descent.lifted : ∃! e,
+      PhaseTwo.Orbit.RestrictedSplitting red x e ∧
+        (∀ (a : G.FirstExt),
+            e ((PhaseTwo.Orbit.fromExt red x) a) = (PhaseTwo.Orbit.fromTate red x) ((PhaseTwo.splitting red) a)) ∧
+          ∀ (q : ℕ),
+            ∀ b ∈ PhaseTwo.Orbit.polynomial red x q,
+              ∃ (h : e b ∈ PhaseTwo.Orbit.orderAtOne red x q),
+                (PhaseTwo.Orbit.actualSymbols red x) (CharTwo.Symbol.term (PhaseTwo.Orbit.orderAtOne red x) q (e b) h) =
+                  b
+constructor:
+  PhaseTwo.Manuscript.Descent.mk {K A : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A]
+    [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} {red : G.Reductive} {x : CharTwo.AstraSprint.Lines.Null G}
+    (comparison :
+      ∀ (m : CharTwo.Direct.Maps G ⋯),
+        (∀ (a : G.FirstExt), ↑((PhaseTwo.Orbit.fromExt red x) a) = (CharTwo.AstraSprint.Orbit.quotient ⋯) ↑(m.cup a)) ∧
+          (∀ (t : G.T), ↑((PhaseTwo.Orbit.fromTate red x) t) = (PhaseTwo.Orbit.groupRes red x) ↑(m.tate t)) ∧
+            ∀ (b : G.OrderSum),
+              (PhaseTwo.Orbit.actualSymbols red x) ((PhaseTwo.Manuscript.restrictOrder red x) b) =
+                (PhaseTwo.Orbit.fromExt red x) (m.symbol b))
+    (onto :
+      Function.Surjective ⇑(PhaseTwo.Orbit.fromExt red x) ∧
+        Function.Surjective ⇑(PhaseTwo.Orbit.fromTate red x) ∧
+          Function.Surjective ⇑(PhaseTwo.Manuscript.restrictOrder red x))
+    (polynomial_degree :
+      ∀ (q : ℕ) (z : ↥(PhaseTwo.Orbit.lieRing red x)),
+        z ∈ PhaseTwo.Orbit.polynomial red x q ↔ ∃ a ∈ G.FirstExtq q, (PhaseTwo.Orbit.fromExt red x) a = z)
+    (filtered :
+      ∀ (q : ℕ) (b : ↥(PhaseTwo.Orbit.groupRing red x)),
+        b ∈ PhaseTwo.Orbit.orderAtOne red x q ↔ ∃ t ∈ G.F q, (PhaseTwo.Orbit.fromTate red x) t = b)
+    (graded :
+      ∀ (q : ℕ) (b : CharTwo.Symbol.Gr (PhaseTwo.Orbit.orderAtOne red x)),
+        ((PhaseTwo.Orbit.actualSymbols red x) b ∈ PhaseTwo.Orbit.polynomial red x q ↔
+            b ∈ CharTwo.Symbol.grade K (PhaseTwo.Orbit.orderAtOne red x) q) ∧
+          (b ∈ CharTwo.Symbol.grade K (PhaseTwo.Orbit.orderAtOne red x) q ↔
+            ∃ a ∈ G.orderSummand ↑q, (PhaseTwo.Manuscript.restrictOrder red x) a = b))
+    (actions :
+      G.extAction.Equivariant (PhaseTwo.Orbit.onLieRing red x) (PhaseTwo.Orbit.fromExt red x) ∧
+        G.tateAction.Equivariant (PhaseTwo.Orbit.onGroupRing red x) (PhaseTwo.Orbit.fromTate red x) ∧
+          ∃ Y,
+            PhaseTwo.Orbit.InducedOrder red x Y ∧
+              CharTwo.AffineGroup.RationalIso Y (PhaseTwo.Orbit.onLieRing red x) (PhaseTwo.Orbit.actualSymbols red x) ∧
+                ∀ (X : G.AlgebraAction G.OrderSum),
+                  CharTwo.AffineGroup.OrderInduced X → X.Equivariant Y (PhaseTwo.Manuscript.restrictOrder red x))
+    (lifted :
+      ∃! e,
+        PhaseTwo.Orbit.RestrictedSplitting red x e ∧
+          (∀ (a : G.FirstExt),
+              e ((PhaseTwo.Orbit.fromExt red x) a) = (PhaseTwo.Orbit.fromTate red x) ((PhaseTwo.splitting red) a)) ∧
+            ∀ (q : ℕ),
+              ∀ b ∈ PhaseTwo.Orbit.polynomial red x q,
+                ∃ (h : e b ∈ PhaseTwo.Orbit.orderAtOne red x q),
+                  (PhaseTwo.Orbit.actualSymbols red x)
+                      (CharTwo.Symbol.term (PhaseTwo.Orbit.orderAtOne red x) q (e b) h) =
+                    b) :
+    PhaseTwo.Manuscript.Descent red x
+'PhaseTwo.Manuscript.Descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Manuscript.restrictOrder : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [inst_2 : IsAlgClosed K] →
+        [inst_3 : CommRing A] →
+          [inst_4 : Algebra K A] →
+            [inst_5 : Algebra.FiniteType K A] →
+              {G : CharTwo.AffineGroup K A} →
+                (red : G.Reductive) →
+                  (x : CharTwo.AstraSprint.Lines.Null G) →
+                    G.OrderSum →ₐ[K] CharTwo.Symbol.Gr (PhaseTwo.Orbit.orderAtOne red x) :=
+fun {K A} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red x =>
+  (PhaseTwo.Orbit.fromGr red x).comp ↑G.orderSumEquiv
+'PhaseTwo.Manuscript.restrictOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[reducible] def PhaseTwo.Orbit.orderAtOne : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [inst_2 : IsAlgClosed K] →
+        [inst_3 : CommRing A] →
+          [inst_4 : Algebra K A] →
+            [inst_5 : Algebra.FiniteType K A] →
+              {G : CharTwo.AffineGroup K A} →
+                (red : G.Reductive) →
+                  (x : CharTwo.AstraSprint.Lines.Null G) → ℕ → Ideal ↥(PhaseTwo.Orbit.groupRing red x) :=
+fun {K A} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red x =>
+  CharTwo.Extension.TangentAndRees.subFilt (CharTwo.Extension.TangentAndRees.nZ (PhaseTwo.Orbit.groupIdeal red x))
+    (PhaseTwo.Orbit.groupRing red x)
+'PhaseTwo.Orbit.orderAtOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Orbit.actualSymbols : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [inst_2 : IsAlgClosed K] →
+        [inst_3 : CommRing A] →
+          [inst_4 : Algebra K A] →
+            [inst_5 : Algebra.FiniteType K A] →
+              {G : CharTwo.AffineGroup K A} →
+                (red : G.Reductive) →
+                  (x : CharTwo.AstraSprint.Lines.Null G) →
+                    CharTwo.Symbol.Gr (PhaseTwo.Orbit.orderAtOne red x) ≃ₐ[K] ↥(PhaseTwo.Orbit.lieRing red x) :=
+fun {K A} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red x =>
+  ⋯.choose
+'PhaseTwo.Orbit.actualSymbols' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Orbit.InducedOrder : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [inst_2 : IsAlgClosed K] →
+        [inst_3 : CommRing A] →
+          [inst_4 : Algebra K A] →
+            [inst_5 : Algebra.FiniteType K A] →
+              {G : CharTwo.AffineGroup K A} →
+                (red : G.Reductive) →
+                  (x : CharTwo.AstraSprint.Lines.Null G) →
+                    G.AlgebraAction (CharTwo.Symbol.Gr (PhaseTwo.Orbit.orderAtOne red x)) → Prop :=
+fun {K A} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red x X =>
+  ∀ (q : ℕ) (b : ↥(PhaseTwo.Orbit.groupRing red x)) (hb : b ∈ PhaseTwo.Orbit.orderAtOne red x q) (u : G.Dual),
+    ((CharTwo.Bar.FiniteGroup.Comodule.action X.rep) u) (CharTwo.Symbol.term (PhaseTwo.Orbit.orderAtOne red x) q b hb) =
+      CharTwo.Symbol.term (PhaseTwo.Orbit.orderAtOne red x) q
+        (((CharTwo.Bar.FiniteGroup.Comodule.action (PhaseTwo.Orbit.onGroupRing red x).rep) u) b) ⋯
+'PhaseTwo.Orbit.InducedOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Orbit.RestrictedSplitting {K A : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A]
+  [Algebra K A] [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} (red : G.Reductive)
+  (x : CharTwo.AstraSprint.Lines.Null G) (e : ↥(PhaseTwo.Orbit.lieRing red x) ≃ₐ[K] ↥(PhaseTwo.Orbit.groupRing red x)) :
+  Prop
+number of parameters: 12
+fields:
+  PhaseTwo.Orbit.RestrictedSplitting.equiv : (CharTwo.AstraSprint.Orbit.firstAction (PhaseTwo.Orbit.lieAct red x)
+          ⋯).Equivariant
+      (CharTwo.AstraSprint.Orbit.firstAction (PhaseTwo.Orbit.groupAction red x) ⋯) ↑e
+  PhaseTwo.Orbit.RestrictedSplitting.inverse : (CharTwo.AstraSprint.Orbit.firstAction (PhaseTwo.Orbit.groupAction red x)
+          ⋯).Equivariant
+      (CharTwo.AstraSprint.Orbit.firstAction (PhaseTwo.Orbit.lieAct red x) ⋯) ↑e.symm
+  PhaseTwo.Orbit.RestrictedSplitting.descends : ∀ (v : G.H),
+      e ((PhaseTwo.Orbit.cupL red x) v) = (PhaseTwo.Orbit.cupG red x) v
+  PhaseTwo.Orbit.RestrictedSplitting.leading : ∀ (q : ℕ),
+      ∀ v ∈ G.Hq q,
+        ∃ (h : e ((PhaseTwo.Orbit.cupL red x) v) ∈ PhaseTwo.Orbit.orderAtOne red x q),
+          (PhaseTwo.Orbit.actualSymbols red x)
+              (CharTwo.Symbol.term (PhaseTwo.Orbit.orderAtOne red x) q (e ((PhaseTwo.Orbit.cupL red x) v)) h) =
+            (PhaseTwo.Orbit.cupL red x) v
+constructor:
+  PhaseTwo.Orbit.RestrictedSplitting.mk {K A : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A]
+    [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} {red : G.Reductive} {x : CharTwo.AstraSprint.Lines.Null G}
+    {e : ↥(PhaseTwo.Orbit.lieRing red x) ≃ₐ[K] ↥(PhaseTwo.Orbit.groupRing red x)}
+    (equiv :
+      (CharTwo.AstraSprint.Orbit.firstAction (PhaseTwo.Orbit.lieAct red x) ⋯).Equivariant
+        (CharTwo.AstraSprint.Orbit.firstAction (PhaseTwo.Orbit.groupAction red x) ⋯) ↑e)
+    (inverse :
+      (CharTwo.AstraSprint.Orbit.firstAction (PhaseTwo.Orbit.groupAction red x) ⋯).Equivariant
+        (CharTwo.AstraSprint.Orbit.firstAction (PhaseTwo.Orbit.lieAct red x) ⋯) ↑e.symm)
+    (descends : ∀ (v : G.H), e ((PhaseTwo.Orbit.cupL red x) v) = (PhaseTwo.Orbit.cupG red x) v)
+    (leading :
+      ∀ (q : ℕ),
+        ∀ v ∈ G.Hq q,
+          ∃ (h : e ((PhaseTwo.Orbit.cupL red x) v) ∈ PhaseTwo.Orbit.orderAtOne red x q),
+            (PhaseTwo.Orbit.actualSymbols red x)
+                (CharTwo.Symbol.term (PhaseTwo.Orbit.orderAtOne red x) q (e ((PhaseTwo.Orbit.cupL red x) v)) h) =
+              (PhaseTwo.Orbit.cupL red x) v) :
+    PhaseTwo.Orbit.RestrictedSplitting red x e
+'PhaseTwo.Orbit.RestrictedSplitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Spectrum.pairOf : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        [inst_3 : CharP K 2] →
+          [inst_4 : IsAlgClosed K] →
+            [inst_5 : Algebra.FiniteType K A] →
+              {G : CharTwo.AffineGroup K A} →
+                {x : CharTwo.AstraSprint.Lines.Null G} →
+                  {red : G.Reductive} →
+                    (↥(PhaseTwo.Orbit.lieRing red x) ≃ₐ[K] ↥(PhaseTwo.Orbit.groupRing red x)) →
+                      (PhaseTwo.Orbit.GroupCoord red x →ₐ[K] K) ≃ (CharTwo.AstraSprint.Orbit.Coord ⋯ →ₐ[K] K) :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] [CharP K 2] [IsAlgClosed K] [Algebra.FiniteType K A] {G} {x} {red} e =>
+  (Equiv.ofBijective PhaseTwo.Spectrum.groupMark ⋯).trans
+    ((have this := { toFun := fun f => f.comp ↑e, invFun := fun f => f.comp ↑e.symm, left_inv := ⋯, right_inv := ⋯ };
+        this).trans
+      (Equiv.ofBijective (PhaseTwo.Spectrum.lieMark red) ⋯).symm)
+'PhaseTwo.Spectrum.pairOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Multiplicity.EqualAt {K R B : Type} [Field K] [CommRing R] [Algebra K R] [CommRing B] [Algebra K B]
+  (x : R →ₐ[K] K) (y : B →ₐ[K] K) : Prop
+number of parameters: 10
+fields:
+  PhaseTwo.Multiplicity.EqualAt.cone : Nonempty
+      (PhaseTwo.Multiplicity.reducedAt x ≃ₐ[K] PhaseTwo.Multiplicity.reducedAt y)
+  PhaseTwo.Multiplicity.EqualAt.dimension : Module.finrank K ↥(CharTwo.AffineGroup.OrbitRank.tangentSpace x) =
+      Module.finrank K ↥(CharTwo.AffineGroup.OrbitRank.tangentSpace y)
+  PhaseTwo.Multiplicity.EqualAt.samuel : PhaseTwo.Multiplicity.multiplicity K (RingHom.ker x) =
+      PhaseTwo.Multiplicity.multiplicity K (RingHom.ker y)
+constructor:
+  PhaseTwo.Multiplicity.EqualAt.mk {K R B : Type} [Field K] [CommRing R] [Algebra K R] [CommRing B] [Algebra K B]
+    {x : R →ₐ[K] K} {y : B →ₐ[K] K}
+    (cone : Nonempty (PhaseTwo.Multiplicity.reducedAt x ≃ₐ[K] PhaseTwo.Multiplicity.reducedAt y))
+    (dimension :
+      Module.finrank K ↥(CharTwo.AffineGroup.OrbitRank.tangentSpace x) =
+        Module.finrank K ↥(CharTwo.AffineGroup.OrbitRank.tangentSpace y))
+    (samuel :
+      PhaseTwo.Multiplicity.multiplicity K (RingHom.ker x) = PhaseTwo.Multiplicity.multiplicity K (RingHom.ker y)) :
+    PhaseTwo.Multiplicity.EqualAt x y
+'PhaseTwo.Multiplicity.EqualAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[reducible] def PhaseTwo.Multiplicity.reducedAt : {K R : Type} →
+  [inst : Field K] → [inst_1 : CommRing R] → [inst_2 : Algebra K R] → (R →ₐ[K] K) → Type :=
+fun {K R} [Field K] [CommRing R] [Algebra K R] x =>
+  PhaseTwo.Multiplicity.Reduced (PhaseTwo.Multiplicity.Tangent (RingHom.ker x))
+'PhaseTwo.Multiplicity.reducedAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.OrbitRank.tangentSpace : {K R : Type} →
+  [inst : Field K] → [inst_1 : CommRing R] → [inst_2 : Algebra K R] → (R →ₐ[K] K) → Submodule K (Module.Dual K R) :=
+fun {K R} [Field K] [CommRing R] [Algebra K R] p =>
+  { carrier := {v | ∀ (x z : R), v (x * z) = p x * v z + p z * v x}, add_mem' := ⋯, zero_mem' := ⋯, smul_mem' := ⋯ }
+'CharTwo.AffineGroup.OrbitRank.tangentSpace' depends on axioms: [propext, Quot.sound]
+def PhaseTwo.Multiplicity.multiplicity : {R : Type} →
+  [inst : CommRing R] → (K : Type) → [inst_1 : Field K] → [Algebra K R] → Ideal R → ℕ :=
+fun {R} [CommRing R] K [Field K] [Algebra K R] m =>
+  if h : ∃ e d, PhaseTwo.Multiplicity.HasMultiplicity K m d e then h.choose else 0
+'PhaseTwo.Multiplicity.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Manuscript.AllLocal : {K A : Type} →
+  [inst : Field K] →
+    [CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [Algebra.FiniteType K A] → {G : CharTwo.AffineGroup K A} → [IsAlgClosed K] → G.Reductive → Prop :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} [IsAlgClosed K] red =>
+  ∀ (x x₀ : CharTwo.AstraSprint.Lines.Null G) (c : PhaseTwo.Orbit.GroupCoord red x →ₐ[K] K)
+    (l : CharTwo.AstraSprint.Orbit.Coord ⋯ →ₐ[K] K),
+    c.comp (PhaseTwo.Span.groupRestrict red x) = (↑(CharTwo.Extension.Integration.expPoint red x₀)).eval →
+      l.comp (PhaseTwo.Span.lieRestrict x) = G.model.atVector ↑x₀ → PhaseTwo.Manuscript.LocalComparison red x c l
+'PhaseTwo.Manuscript.AllLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Manuscript.LocalComparison {K A : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A]
+  [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} [IsAlgClosed K] (red : G.Reductive)
+  (x : CharTwo.AstraSprint.Lines.Null G) (c : PhaseTwo.Orbit.GroupCoord red x →ₐ[K] K)
+  (l : CharTwo.AstraSprint.Orbit.Coord ⋯ →ₐ[K] K) : Prop
+number of parameters: 13
+fields:
+  PhaseTwo.Manuscript.LocalComparison.graded : let m := RingHom.ker c;
+    let n := RingHom.ker l;
+    IsReduced (PhaseTwo.Multiplicity.Tangent n) ∧
+      ∃ u,
+        ∃ (h : PhaseTwo.Cone.Comparison u),
+          (∀ (a : PhaseTwo.Multiplicity.Tangent m), u a = 0 ↔ a ^ 2 = 0) ∧
+            Function.Bijective ⇑(h.onPiece 1) ∧
+              ∀ (q : ℕ),
+                ⇑h.iso ''
+                    ⇑(Ideal.Quotient.mk (nilradical (PhaseTwo.Multiplicity.Tangent m))) ''
+                      ↑(PhaseTwo.Multiplicity.piece K m q) =
+                  ↑(PhaseTwo.Multiplicity.piece K n q)
+  PhaseTwo.Manuscript.LocalComparison.samuel : let m := RingHom.ker c;
+    let n := RingHom.ker l;
+    ∃ d e p r,
+      PhaseTwo.Multiplicity.IsLengthPolynomial m p ∧
+        PhaseTwo.Multiplicity.IsLengthPolynomial n r ∧
+          ringKrullDim (Localization.AtPrime m) = ↑d ∧
+            ringKrullDim (Localization.AtPrime n) = ↑d ∧
+              p.natDegree = d ∧
+                r.natDegree = d ∧
+                  0 < e ∧
+                    ↑d.factorial * p.leadingCoeff = ↑e ∧
+                      ↑d.factorial * r.leadingCoeff = ↑e ∧
+                        PhaseTwo.Multiplicity.multiplicity K m = e ∧ PhaseTwo.Multiplicity.multiplicity K n = e
+constructor:
+  PhaseTwo.Manuscript.LocalComparison.mk {K A : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A]
+    [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} [IsAlgClosed K] {red : G.Reductive}
+    {x : CharTwo.AstraSprint.Lines.Null G} {c : PhaseTwo.Orbit.GroupCoord red x →ₐ[K] K}
+    {l : CharTwo.AstraSprint.Orbit.Coord ⋯ →ₐ[K] K}
+    (graded :
+      let m := RingHom.ker c;
+      let n := RingHom.ker l;
+      IsReduced (PhaseTwo.Multiplicity.Tangent n) ∧
+        ∃ u,
+          ∃ (h : PhaseTwo.Cone.Comparison u),
+            (∀ (a : PhaseTwo.Multiplicity.Tangent m), u a = 0 ↔ a ^ 2 = 0) ∧
+              Function.Bijective ⇑(h.onPiece 1) ∧
+                ∀ (q : ℕ),
+                  ⇑h.iso ''
+                      ⇑(Ideal.Quotient.mk (nilradical (PhaseTwo.Multiplicity.Tangent m))) ''
+                        ↑(PhaseTwo.Multiplicity.piece K m q) =
+                    ↑(PhaseTwo.Multiplicity.piece K n q))
+    (samuel :
+      let m := RingHom.ker c;
+      let n := RingHom.ker l;
+      ∃ d e p r,
+        PhaseTwo.Multiplicity.IsLengthPolynomial m p ∧
+          PhaseTwo.Multiplicity.IsLengthPolynomial n r ∧
+            ringKrullDim (Localization.AtPrime m) = ↑d ∧
+              ringKrullDim (Localization.AtPrime n) = ↑d ∧
+                p.natDegree = d ∧
+                  r.natDegree = d ∧
+                    0 < e ∧
+                      ↑d.factorial * p.leadingCoeff = ↑e ∧
+                        ↑d.factorial * r.leadingCoeff = ↑e ∧
+                          PhaseTwo.Multiplicity.multiplicity K m = e ∧ PhaseTwo.Multiplicity.multiplicity K n = e) :
+    PhaseTwo.Manuscript.LocalComparison red x c l
+'PhaseTwo.Manuscript.LocalComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Cone.Comparison {K R B : Type} [Field K] [CommRing R] [Algebra K R] [CommRing B] [Algebra K B]
+  {m : Ideal R} {n : Ideal B} (u : PhaseTwo.Multiplicity.Tangent m →ₐ[K] PhaseTwo.Multiplicity.Tangent n) : Prop
+number of parameters: 11
+fields:
+  PhaseTwo.Cone.Comparison.graded : PhaseTwo.Cone.Preserves u
+  PhaseTwo.Cone.Comparison.surjective : Function.Surjective ⇑u
+  PhaseTwo.Cone.Comparison.reduced : IsReduced (PhaseTwo.Multiplicity.Tangent n)
+  PhaseTwo.Cone.Comparison.kernel : ∀ (a : PhaseTwo.Multiplicity.Tangent m), u a = 0 → a ^ 2 = 0
+constructor:
+  PhaseTwo.Cone.Comparison.mk {K R B : Type} [Field K] [CommRing R] [Algebra K R] [CommRing B] [Algebra K B]
+    {m : Ideal R} {n : Ideal B} {u : PhaseTwo.Multiplicity.Tangent m →ₐ[K] PhaseTwo.Multiplicity.Tangent n}
+    (graded : PhaseTwo.Cone.Preserves u) (surjective : Function.Surjective ⇑u)
+    (reduced : IsReduced (PhaseTwo.Multiplicity.Tangent n))
+    (kernel : ∀ (a : PhaseTwo.Multiplicity.Tangent m), u a = 0 → a ^ 2 = 0) : PhaseTwo.Cone.Comparison u
+'PhaseTwo.Cone.Comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Multiplicity.IsLengthPolynomial : {R : Type} →
+  [inst : CommRing R] → (m : Ideal R) → [m.IsPrime] → Polynomial ℚ → Prop :=
+fun {R} [CommRing R] m [m.IsPrime] p =>
+  ∃ N, ∀ n ≥ N, Polynomial.eval (↑n) p = ↑(PhaseTwo.Multiplicity.localLength m n).toNat
+'PhaseTwo.Multiplicity.IsLengthPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Span.Vertex {K A : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A]
+  [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} (red : G.Reductive) (x : CharTwo.AstraSprint.Lines.Null G) :
+  Prop
+number of parameters: 11
+fields:
+  PhaseTwo.Span.Vertex.lie_inj : Function.Injective ⇑(PhaseTwo.Span.lieDifferential red x)
+  PhaseTwo.Span.Vertex.group_inj : Function.Injective ⇑(PhaseTwo.Span.groupDifferential red x)
+  PhaseTwo.Span.Vertex.lie_range : (PhaseTwo.Span.lieDifferential red x).range =
+      Submodule.span K (PhaseTwo.Span.closure x)
+  PhaseTwo.Span.Vertex.group_range : (PhaseTwo.Span.groupDifferential red x).range =
+      Submodule.span K (PhaseTwo.Span.closure x)
+  PhaseTwo.Span.Vertex.affine : affineSpan K (PhaseTwo.Span.closure x) = ↑(Submodule.span K (PhaseTwo.Span.closure x))
+constructor:
+  PhaseTwo.Span.Vertex.mk {K A : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A]
+    [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} {red : G.Reductive} {x : CharTwo.AstraSprint.Lines.Null G}
+    (lie_inj : Function.Injective ⇑(PhaseTwo.Span.lieDifferential red x))
+    (group_inj : Function.Injective ⇑(PhaseTwo.Span.groupDifferential red x))
+    (lie_range : (PhaseTwo.Span.lieDifferential red x).range = Submodule.span K (PhaseTwo.Span.closure x))
+    (group_range : (PhaseTwo.Span.groupDifferential red x).range = Submodule.span K (PhaseTwo.Span.closure x))
+    (affine : affineSpan K (PhaseTwo.Span.closure x) = ↑(Submodule.span K (PhaseTwo.Span.closure x))) :
+    PhaseTwo.Span.Vertex red x
+'PhaseTwo.Span.Vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.EtaleNeighborhood.SchemeProducts : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        [inst_3 : CharP K 2] →
+          [inst_4 : IsAlgClosed K] →
+            [inst_5 : Algebra.FiniteType K A] →
+              {G : CharTwo.AffineGroup K A} →
+                {F : G.Flag} →
+                  {x : CharTwo.AstraSprint.Lines.Null G} →
+                    {red : G.Reductive} →
+                      F.Data →
+                        CharTwo.AstraSprint.Lines.Null G →
+                          (PhaseTwo.Orbit.GroupCoord red x →ₐ[K] K) →
+                            (CharTwo.AstraSprint.Orbit.Coord ⋯ →ₐ[K] K) → Prop :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] [CharP K 2] [IsAlgClosed K] [Algebra.FiniteType K A] {G} {F} {x} {red} d
+    x₀ c Lx =>
+  ∃ n y w v,
+    IsConj (↑(CharTwo.Extension.Integration.expPoint red x₀)) n ∧
+      PhaseTwo.Rep.OpenAt F n ∧
+        F.Implements n ↑w ∧
+          IsConj (↑(CharTwo.Extension.Integration.expPoint red x)) y ∧
+            PhaseTwo.Rep.OpenAt F y ∧
+              F.Implements y ↑v ∧
+                ∃ s π,
+                  ∃ (hs : Function.Surjective ⇑π),
+                    PhaseTwo.Residual.Anti F w n hs ∧
+                      ∃ k,
+                        k.comp (PhaseTwo.Span.groupRestrict red x) = n.eval ∧
+                          ∃ θ,
+                            ∃ (f :
+                              PhaseTwo.Residual.Factors (PhaseTwo.Residual.fixed θ)
+                                (PhaseTwo.Residual.inner (PhaseTwo.Rep.subtorus F.T hs)) θ),
+                              (CharTwo.AffineGroup.Hull.incl
+                                        (PhaseTwo.Residual.transverse (PhaseTwo.Rep.subtorus F.T hs))).comp
+                                    θ =
+                                  (CharTwo.AffineGroup.conjugate n).comp
+                                    (CharTwo.AffineGroup.Hull.incl
+                                      (PhaseTwo.Residual.transverse (PhaseTwo.Rep.subtorus F.T hs))) ∧
+                                let T := PhaseTwo.Rep.subtorus F.T hs;
+                                let J := PhaseTwo.Residual.transverse T;
+                                let M := CharTwo.AffineGroup.Hull.scheme (PhaseTwo.Residual.fixed θ);
+                                have e :=
+                                  (CharTwo.AffineGroup.Hull.incl J).comp
+                                    (CharTwo.AffineGroup.Hull.incl (PhaseTwo.Residual.fixed θ));
+                                have redN := ⋯;
+                                have sep := ⋯;
+                                let Q := PhaseTwo.Residual.quotientGroup sep ⋯;
+                                have redQ := ⋯;
+                                have redM := ⋯;
+                                let α := f.map sep;
+                                have hc := ⋯;
+                                have U := CharTwo.AffineGroup.Hull.torus J F.T ⋯;
+                                have q := PhaseTwo.Residual.projection sep ⋯;
+                                ∃ D dM ρ,
+                                  ∃ (hρ : Function.Surjective ⇑ρ),
+                                    PhaseTwo.Residual.Plus F w n hρ ∧
+                                      PhaseTwo.Residual.FixedBase d w e dM ρ ∧
+                                        let V := hc.pushFlag redM redQ D;
+                                        ∃ dQ j,
+                                          PhaseTwo.Residual.Projected d w dQ j ∧
+                                            (∀ (t : CharTwo.TorusPoints K F.rank),
+                                                q.point (U.τ t) = V.T.τ ((CharTwo.Lattice.pullPoints K j) t)) ∧
+                                              V.T.τ.range = Subgroup.map q.point U.τ.range ∧
+                                                (∀ (a : V.P), ρ (j a) = (hc.characterPull redM redQ D) a) ∧
+                                                  ∃ m u u' z, ⋯ ∧ ⋯
+'PhaseTwo.EtaleNeighborhood.SchemeProducts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.EtaleNeighborhood.SchemeModelAt : {K R S : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing R] →
+      [inst_2 : CommRing S] → [inst_3 : Algebra K R] → [inst_4 : Algebra K S] → (R →ₐ[K] K) → (S →ₐ[K] K) → Prop :=
+fun {K R S} [Field K] [CommRing R] [CommRing S] [Algebra K R] [Algebra K S] x y =>
+  ∃ a d v g,
+    x a ≠ 0 ∧
+      y d ≠ 0 ∧
+        v.comp (PhaseTwo.Chart.loc K d) = y ∧
+          (v.comp g).comp (PhaseTwo.Chart.loc K a) = x ∧
+            PhaseTwo.Etale.Certificate g ∧
+              CharTwo.OrbitOpen.Fppf g.toRingHom ∧
+                PhaseTwo.EtaleNeighborhood.Jacobian (Localization.Away a) (Localization.Away d)
+'PhaseTwo.EtaleNeighborhood.SchemeModelAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Interval.Matched {K A B C : Type} [Field K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B]
+  [CommRing C] [Algebra K C] {G : CharTwo.AffineGroup K A} {F : G.Flag} {M : CharTwo.AffineGroup K B} {D : M.Flag}
+  {Q : CharTwo.AffineGroup K C} {V : Q.Flag} (d : F.Data) (w v : F.P ≃ₗ[ℤ] F.P) (n y : G.Point K) (e : M.Hom G)
+  (α : M.Hom Q) (dM : D.Data) (dQ : V.Data) (ρ : F.P →ₗ[ℤ] D.P) (j : V.P →ₗ[ℤ] F.P) (m : M.Point K) (u : D.P ≃ₗ[ℤ] D.P)
+  (u' : V.P ≃ₗ[ℤ] V.P) : Prop
+number of parameters: 31
+fields:
+  PhaseTwo.Interval.Matched.label : PhaseTwo.Interval.Label F D e n y m u
+  PhaseTwo.Interval.Matched.ambient : F.Implements (e.point m) ↑(w.symm ≪≫ₗ v)
+  PhaseTwo.Interval.Matched.quotient : V.Implements (α.point m) ↑u'
+  PhaseTwo.Interval.Matched.dense : PhaseTwo.Rep.OpenAt V (α.point m)
+  PhaseTwo.Interval.Matched.restriction : ∀ (a : F.P), ρ (v a) = u (ρ a)
+  PhaseTwo.Interval.Matched.projection : ∀ (a : V.P), j (u' a) = v (j a)
+  PhaseTwo.Interval.Matched.nested : ∀ (a : F.P), w a = -a → v a = -a
+  PhaseTwo.Interval.Matched.rank : PhaseTwo.Residual.ssRank dM = PhaseTwo.Residual.ssRank dQ
+  PhaseTwo.Interval.Matched.smaller : n ≠ 1 → PhaseTwo.Residual.ssRank dQ < PhaseTwo.Residual.ssRank d
+  PhaseTwo.Interval.Matched.count : CharTwo.Extension.WeylInvolutions.p_w d w + dQ.N = d.N
+constructor:
+  PhaseTwo.Interval.Matched.mk {K A B C : Type} [Field K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B]
+    [CommRing C] [Algebra K C] {G : CharTwo.AffineGroup K A} {F : G.Flag} {M : CharTwo.AffineGroup K B} {D : M.Flag}
+    {Q : CharTwo.AffineGroup K C} {V : Q.Flag} {d : F.Data} {w v : F.P ≃ₗ[ℤ] F.P} {n y : G.Point K} {e : M.Hom G}
+    {α : M.Hom Q} {dM : D.Data} {dQ : V.Data} {ρ : F.P →ₗ[ℤ] D.P} {j : V.P →ₗ[ℤ] F.P} {m : M.Point K}
+    {u : D.P ≃ₗ[ℤ] D.P} {u' : V.P ≃ₗ[ℤ] V.P} (label : PhaseTwo.Interval.Label F D e n y m u)
+    (ambient : F.Implements (e.point m) ↑(w.symm ≪≫ₗ v)) (quotient : V.Implements (α.point m) ↑u')
+    (dense : PhaseTwo.Rep.OpenAt V (α.point m)) (restriction : ∀ (a : F.P), ρ (v a) = u (ρ a))
+    (projection : ∀ (a : V.P), j (u' a) = v (j a)) (nested : ∀ (a : F.P), w a = -a → v a = -a)
+    (rank : PhaseTwo.Residual.ssRank dM = PhaseTwo.Residual.ssRank dQ)
+    (smaller : n ≠ 1 → PhaseTwo.Residual.ssRank dQ < PhaseTwo.Residual.ssRank d)
+    (count : CharTwo.Extension.WeylInvolutions.p_w d w + dQ.N = d.N) :
+    PhaseTwo.Interval.Matched d w v n y e α dM dQ ρ j m u u'
+'PhaseTwo.Interval.Matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.EtaleNeighborhood.InvariantCharts : {K A B : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        [inst_3 : CommRing B] →
+          [inst_4 : Algebra K B] →
+            [inst_5 : CharP K 2] →
+              [inst_6 : IsAlgClosed K] →
+                [inst_7 : Algebra.FiniteType K A] →
+                  {G : CharTwo.AffineGroup K A} →
+                    {x : CharTwo.AstraSprint.Lines.Null G} →
+                      {red : G.Reductive} →
+                        {T : CharTwo.AffineGroup K B} →
+                          [Algebra.FiniteType K B] →
+                            T.Reductive →
+                              CharTwo.AstraSprint.Lines.Null T →
+                                (PhaseTwo.Orbit.GroupCoord red x →ₐ[K] K) →
+                                  (PhaseTwo.Orbit.GroupCoord red x →ₐ[K] K) →
+                                    (CharTwo.AstraSprint.Orbit.Coord ⋯ →ₐ[K] K) → ℕ → Prop :=
+fun {K A B} [Field K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B] [CharP K 2] [IsAlgClosed K]
+    [Algebra.FiniteType K A] {G} {x} {red} {T} [Algebra.FiniteType K B] redT z k c Lx r =>
+  PhaseTwo.EtaleNeighborhood.SchemeModelAt (PhaseTwo.Spectrum.groupMark k)
+      (PhaseTwo.Multiplicity.origin (PhaseTwo.Spectrum.groupMark (PhaseTwo.Span.groupOne redT z)) r) ∧
+    PhaseTwo.EtaleNeighborhood.SchemeModelAt (PhaseTwo.Spectrum.groupMark c)
+        (PhaseTwo.Multiplicity.origin (PhaseTwo.Spectrum.groupMark (PhaseTwo.Span.groupOne redT z)) r) ∧
+      PhaseTwo.EtaleNeighborhood.SchemeModelAt (PhaseTwo.Spectrum.lieMark red Lx)
+        (PhaseTwo.Multiplicity.origin (PhaseTwo.Spectrum.lieMark redT (PhaseTwo.Span.lieOrigin redT z)) r)
+'PhaseTwo.EtaleNeighborhood.InvariantCharts' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[reducible] def PhaseTwo.Orbit.lieAct : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [IsAlgClosed K] →
+        [inst_3 : CommRing A] →
+          [inst_4 : Algebra K A] →
+            [inst_5 : Algebra.FiniteType K A] →
+              {G : CharTwo.AffineGroup K A} →
+                G.Reductive →
+                  (x : CharTwo.AstraSprint.Lines.Null G) → G.AlgebraAction (CharTwo.AstraSprint.Orbit.Coord ⋯) :=
+fun {K A} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red x =>
+  CharTwo.AstraSprint.Orbit.closureAction ⋯ ⋯
+'PhaseTwo.Orbit.lieAct' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Orbit.groupAction : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [inst_2 : IsAlgClosed K] →
+        [inst_3 : CommRing A] →
+          [inst_4 : Algebra K A] →
+            [inst_5 : Algebra.FiniteType K A] →
+              {G : CharTwo.AffineGroup K A} →
+                (red : G.Reductive) →
+                  (x : CharTwo.AstraSprint.Lines.Null G) → G.AlgebraAction (PhaseTwo.Orbit.GroupCoord red x) :=
+fun {K A} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red x =>
+  PhaseTwo.Orbit.action (G.involutionAction ⋯) (PhaseTwo.Orbit.atE red x) ⋯
+'PhaseTwo.Orbit.groupAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.RestrictionSplitting {K A B : Type} [Field K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B]
+  {G : CharTwo.AffineGroup K A} (Y : G.AlgebraAction B) (S : ↥Y.lieInvariants →+ ↥Y.lieInvariants) : Prop
+number of parameters: 11
+fields:
+  PhaseTwo.RestrictionSplitting.one : S 1 = 1
+  PhaseTwo.RestrictionSplitting.linear : ∀ (x y : ↥Y.lieInvariants), S (x ^ 2 * y) = x * S y
+  PhaseTwo.RestrictionSplitting.preserves : ∀ (I : Ideal B),
+      I.IsRadical → (∀ (g : G.Point K), ∀ x ∈ I, (Y.act g) x ∈ I) → ∀ (x : ↥Y.lieInvariants), ↑x ∈ I → ↑(S x) ∈ I
+constructor:
+  PhaseTwo.RestrictionSplitting.mk {K A B : Type} [Field K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B]
+    {G : CharTwo.AffineGroup K A} {Y : G.AlgebraAction B} {S : ↥Y.lieInvariants →+ ↥Y.lieInvariants} (one : S 1 = 1)
+    (linear : ∀ (x y : ↥Y.lieInvariants), S (x ^ 2 * y) = x * S y)
+    (preserves :
+      ∀ (I : Ideal B),
+        I.IsRadical → (∀ (g : G.Point K), ∀ x ∈ I, (Y.act g) x ∈ I) → ∀ (x : ↥Y.lieInvariants), ↑x ∈ I → ↑(S x) ∈ I) :
+    PhaseTwo.RestrictionSplitting Y S
+'PhaseTwo.RestrictionSplitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Orbit.FaceConclusion.{u} {K A C : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A]
+  [Algebra K A] [Algebra.FiniteType K A] [CommRing C] [Algebra K C] {G : CharTwo.AffineGroup K A} {F : G.Flag}
+  (red : G.Reductive) (d : F.Data) (J : Finset F.P) (Y : G.AlgebraAction C)
+  (f : CharTwo.Untwist K G.H →ₐ[K] CharTwo.Untwist K ↥Y.firstInvariants) : Prop
+number of parameters: 18
+fields:
+  PhaseTwo.Orbit.FaceConclusion.survives : ∀ (u : d.UpperIso (G.cupUntwist ⋯)) (i : ↥d.Λ),
+      i ∈ CharTwo.Extension.OrbitGeometry.survivingWeights u f ↔ ↑i ∈ CharTwo.Extension.FaceData.face d J
+  PhaseTwo.Orbit.FaceConclusion.projection : ∀ (u : d.UpperIso (G.cupUntwist ⋯)) (v : d.HeightIso (G.cupUntwist ⋯)),
+      CharTwo.Extension.OrbitGeometry.RestrictionResult d (G.cupUntwist ⋯) (CharTwo.AstraSprint.Orbit.firstUntwist Y ⋯)
+        u v f
+  PhaseTwo.Orbit.FaceConclusion.upper : Nonempty (PhaseTwo.Orbit.Upper d J (CharTwo.AstraSprint.Orbit.firstUntwist Y ⋯))
+  PhaseTwo.Orbit.FaceConclusion.graded : Nonempty (PhaseTwo.Orbit.Rows d J (CharTwo.AstraSprint.Orbit.firstUntwist Y ⋯))
+  PhaseTwo.Orbit.FaceConclusion.good : Nonempty (d.GoodFiltration (CharTwo.AstraSprint.Orbit.firstUntwist Y ⋯))
+  PhaseTwo.Orbit.FaceConclusion.ring : PhaseTwo.Orbit.RegularRing K (↥Y.firstInvariants)
+      (CharTwo.Extension.FaceData.D_J d J)
+  PhaseTwo.Orbit.FaceConclusion.actual : PhaseTwo.Orbit.RegularRing K (↥Y.lieInvariants)
+      (CharTwo.Extension.FaceData.D_J d J)
+  PhaseTwo.Orbit.FaceConclusion.dimension : ringKrullDim C = ↑(CharTwo.Extension.FaceData.D_J d J)
+constructor:
+  PhaseTwo.Orbit.FaceConclusion.mk.{u} {K A C : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A]
+    [Algebra.FiniteType K A] [CommRing C] [Algebra K C] {G : CharTwo.AffineGroup K A} {F : G.Flag} {red : G.Reductive}
+    {d : F.Data} {J : Finset F.P} {Y : G.AlgebraAction C}
+    {f : CharTwo.Untwist K G.H →ₐ[K] CharTwo.Untwist K ↥Y.firstInvariants}
+    (survives :
+      ∀ (u : d.UpperIso (G.cupUntwist ⋯)) (i : ↥d.Λ),
+        i ∈ CharTwo.Extension.OrbitGeometry.survivingWeights u f ↔ ↑i ∈ CharTwo.Extension.FaceData.face d J)
+    (projection :
+      ∀ (u : d.UpperIso (G.cupUntwist ⋯)) (v : d.HeightIso (G.cupUntwist ⋯)),
+        CharTwo.Extension.OrbitGeometry.RestrictionResult d (G.cupUntwist ⋯)
+          (CharTwo.AstraSprint.Orbit.firstUntwist Y ⋯) u v f)
+    (upper : Nonempty (PhaseTwo.Orbit.Upper d J (CharTwo.AstraSprint.Orbit.firstUntwist Y ⋯)))
+    (graded : Nonempty (PhaseTwo.Orbit.Rows d J (CharTwo.AstraSprint.Orbit.firstUntwist Y ⋯)))
+    (good : Nonempty (d.GoodFiltration (CharTwo.AstraSprint.Orbit.firstUntwist Y ⋯)))
+    (ring : PhaseTwo.Orbit.RegularRing K (↥Y.firstInvariants) (CharTwo.Extension.FaceData.D_J d J))
+    (actual : PhaseTwo.Orbit.RegularRing K (↥Y.lieInvariants) (CharTwo.Extension.FaceData.D_J d J))
+    (dimension : ringKrullDim C = ↑(CharTwo.Extension.FaceData.D_J d J)) : PhaseTwo.Orbit.FaceConclusion red d J Y f
+'PhaseTwo.Orbit.FaceConclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Orbit.RegularRing.{u} (K C : Type) [Field K] [CommRing C] [Algebra K C] (n : ℕ) : Prop
+number of parameters: 6
+fields:
+  PhaseTwo.Orbit.RegularRing.domain : IsDomain C
+  PhaseTwo.Orbit.RegularRing.finite : Algebra.FiniteType K C
+  PhaseTwo.Orbit.RegularRing.normal : IsIntegrallyClosed C
+  PhaseTwo.Orbit.RegularRing.gorenstein : CharTwo.Gorenstein C
+  PhaseTwo.Orbit.RegularRing.strong : CharTwo.StronglyFRegular C
+  PhaseTwo.Orbit.RegularRing.tight : PhaseTwo.Clauses.TightRegular C
+  PhaseTwo.Orbit.RegularRing.dimension : ringKrullDim C = ↑n
+constructor:
+  PhaseTwo.Orbit.RegularRing.mk.{u} {K C : Type} [Field K] [CommRing C] [Algebra K C] {n : ℕ} (domain : IsDomain C)
+    (finite : Algebra.FiniteType K C) (normal : IsIntegrallyClosed C) (gorenstein : CharTwo.Gorenstein C)
+    (strong : CharTwo.StronglyFRegular C) (tight : PhaseTwo.Clauses.TightRegular C) (dimension : ringKrullDim C = ↑n) :
+    PhaseTwo.Orbit.RegularRing K C n
+'PhaseTwo.Orbit.RegularRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.Extension.FaceData.face : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] → {G : CharTwo.AffineGroup K A} → {F : G.Flag} → F.Data → Finset F.P → AddSubmonoid F.P :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} {F} d J =>
+  { carrier := {x | x ∈ d.Λ ∧ ∀ α ∈ J, CharTwo.Lattice.pair x (d.coroot α) = 0}, add_mem' := ⋯, zero_mem' := ⋯ }
+'CharTwo.Extension.FaceData.face' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Orbit.Upper {K A C : Type} [Field K] [Infinite K] [CommRing A] [Algebra K A] [CommRing C]
+  [Algebra K C] {G : CharTwo.AffineGroup K A} {F : G.Flag} (d : F.Data) (J : Finset F.P) (Y : G.AlgebraAction C) : Type
+number of parameters: 14
+fields:
+  PhaseTwo.Orbit.Upper.equiv : ↥(Y.upperFixed F) ≃ₐ[K] AddMonoidAlgebra K ↥(CharTwo.Extension.FaceData.face d J)
+  PhaseTwo.Orbit.Upper.weight : ∀ (a : F.P) (x : ↥(Y.upperFixed F)),
+      ↑x ∈ d.weight Y.rep a ↔ ∀ (i : ↥(CharTwo.Extension.FaceData.face d J)), ↑i ≠ a → (self.equiv x).coeff i = 0
+constructor:
+  PhaseTwo.Orbit.Upper.mk {K A C : Type} [Field K] [Infinite K] [CommRing A] [Algebra K A] [CommRing C] [Algebra K C]
+    {G : CharTwo.AffineGroup K A} {F : G.Flag} {d : F.Data} {J : Finset F.P} {Y : G.AlgebraAction C}
+    (equiv : ↥(Y.upperFixed F) ≃ₐ[K] AddMonoidAlgebra K ↥(CharTwo.Extension.FaceData.face d J))
+    (weight :
+      ∀ (a : F.P) (x : ↥(Y.upperFixed F)),
+        ↑x ∈ d.weight Y.rep a ↔ ∀ (i : ↥(CharTwo.Extension.FaceData.face d J)), ↑i ≠ a → (equiv x).coeff i = 0) :
+    PhaseTwo.Orbit.Upper d J Y
+'PhaseTwo.Orbit.Upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Orbit.Rows {K A C : Type} [Field K] [CommRing A] [Algebra K A] [CommRing C] [Algebra K C]
+  {G : CharTwo.AffineGroup K A} {F : G.Flag} [Infinite K] (d : F.Data) (J : Finset F.P) (Y : G.AlgebraAction C) : Type
+number of parameters: 14
+fields:
+  PhaseTwo.Orbit.Rows.equiv : d.GrW Y ≃ₐ[K] CharTwo.Extension.FaceCartan.cartanFace d J
+  PhaseTwo.Orbit.Rows.bottom : d.W Y.rep (-1) = ⊥
+  PhaseTwo.Orbit.Rows.height : ∀ (m : ℤ) (z : d.GrW Y),
+      CharTwo.Extension.FaceCartan.faceHeightPart d J m (self.equiv z) ↔ z ∈ (d.heightFiltration Y).grade m
+  PhaseTwo.Orbit.Rows.action : ∀ (m : ℤ) (x : C) (hx : x ∈ d.W Y.rep m) (g : G.Point K)
+      (i : ↥(CharTwo.Extension.FaceData.face d J)) (y : G.Point K),
+      (↑(self.equiv (d.leading Y m ((Y.act g) x) ⋯))).coeff i y = (↑(self.equiv (d.leading Y m x hx))).coeff i (g⁻¹ * y)
+constructor:
+  PhaseTwo.Orbit.Rows.mk {K A C : Type} [Field K] [CommRing A] [Algebra K A] [CommRing C] [Algebra K C]
+    {G : CharTwo.AffineGroup K A} {F : G.Flag} [Infinite K] {d : F.Data} {J : Finset F.P} {Y : G.AlgebraAction C}
+    (equiv : d.GrW Y ≃ₐ[K] CharTwo.Extension.FaceCartan.cartanFace d J) (bottom : d.W Y.rep (-1) = ⊥)
+    (height :
+      ∀ (m : ℤ) (z : d.GrW Y),
+        CharTwo.Extension.FaceCartan.faceHeightPart d J m (equiv z) ↔ z ∈ (d.heightFiltration Y).grade m)
+    (action :
+      ∀ (m : ℤ) (x : C) (hx : x ∈ d.W Y.rep m) (g : G.Point K) (i : ↥(CharTwo.Extension.FaceData.face d J))
+        (y : G.Point K),
+        (↑(equiv (d.leading Y m ((Y.act g) x) ⋯))).coeff i y = (↑(equiv (d.leading Y m x hx))).coeff i (g⁻¹ * y)) :
+    PhaseTwo.Orbit.Rows d J Y
+'PhaseTwo.Orbit.Rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Rep.SchemeFaceCharacter {K A : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A]
+  [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} {F : G.Flag} (red : G.Reductive) (d : F.Data)
+  (x : CharTwo.AstraSprint.Lines.Null G) (J : Finset F.P) : Prop
+number of parameters: 14
+fields:
+  PhaseTwo.Rep.SchemeFaceCharacter.finite : ∀ (q : ℕ),
+      Module.Finite K ↥(CharTwo.Untwist.sub (PhaseTwo.Orbit.polynomial red x q))
+  PhaseTwo.Rep.SchemeFaceCharacter.formula : ∀ (q : ℕ),
+      ∃ I,
+        (∀ (i : ↥(CharTwo.Extension.FaceData.face d J)), i ∈ I ↔ d.degree ↑i = ↑q) ∧
+          ∀ (μ : F.P),
+            Module.finrank K
+                ↥(CharTwo.Untwist.sub (PhaseTwo.Orbit.polynomial red x q) ⊓
+                    d.schemeWeight (CharTwo.AstraSprint.Orbit.firstUntwist (PhaseTwo.Orbit.lieAct red x) ⋯).rep μ) =
+              ∑ i ∈ I, Module.finrank K ↥(d.schemeWeight (CharTwo.AffineGroup.Induced.rep ⋯ d.weights ↑i) μ)
+constructor:
+  PhaseTwo.Rep.SchemeFaceCharacter.mk {K A : Type} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A]
+    [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} {F : G.Flag} {red : G.Reductive} {d : F.Data}
+    {x : CharTwo.AstraSprint.Lines.Null G} {J : Finset F.P}
+    (finite : ∀ (q : ℕ), Module.Finite K ↥(CharTwo.Untwist.sub (PhaseTwo.Orbit.polynomial red x q)))
+    (formula :
+      ∀ (q : ℕ),
+        ∃ I,
+          (∀ (i : ↥(CharTwo.Extension.FaceData.face d J)), i ∈ I ↔ d.degree ↑i = ↑q) ∧
+            ∀ (μ : F.P),
+              Module.finrank K
+                  ↥(CharTwo.Untwist.sub (PhaseTwo.Orbit.polynomial red x q) ⊓
+                      d.schemeWeight (CharTwo.AstraSprint.Orbit.firstUntwist (PhaseTwo.Orbit.lieAct red x) ⋯).rep μ) =
+                ∑ i ∈ I, Module.finrank K ↥(d.schemeWeight (CharTwo.AffineGroup.Induced.rep ⋯ d.weights ↑i) μ)) :
+    PhaseTwo.Rep.SchemeFaceCharacter red d x J
+'PhaseTwo.Rep.SchemeFaceCharacter' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.Extension.FaceData.D_J : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] → {G : CharTwo.AffineGroup K A} → {F : G.Flag} → F.Data → Finset F.P → ℕ :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} {F} d J =>
+  d.N - CharTwo.Extension.FaceData.N_J d J + CharTwo.Extension.FaceData.r_J d J
+'CharTwo.Extension.FaceData.D_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Orbit.Chain {K A C : Type} [Field K] [CommRing A] [Algebra K A] [CommRing C] [Algebra K C]
+  {G : CharTwo.AffineGroup K A} (Y : G.AlgebraAction C) (z : C →ₐ[K] K) : Prop
+number of parameters: 11
+fields:
+  PhaseTwo.Orbit.Chain.injective : Function.Injective ⇑(Y.orbitAt z)
+  PhaseTwo.Orbit.Chain.stabilizer_reduction : (Y.schemeStabilizer z).ideal.radical =
+      CharTwo.AffineGroup.Hull.ideal (Y.stabilizer z)
+  PhaseTwo.Orbit.Chain.invariants : ∀ (a : A),
+      a ∈ G.rightInvariants (Y.stabilizer z) ↔ (CharTwo.AffineGroup.Hull.incl (Y.stabilizer z)).RightFixed a
+  PhaseTwo.Orbit.Chain.squares : CharTwo.AffineGroup.AlgebraAction.squareSet (Y.orbitAt z).range ⊆
+      ↑((Y.orbitAt z).comp Y.lieInvariants.val).range
+  PhaseTwo.Orbit.Chain.equality : ↑((Y.orbitAt z).comp Y.lieInvariants.val).range =
+      CharTwo.AffineGroup.AlgebraAction.squareSet (G.rightInvariants (Y.stabilizer z))
+  PhaseTwo.Orbit.Chain.restriction : ((Y.orbitAt z).comp Y.lieInvariants.val).range ≤ (Y.orbitAt z).range
+  PhaseTwo.Orbit.Chain.invariant : (Y.orbitAt z).range ≤ G.rightInvariants (Y.stabilizer z)
+constructor:
+  PhaseTwo.Orbit.Chain.mk {K A C : Type} [Field K] [CommRing A] [Algebra K A] [CommRing C] [Algebra K C]
+    {G : CharTwo.AffineGroup K A} {Y : G.AlgebraAction C} {z : C →ₐ[K] K}
+    (injective : Function.Injective ⇑(Y.orbitAt z))
+    (stabilizer_reduction : (Y.schemeStabilizer z).ideal.radical = CharTwo.AffineGroup.Hull.ideal (Y.stabilizer z))
+    (invariants :
+      ∀ (a : A), a ∈ G.rightInvariants (Y.stabilizer z) ↔ (CharTwo.AffineGroup.Hull.incl (Y.stabilizer z)).RightFixed a)
+    (squares :
+      CharTwo.AffineGroup.AlgebraAction.squareSet (Y.orbitAt z).range ⊆ ↑((Y.orbitAt z).comp Y.lieInvariants.val).range)
+    (equality :
+      ↑((Y.orbitAt z).comp Y.lieInvariants.val).range =
+        CharTwo.AffineGroup.AlgebraAction.squareSet (G.rightInvariants (Y.stabilizer z)))
+    (restriction : ((Y.orbitAt z).comp Y.lieInvariants.val).range ≤ (Y.orbitAt z).range)
+    (invariant : (Y.orbitAt z).range ≤ G.rightInvariants (Y.stabilizer z)) : PhaseTwo.Orbit.Chain Y z
+'PhaseTwo.Orbit.Chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AffineGroup.AlgebraAction.orbitAt : {K A B : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        [inst_3 : CommRing B] →
+          [inst_4 : Algebra K B] → {G : CharTwo.AffineGroup K A} → G.AlgebraAction B → (B →ₐ[K] K) → B →ₐ[K] A :=
+fun {K A B} [Field K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B] {G} X y =>
+  X.point ((Algebra.ofId K A).comp y) G.generic⁻¹
+'CharTwo.AffineGroup.AlgebraAction.orbitAt' depends on axioms: [propext, Quot.sound]
+def CharTwo.AffineGroup.rightInvariants : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] → (G : CharTwo.AffineGroup K A) → Subgroup (G.Point K) → Subalgebra K A :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] G J =>
+  { carrier := {a | ∀ g ∈ J, (G.rightPull g) a = a}, mul_mem' := ⋯, one_mem' := ⋯, add_mem' := ⋯, zero_mem' := ⋯,
+    algebraMap_mem' := ⋯ }
+'CharTwo.AffineGroup.rightInvariants' depends on axioms: [propext, Quot.sound]
+structure PhaseTwo.Manuscript.Integration {K A : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A]
+  [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} [IsAlgClosed K] (red : G.Reductive) : Prop
+number of parameters: 10
+fields:
+  PhaseTwo.Manuscript.Integration.unique : ∃! f, PhaseTwo.Rep.IntegrationEquivariant f ∧ PhaseTwo.Rep.IntegratesGroups f
+  PhaseTwo.Manuscript.Integration.flags : Nonempty G.Flag ∧ ∀ (F : G.Flag), Nonempty F.Data
+  PhaseTwo.Manuscript.Integration.properties : ∀ (f : CharTwo.AstraSprint.Lines.Null G → { g // g ^ 2 = 1 }),
+      PhaseTwo.Rep.IntegrationEquivariant f →
+        PhaseTwo.Rep.IntegratesGroups f →
+          Function.Bijective f ∧
+            (∀ (i : { g // g ^ 2 = 1 } → CharTwo.AstraSprint.Lines.Null G),
+                Function.RightInverse i f →
+                  ∀ (m : CharTwo.Direct.Maps G ⋯) (φ : G.FirstExt ≃ₐ[K] G.T),
+                    CharTwo.Extension.ConstantRees.IsSplitting G red φ →
+                      ∀ (y : { g // g ^ 2 = 1 }) (a : G.FirstExt),
+                        (CharTwo.AffineGroup.coneEval ↑(i y) ⋯) ↑(m.cup a) =
+                          (CharTwo.AffineGroup.involutionEval ↑y ⋯) ↑(m.tate (φ a))) ∧
+              ∀ (F : G.Flag) (d : F.Data), PhaseTwo.Manuscript.Tests red f d
+constructor:
+  PhaseTwo.Manuscript.Integration.mk {K A : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A]
+    [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} [IsAlgClosed K] {red : G.Reductive}
+    (unique : ∃! f, PhaseTwo.Rep.IntegrationEquivariant f ∧ PhaseTwo.Rep.IntegratesGroups f)
+    (flags : Nonempty G.Flag ∧ ∀ (F : G.Flag), Nonempty F.Data)
+    (properties :
+      ∀ (f : CharTwo.AstraSprint.Lines.Null G → { g // g ^ 2 = 1 }),
+        PhaseTwo.Rep.IntegrationEquivariant f →
+          PhaseTwo.Rep.IntegratesGroups f →
+            Function.Bijective f ∧
+              (∀ (i : { g // g ^ 2 = 1 } → CharTwo.AstraSprint.Lines.Null G),
+                  Function.RightInverse i f →
+                    ∀ (m : CharTwo.Direct.Maps G ⋯) (φ : G.FirstExt ≃ₐ[K] G.T),
+                      CharTwo.Extension.ConstantRees.IsSplitting G red φ →
+                        ∀ (y : { g // g ^ 2 = 1 }) (a : G.FirstExt),
+                          (CharTwo.AffineGroup.coneEval ↑(i y) ⋯) ↑(m.cup a) =
+                            (CharTwo.AffineGroup.involutionEval ↑y ⋯) ↑(m.tate (φ a))) ∧
+                ∀ (F : G.Flag) (d : F.Data), PhaseTwo.Manuscript.Tests red f d) :
+    PhaseTwo.Manuscript.Integration red
+'PhaseTwo.Manuscript.Integration' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[reducible] def CharTwo.AstraSprint.Lines.Null : {K A : Type} →
+  [inst : Field K] → [CharP K 2] → [inst_2 : CommRing A] → [inst_3 : Algebra K A] → CharTwo.AffineGroup K A → Type :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] G => { v // G.rsq v = 0 }
+'CharTwo.AstraSprint.Lines.Null' depends on axioms: [propext, Quot.sound]
+def PhaseTwo.Rep.IntegrationEquivariant : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          {G : CharTwo.AffineGroup K A} → (CharTwo.AstraSprint.Lines.Null G → { g // g ^ 2 = 1 }) → Prop :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] {G} E =>
+  ∀ (g : G.Point K) (x : CharTwo.AstraSprint.Lines.Null G), ↑(E (CharTwo.AstraSprint.Lines.tr x g)) = g * ↑(E x) * g⁻¹
+'PhaseTwo.Rep.IntegrationEquivariant' depends on axioms: [propext, Quot.sound]
+def PhaseTwo.Rep.IntegratesGroups : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [IsAlgClosed K] →
+        [inst_3 : CommRing A] →
+          [inst_4 : Algebra K A] →
+            {G : CharTwo.AffineGroup K A} → (CharTwo.AstraSprint.Lines.Null G → { g // g ^ 2 = 1 }) → Prop :=
+fun {K A} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A] {G} f =>
+  ∀ (x : CharTwo.AstraSprint.Lines.Null G),
+    ∃ φ,
+      φ.tangent (CharTwo.AstraSprint.lineArc K).tangent = ↑x ∧
+        ∀ (t : K), φ.point (CharTwo.AstraSprint.linePoint K t) = ↑(f (CharTwo.AstraSprint.Lines.scale x t))
+'PhaseTwo.Rep.IntegratesGroups' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Manuscript.Tests : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [Algebra.FiniteType K A] →
+            {G : CharTwo.AffineGroup K A} →
+              [IsAlgClosed K] →
+                G.Reductive → (CharTwo.AstraSprint.Lines.Null G → { g // g ^ 2 = 1 }) → {F : G.Flag} → F.Data → Prop :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} [IsAlgClosed K] red f {F} d =>
+  [PhaseTwo.Rep.FunctionFieldMap (G.involutionAction ⋯) (G.coneAction ⋯) ∨
+        PhaseTwo.Rep.FunctionFieldMap (G.coneAction ⋯) (G.involutionAction ⋯),
+      ∃ e,
+        ∀ (x : CharTwo.AstraSprint.Lines.Null G),
+          CharTwo.AffineGroup.involutionEval ↑(f x) ⋯ = (CharTwo.AffineGroup.coneEval ↑x ⋯).comp ↑e,
+      ∀ (x : CharTwo.AstraSprint.Lines.Null G) (v : ↥G.lie),
+        (G.model.ad ↑x) v = 0 →
+          ∀ (t : K), (CharTwo.AffineGroup.localAd ↑(f (CharTwo.AstraSprint.Lines.scale x t))) v = v,
+      CharTwo.PhaseTwo.AC.TypeAC d ∧ PhaseTwo.DerivedCover.EtaleCover (PhaseTwo.Commutator.group red),
+      PhaseTwo.DRefine.GoodAt red d (G.coneAction ⋯) ∨ PhaseTwo.DRefine.GoodAt red d (PhaseTwo.DRefine.coneAction red),
+      CharTwo.ExtensionA204.ChowObstruction.AbstractVarietyIso K G,
+      CharTwo.ExtensionA204.ChowObstruction.StableAbstractVarietyIso K G,
+      CharTwo.ExtensionA204.ChowObstruction.A1Contractible K G.Involutions,
+      PhaseTwo.DRefine.StableGood ⋯ d (PhaseTwo.DRefine.coneAction red) (PhaseTwo.DRefine.inclusion K G.Cone),
+      PhaseTwo.DRefine.GoodAt red d (PhaseTwo.DRefine.coneAction red),
+      ∃ x,
+        CharTwo.AstraSprint.TheoremD.DenseConeOrbit red x ∧
+          ∀ (v : ↥G.lie), (G.model.ad ↑x) v = 0 → (CharTwo.AffineGroup.localAd ↑(f x)) v = v].TFAE
+'PhaseTwo.Manuscript.Tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Rep.FunctionFieldMap : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        {G : CharTwo.AffineGroup K A} →
+          {B C : Type} →
+            [inst_3 : CommRing B] →
+              [inst_4 : Algebra K B] →
+                [inst_5 : CommRing C] →
+                  [inst_6 : Algebra K C] → [IsDomain B] → [IsDomain C] → G.AlgebraAction B → G.AlgebraAction C → Prop :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} {B C} [CommRing B] [Algebra K B] [CommRing C] [Algebra K C]
+    [IsDomain B] [IsDomain C] X Y =>
+  ∃ f,
+    ∀ (g : G.Point K) (b : FractionRing B), f ((PhaseTwo.Rep.fractionAct X g) b) = (PhaseTwo.Rep.fractionAct Y g) (f b)
+'PhaseTwo.Rep.FunctionFieldMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AstraSprint.TheoremD.DenseConeOrbit : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [Algebra.FiniteType K A] → {G : CharTwo.AffineGroup K A} → G.Reductive → { v // G.rsq v = 0 } → Prop :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red x =>
+  Dense
+    (Set.range fun g =>
+      { asIdeal := RingHom.ker (g.eval.comp ((G.coneAction ⋯).orbitAt (CharTwo.AffineGroup.coneEval ↑x ⋯))),
+        isPrime := ⋯ })
+'CharTwo.AstraSprint.TheoremD.DenseConeOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.PhaseTwo.AC.TypeAC : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] → [inst_2 : Algebra K A] → {G : CharTwo.AffineGroup K A} → {F : G.Flag} → F.Data → Prop :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} {F} d =>
+  ∀ (i : CharTwo.PhaseTwo.AC.Node d),
+    ∃ l,
+      i ∈ l ∧
+        l.Nodup ∧
+          CharTwo.PhaseTwo.AC.ClosedIn d Finset.univ l.toFinset ∧
+            (CharTwo.PhaseTwo.AC.CartanChain d 1 l ∨ CharTwo.PhaseTwo.AC.CartanChain d 2 l)
+'CharTwo.PhaseTwo.AC.TypeAC' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.DerivedCover.EtaleCover : {K A : Type} →
+  [inst : Field K] → [inst_1 : CommRing A] → [inst_2 : Algebra K A] → CharTwo.AffineGroup K A → Prop :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] H =>
+  ∃ R x x_1,
+    ∃ (_ : Algebra.FiniteType K R), ∃ X π, PhaseTwo.DerivedCover.SchemeCover π ∧ PhaseTwo.Etale.Certificate π.pull
+'PhaseTwo.DerivedCover.EtaleCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[reducible] def PhaseTwo.Commutator.group : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        {G : CharTwo.AffineGroup K A} →
+          [inst_3 : CharP K 2] →
+            [inst_4 : Algebra.FiniteType K A] →
+              (red : G.Reductive) → CharTwo.AffineGroup K (PhaseTwo.Commutator.equations red).Coord :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} [CharP K 2] [Algebra.FiniteType K A] red =>
+  (PhaseTwo.Commutator.equations red).scheme
+'PhaseTwo.Commutator.group' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.DerivedCover.SchemeCover {K A B : Type} [Field K] [CommRing A] [Algebra K A] [CommRing B]
+  [Algebra K B] {G : CharTwo.AffineGroup K A} {L : CharTwo.AffineGroup K B} (π : L.Hom G) : Prop
+number of parameters: 11
+fields:
+  PhaseTwo.DerivedCover.SchemeCover.reductive : L.Reductive
+  PhaseTwo.DerivedCover.SchemeCover.isogeny : CharTwo.AffineGroup.CentralIsogeny π
+  PhaseTwo.DerivedCover.SchemeCover.simply : PhaseTwo.DerivedCover.SimplyConnected L
+constructor:
+  PhaseTwo.DerivedCover.SchemeCover.mk {K A B : Type} [Field K] [CommRing A] [Algebra K A] [CommRing B] [Algebra K B]
+    {G : CharTwo.AffineGroup K A} {L : CharTwo.AffineGroup K B} {π : L.Hom G} (reductive : L.Reductive)
+    (isogeny : CharTwo.AffineGroup.CentralIsogeny π) (simply : PhaseTwo.DerivedCover.SimplyConnected L) :
+    PhaseTwo.DerivedCover.SchemeCover π
+'PhaseTwo.DerivedCover.SchemeCover' depends on axioms: [propext, Quot.sound]
+structure PhaseTwo.Etale.Certificate {K R S : Type} [Field K] [CommRing R] [CommRing S] [Algebra K R] [Algebra K S]
+  (f : R →ₐ[K] S) : Prop
+number of parameters: 9
+fields:
+  PhaseTwo.Etale.Certificate.presentation : Algebra.FinitePresentation R S
+  PhaseTwo.Etale.Certificate.lifts : PhaseTwo.Etale.Lifts f
+constructor:
+  PhaseTwo.Etale.Certificate.mk {K R S : Type} [Field K] [CommRing R] [CommRing S] [Algebra K R] [Algebra K S]
+    {f : R →ₐ[K] S} (presentation : Algebra.FinitePresentation R S) (lifts : PhaseTwo.Etale.Lifts f) :
+    PhaseTwo.Etale.Certificate f
+'PhaseTwo.Etale.Certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.DRefine.GoodAt : {K A : Type} →
+  [inst : Field K] →
+    [CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [Algebra.FiniteType K A] →
+            {G : CharTwo.AffineGroup K A} →
+              [IsAlgClosed K] →
+                {F : G.Flag} →
+                  G.Reductive →
+                    F.Data → {B : Type} → [inst_6 : CommRing B] → [inst_7 : Algebra K B] → G.AlgebraAction B → Prop :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} [IsAlgClosed K] {F} red d {B}
+    [CommRing B] [Algebra K B] Y =>
+  ∃ J, PhaseTwo.Rep.StrictToEnd J ∧ J.Rational ⋯
+'PhaseTwo.DRefine.GoodAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.DRefine.coneAction : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [inst_4 : Algebra.FiniteType K A] →
+            {G : CharTwo.AffineGroup K A} →
+              [IsAlgClosed K] → G.Reductive → G.AlgebraAction ↥(PhaseTwo.DRefine.NormalRing G.Cone) :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} [IsAlgClosed K] red =>
+  Exists.choose ⋯
+'PhaseTwo.DRefine.coneAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.DRefine.StableGood : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        {G : CharTwo.AffineGroup K A} →
+          {B C : Type} →
+            [inst_3 : CommRing B] →
+              [inst_4 : Algebra K B] →
+                [inst_5 : CommRing C] →
+                  [inst_6 : Algebra K C] →
+                    [Infinite K] → G.separating → {F : G.Flag} → F.Data → G.AlgebraAction C → (B →ₐ[K] C) → Prop :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} {B C} [CommRing B] [Algebra K B] [CommRing C] [Algebra K C]
+    [Infinite K] sep {F} d Y i =>
+  ∃ S, i.range ≤ S ∧ ∃ (hs : PhaseTwo.DRefine.Stable Y S), ∃ J, PhaseTwo.Rep.StrictToEnd J ∧ J.Rational sep
+'PhaseTwo.DRefine.StableGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.DRefine.Stable : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        {G : CharTwo.AffineGroup K A} →
+          {C : Type} → [inst_3 : CommRing C] → [inst_4 : Algebra K C] → G.AlgebraAction C → Subalgebra K C → Prop :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} {C} [CommRing C] [Algebra K C] Y S =>
+  ∀ (g : G.Point K), ∀ c ∈ S, (Y.act g) c ∈ S
+'PhaseTwo.DRefine.Stable' depends on axioms: [propext, Quot.sound]
+def CharTwo.ExtensionA204.ChowObstruction.AbstractVarietyIso : (K : Type) →
+  [inst : Field K] →
+    [CharP K 2] →
+      {A : Type} →
+        [inst_2 : CommRing A] → [inst_3 : Algebra K A] → [Algebra.FiniteType K A] → CharTwo.AffineGroup K A → Prop :=
+fun K [Field K] [CharP K 2] {A} [CommRing A] [Algebra K A] [Algebra.FiniteType K A] G =>
+  Nonempty (G.Involutions ≃ₐ[K] G.Cone)
+'CharTwo.ExtensionA204.ChowObstruction.AbstractVarietyIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Manuscript.PairedTests : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [IsAlgClosed K] →
+        [inst_3 : CommRing A] →
+          [inst_4 : Algebra K A] →
+            [Algebra.FiniteType K A] →
+              {G : CharTwo.AffineGroup K A} →
+                G.Reductive → {F : G.Flag} → F.Data → CharTwo.AstraSprint.Lines.Null G → Prop :=
+fun {K A} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red {F} d x =>
+  ∃! v,
+    ∃ n,
+      F.Implements n ↑v ∧
+        PhaseTwo.Rep.OpenCell F (↑(CharTwo.Extension.Integration.expPoint red x)) n ∧
+          have H := PhaseTwo.Rep.moving_group F n;
+          (CharTwo.AffineGroup.Hull.scheme H).Reductive ∧
+            CharTwo.AstraSprint.Levi.IsLevi (CharTwo.AffineGroup.Hull.incl H) ∧
+              PhaseTwo.DLevi.NegatedRoots d v (CharTwo.AffineGroup.Hull.incl H) ∧
+                ∀ {B : Type} [inst_6 : CommRing B] [inst_7 : Algebra K B] [inst_8 : Algebra.FiniteType K B]
+                  {L : CharTwo.AffineGroup K B} (ι : L.Hom G) (redL : L.Reductive),
+                  PhaseTwo.DLevi.NegatedRoots d v ι →
+                    CharTwo.AstraSprint.Levi.IsLevi ι ∧
+                      (∃! u,
+                          (CharTwo.AffineGroup.Hull.incl H).comp u.hom = ι ∧
+                            ι.comp u.inv = CharTwo.AffineGroup.Hull.incl H) ∧
+                        ∀ {J : L.Flag} (a : J.Data),
+                          [PhaseTwo.Rep.OpenOrbitRational red x, PhaseTwo.Rep.OpenExpIso red x,
+                              CharTwo.AstraSprint.TheoremD.FixesKernelAt red x,
+                              CharTwo.PhaseTwo.AC.TypeAC a ∧
+                                PhaseTwo.DerivedCover.EtaleCover (PhaseTwo.Commutator.group redL),
+                              PhaseTwo.DRefine.GoodAt red d (PhaseTwo.DRefine.orbitAction red x),
+                              PhaseTwo.Criteria.OrbitAbstract red x, PhaseTwo.Criteria.OrbitStable red x,
+                              PhaseTwo.Criteria.OrbitContract red x, PhaseTwo.Rep.EqualSchemeStabilizers red x,
+                              PhaseTwo.DRefine.StableGood ⋯ d (PhaseTwo.DRefine.orbitAction red x)
+                                (PhaseTwo.DRefine.inclusion K (CharTwo.AstraSprint.Orbit.Coord ⋯))].TFAE
+'PhaseTwo.Manuscript.PairedTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Rep.OpenCell : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] → {G : CharTwo.AffineGroup K A} → G.Flag → G.Point K → G.Point K → Prop :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} F y n =>
+  ∃ b ∈ F.plus, ∃ c ∈ F.plus, IsConj y (b * n * c) ∧ PhaseTwo.Rep.OpenAt F (b * n * c)
+'PhaseTwo.Rep.OpenCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.DLevi.NegatedRoots : {K A B : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        {G : CharTwo.AffineGroup K A} →
+          [inst_3 : CommRing B] →
+            [inst_4 : Algebra K B] →
+              {L : CharTwo.AffineGroup K B} → {F : G.Flag} → F.Data → (F.P ≃ₗ[ℤ] F.P) → L.Hom G → Prop :=
+fun {K A B} [Field K] [CommRing A] [Algebra K A] {G} [CommRing B] [Algebra K B] {L} {F} d w ι =>
+  ι.ClosedImmersion ∧
+    F.T.τ.range ≤ ι.point.range ∧
+      ∀ (β : F.P), (β ≠ 0 ∧ ∃ u, u ≠ 0 ∧ F.T.Weight β (ι.tangent u)) ↔ β ∈ d.signedRoots ∧ w β = -β
+'PhaseTwo.DLevi.NegatedRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Rep.OpenOrbitRational : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [IsAlgClosed K] →
+        [inst_3 : CommRing A] →
+          [inst_4 : Algebra K A] →
+            [Algebra.FiniteType K A] →
+              {G : CharTwo.AffineGroup K A} → G.Reductive → CharTwo.AstraSprint.Lines.Null G → Prop :=
+fun {K A} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red x =>
+  PhaseTwo.Rep.OpenRationalMap (PhaseTwo.Orbit.groupAction red x) (PhaseTwo.Orbit.groupPoint red x)
+      (CharTwo.AstraSprint.Orbit.closureAction ⋯ ⋯) (CharTwo.AstraSprint.Orbit.atRep ⋯) ∨
+    PhaseTwo.Rep.OpenRationalMap (CharTwo.AstraSprint.Orbit.closureAction ⋯ ⋯) (CharTwo.AstraSprint.Orbit.atRep ⋯)
+      (PhaseTwo.Orbit.groupAction red x) (PhaseTwo.Orbit.groupPoint red x)
+'PhaseTwo.Rep.OpenOrbitRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Rep.OpenExpIso : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [IsAlgClosed K] →
+        [inst_3 : CommRing A] →
+          [inst_4 : Algebra K A] →
+            [Algebra.FiniteType K A] →
+              {G : CharTwo.AffineGroup K A} → G.Reductive → CharTwo.AstraSprint.Lines.Null G → Prop :=
+fun {K A} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red x =>
+  ∃ p q,
+    PhaseTwo.Rep.orbit_inverse p q ∧
+      PhaseTwo.Rep.orbit_inverse q p ∧
+        ∀ (v : (PhaseTwo.Rep.lieOpen red x).obj K) (z : CharTwo.AstraSprint.Lines.Null G),
+          (↑v).comp (CharTwo.AstraSprint.Orbit.quotient ⋯) = CharTwo.AffineGroup.coneEval ↑z ⋯ →
+            (↑(p.app v)).comp (PhaseTwo.Orbit.groupRes red x) =
+              CharTwo.AffineGroup.involutionEval ↑(CharTwo.Extension.Integration.expPoint red z) ⋯
+'PhaseTwo.Rep.OpenExpIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.AstraSprint.TheoremD.FixesKernelAt : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [IsAlgClosed K] →
+        [inst_3 : CommRing A] →
+          [inst_4 : Algebra K A] →
+            [Algebra.FiniteType K A] → {G : CharTwo.AffineGroup K A} → G.Reductive → { v // G.rsq v = 0 } → Prop :=
+fun {K A} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red x =>
+  ∀ (v : ↥G.lie),
+    (G.model.ad ↑x) v = 0 → (CharTwo.AffineGroup.localAd ↑(CharTwo.Extension.Integration.expPoint red x)) v = v
+'CharTwo.AstraSprint.TheoremD.FixesKernelAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure PhaseTwo.Manuscript.Refinements {K A : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A]
+  [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} [IsAlgClosed K] (red : G.Reductive) : Prop
+number of parameters: 10
+fields:
+  PhaseTwo.Manuscript.Refinements.frobenius : ∀ (f : CharTwo.AstraSprint.Lines.Null G → { g // g ^ 2 = 1 }),
+      PhaseTwo.Rep.IntegrationEquivariant f →
+        PhaseTwo.Rep.IntegratesGroups f →
+          (∀ (x : CharTwo.AstraSprint.Lines.Null G),
+              (CharTwo.AffineGroup.coneEval ↑x ⋯).comp (PhaseTwo.Criteria.after_exp red) =
+                (CharTwo.AffineGroup.involutionEval ↑(f x) ⋯).comp (CharTwo.Relative.pull K G.Involutions)) ∧
+            ∀ (i : { g // g ^ 2 = 1 } → CharTwo.AstraSprint.Lines.Null G),
+              Function.RightInverse i f →
+                ∀ (y : { g // g ^ 2 = 1 }),
+                  (CharTwo.AffineGroup.involutionEval ↑y ⋯).comp (PhaseTwo.Criteria.after_psi red) =
+                    (CharTwo.AffineGroup.coneEval ↑(i y) ⋯).comp (CharTwo.Relative.pull K G.Cone)
+  PhaseTwo.Manuscript.Refinements.point : ∀ (x : CharTwo.AstraSprint.Lines.Null G),
+      (∀ (t : K), PhaseTwo.DLine.FixesAt red x t) ↔ CharTwo.AstraSprint.TheoremD.FixesKernelAt red x
+  PhaseTwo.Manuscript.Refinements.affine : ∀ (j : ℕ),
+      CharTwo.ExtensionA204.ChowObstruction.AbstractVarietyIso K G ↔
+        Nonempty (MvPolynomial (Fin j) G.Involutions ≃ₐ[K] MvPolynomial (Fin j) G.Cone)
+  PhaseTwo.Manuscript.Refinements.normalized : ∀ (x : CharTwo.AstraSprint.Lines.Null G) (j : ℕ),
+      PhaseTwo.Criteria.OrbitAbstract red x ↔
+        Nonempty
+          (MvPolynomial (Fin j)
+              ↥(integralClosure (PhaseTwo.Orbit.GroupCoord red x)
+                  (FractionRing (PhaseTwo.Orbit.GroupCoord red x))) ≃ₐ[K]
+            MvPolynomial (Fin j)
+              ↥(integralClosure (CharTwo.AstraSprint.Orbit.Coord ⋯) (FractionRing (CharTwo.AstraSprint.Orbit.Coord ⋯))))
+constructor:
+  PhaseTwo.Manuscript.Refinements.mk {K A : Type} [Field K] [CharP K 2] [CommRing A] [Algebra K A]
+    [Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A} [IsAlgClosed K] {red : G.Reductive}
+    (frobenius :
+      ∀ (f : CharTwo.AstraSprint.Lines.Null G → { g // g ^ 2 = 1 }),
+        PhaseTwo.Rep.IntegrationEquivariant f →
+          PhaseTwo.Rep.IntegratesGroups f →
+            (∀ (x : CharTwo.AstraSprint.Lines.Null G),
+                (CharTwo.AffineGroup.coneEval ↑x ⋯).comp (PhaseTwo.Criteria.after_exp red) =
+                  (CharTwo.AffineGroup.involutionEval ↑(f x) ⋯).comp (CharTwo.Relative.pull K G.Involutions)) ∧
+              ∀ (i : { g // g ^ 2 = 1 } → CharTwo.AstraSprint.Lines.Null G),
+                Function.RightInverse i f →
+                  ∀ (y : { g // g ^ 2 = 1 }),
+                    (CharTwo.AffineGroup.involutionEval ↑y ⋯).comp (PhaseTwo.Criteria.after_psi red) =
+                      (CharTwo.AffineGroup.coneEval ↑(i y) ⋯).comp (CharTwo.Relative.pull K G.Cone))
+    (point :
+      ∀ (x : CharTwo.AstraSprint.Lines.Null G),
+        (∀ (t : K), PhaseTwo.DLine.FixesAt red x t) ↔ CharTwo.AstraSprint.TheoremD.FixesKernelAt red x)
+    (affine :
+      ∀ (j : ℕ),
+        CharTwo.ExtensionA204.ChowObstruction.AbstractVarietyIso K G ↔
+          Nonempty (MvPolynomial (Fin j) G.Involutions ≃ₐ[K] MvPolynomial (Fin j) G.Cone))
+    (normalized :
+      ∀ (x : CharTwo.AstraSprint.Lines.Null G) (j : ℕ),
+        PhaseTwo.Criteria.OrbitAbstract red x ↔
+          Nonempty
+            (MvPolynomial (Fin j)
+                ↥(integralClosure (PhaseTwo.Orbit.GroupCoord red x)
+                    (FractionRing (PhaseTwo.Orbit.GroupCoord red x))) ≃ₐ[K]
+              MvPolynomial (Fin j)
+                ↥(integralClosure (CharTwo.AstraSprint.Orbit.Coord ⋯)
+                    (FractionRing (CharTwo.AstraSprint.Orbit.Coord ⋯))))) :
+    PhaseTwo.Manuscript.Refinements red
+'PhaseTwo.Manuscript.Refinements' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.DLine.FixesAt : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        {G : CharTwo.AffineGroup K A} →
+          [inst_3 : CharP K 2] →
+            [IsAlgClosed K] → [Algebra.FiniteType K A] → G.Reductive → CharTwo.AstraSprint.Lines.Null G → K → Prop :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} [CharP K 2] [IsAlgClosed K] [Algebra.FiniteType K A] red x t =>
+  ∀ (v : ↥G.lie),
+    (G.model.ad ↑x) v = 0 →
+      (CharTwo.AffineGroup.localAd ((PhaseTwo.DLine.curve red x).point (CharTwo.AstraSprint.linePoint K t))) v = v
+'PhaseTwo.DLine.FixesAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.DRefine.orbitAction : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [inst_4 : Algebra.FiniteType K A] →
+            {G : CharTwo.AffineGroup K A} →
+              [IsAlgClosed K] →
+                G.Reductive →
+                  (x : CharTwo.AstraSprint.Lines.Null G) →
+                    G.AlgebraAction ↥(PhaseTwo.DRefine.NormalRing (CharTwo.AstraSprint.Orbit.Coord ⋯)) :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} [IsAlgClosed K] red x =>
+  Exists.choose ⋯
+'PhaseTwo.DRefine.orbitAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Criteria.OrbitAbstract : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [IsAlgClosed K] →
+        [inst_3 : CommRing A] →
+          [inst_4 : Algebra K A] →
+            [Algebra.FiniteType K A] →
+              {G : CharTwo.AffineGroup K A} → G.Reductive → CharTwo.AstraSprint.Lines.Null G → Prop :=
+fun {K A} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red x =>
+  Nonempty
+    (↥(integralClosure (PhaseTwo.Orbit.GroupCoord red x) (FractionRing (PhaseTwo.Orbit.GroupCoord red x))) ≃ₐ[K]
+      ↥(integralClosure (CharTwo.AstraSprint.Orbit.Coord ⋯) (FractionRing (CharTwo.AstraSprint.Orbit.Coord ⋯))))
+'PhaseTwo.Criteria.OrbitAbstract' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.ExtensionA204.ChowObstruction.StableAbstractVarietyIso : (K : Type) →
+  [inst : Field K] →
+    [CharP K 2] →
+      {A : Type} →
+        [inst_2 : CommRing A] → [inst_3 : Algebra K A] → [Algebra.FiniteType K A] → CharTwo.AffineGroup K A → Prop :=
+fun K [Field K] [CharP K 2] {A} [CommRing A] [Algebra K A] [Algebra.FiniteType K A] G =>
+  ∃ j, Nonempty (MvPolynomial (Fin j) G.Involutions ≃ₐ[K] MvPolynomial (Fin j) G.Cone)
+'CharTwo.ExtensionA204.ChowObstruction.StableAbstractVarietyIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+def PhaseTwo.Criteria.OrbitStable : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [IsAlgClosed K] →
+        [inst_3 : CommRing A] →
+          [inst_4 : Algebra K A] →
+            [Algebra.FiniteType K A] →
+              {G : CharTwo.AffineGroup K A} → G.Reductive → CharTwo.AstraSprint.Lines.Null G → Prop :=
+fun {K A} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red x =>
+  ∃ j,
+    Nonempty
+      (MvPolynomial (Fin j)
+          ↥(integralClosure (PhaseTwo.Orbit.GroupCoord red x) (FractionRing (PhaseTwo.Orbit.GroupCoord red x))) ≃ₐ[K]
+        MvPolynomial (Fin j)
+          ↥(integralClosure (CharTwo.AstraSprint.Orbit.Coord ⋯) (FractionRing (CharTwo.AstraSprint.Orbit.Coord ⋯))))
+'PhaseTwo.Criteria.OrbitStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+def CharTwo.ExtensionA204.ChowObstruction.A1Contractible : (K R : Type) →
+  [inst : Field K] → [inst_1 : CommRing R] → [Algebra K R] → Prop :=
+fun K R [Field K] [CommRing R] [Algebra K R] =>
+  ∃ c pt,
+    (AlgHom.restrictScalars K (Polynomial.aeval 1)).comp c = AlgHom.id K R ∧
+      (AlgHom.restrictScalars K (Polynomial.aeval 0)).comp c = (Algebra.ofId K R).comp pt
+'CharTwo.ExtensionA204.ChowObstruction.A1Contractible' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Criteria.OrbitContract : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [IsAlgClosed K] →
+        [inst_3 : CommRing A] →
+          [inst_4 : Algebra K A] →
+            [Algebra.FiniteType K A] →
+              {G : CharTwo.AffineGroup K A} → G.Reductive → CharTwo.AstraSprint.Lines.Null G → Prop :=
+fun {K A} [Field K] [CharP K 2] [IsAlgClosed K] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red x =>
+  CharTwo.ExtensionA204.ChowObstruction.A1Contractible K
+    ↥(integralClosure (PhaseTwo.Orbit.GroupCoord red x) (FractionRing (PhaseTwo.Orbit.GroupCoord red x)))
+'PhaseTwo.Criteria.OrbitContract' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.DerivedCover.Absolute : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CommRing A] →
+      [inst_2 : Algebra K A] →
+        {G : CharTwo.AffineGroup K A} → [CharP K 2] → [Algebra.FiniteType K A] → G.Reductive → Prop :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] {G} [CharP K 2] [Algebra.FiniteType K A] red =>
+  PhaseTwo.DerivedCover.TypeACOnly (G.extendField (AlgebraicClosure K)) ∧
+    PhaseTwo.DerivedCover.GroundCover (PhaseTwo.Commutator.group red)
+'PhaseTwo.DerivedCover.Absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.DerivedCover.TypeACOnly : {K A : Type} →
+  [inst : Field K] → [inst_1 : CommRing A] → [inst_2 : Algebra K A] → CharTwo.AffineGroup K A → Prop :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] G => ∀ (F : G.Flag) (d : F.Data), CharTwo.PhaseTwo.AC.TypeAC d
+'PhaseTwo.DerivedCover.TypeACOnly' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.DerivedCover.GroundCover : {K A : Type} →
+  [inst : Field K] → [inst_1 : CommRing A] → [inst_2 : Algebra K A] → CharTwo.AffineGroup K A → Prop :=
+fun {K A} [Field K] [CommRing A] [Algebra K A] H =>
+  ∃ R x x_1,
+    ∃ (_ : Algebra.FiniteType K R),
+      ∃ X π,
+        PhaseTwo.DerivedCover.SchemeCover π ∧
+          PhaseTwo.Etale.Certificate π.pull ∧ PhaseTwo.DerivedCover.SimplyConnected (X.extendField (AlgebraicClosure K))
+'PhaseTwo.DerivedCover.GroundCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.DerivedCover.SimplyConnected : {K B : Type} →
+  [inst : Field K] → [inst_1 : CommRing B] → [inst_2 : Algebra K B] → CharTwo.AffineGroup K B → Prop :=
+fun {K B} [Field K] [CommRing B] [Algebra K B] L =>
+  ∀ ⦃U : Type⦄ [inst_3 : CommRing U] [inst_4 : Algebra K U] [Algebra.FiniteType K U] ⦃Y : CharTwo.AffineGroup K U⦄
+    (ρ : Y.Hom L), Y.Reductive → CharTwo.AffineGroup.CentralIsogeny ρ → ∃ e, e.hom = ρ
+'PhaseTwo.DerivedCover.SimplyConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Criteria.after_exp : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [inst_4 : Algebra.FiniteType K A] →
+            {G : CharTwo.AffineGroup K A} → G.Reductive → CharTwo.Relative.Twist K G.Involutions →ₐ[K] G.Cone :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red =>
+  (G.coneAction ⋯).firstInvariants.val.comp
+    (((↑red.extEvaluation).comp ↑(PhaseTwo.splitting red).symm).comp
+      ((↑red.tateEvaluation.symm).comp (PhaseTwo.Criteria.frobenius_invariants (G.involutionAction ⋯))))
+'PhaseTwo.Criteria.after_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PhaseTwo.Criteria.after_psi : {K A : Type} →
+  [inst : Field K] →
+    [inst_1 : CharP K 2] →
+      [inst_2 : CommRing A] →
+        [inst_3 : Algebra K A] →
+          [inst_4 : Algebra.FiniteType K A] →
+            {G : CharTwo.AffineGroup K A} → G.Reductive → CharTwo.Relative.Twist K G.Cone →ₐ[K] G.Involutions :=
+fun {K A} [Field K] [CharP K 2] [CommRing A] [Algebra K A] [Algebra.FiniteType K A] {G} red =>
+  (G.involutionAction ⋯).firstInvariants.val.comp
+    (((↑red.tateEvaluation).comp ↑(PhaseTwo.splitting red)).comp
+      ((↑red.extEvaluation.symm).comp (PhaseTwo.Criteria.frobenius_invariants (G.coneAction ⋯))))
+'PhaseTwo.Criteria.after_psi' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,257 @@
+theorem PhaseTwo.Manuscript.main.{u} (K : Type 0) :
+  forall [inst._@.PhaseTwo.ManuscriptArticle.868829758._hygCtx._hyg.3 : Field K]
+    [inst._@.PhaseTwo.ManuscriptArticle.868829758._hygCtx._hyg.6 : CharP K (OfNat.ofNat 2)],
+  PhaseTwo.Manuscript.Statements K :=
+  _
+
+theorem PhaseTwo.Manuscript.theoremA.{u} (K : Type 0) :
+  forall [inst._@.PhaseTwo.ManuscriptAB.2210848711._hygCtx._hyg.3 : Field K]
+    [inst._@.PhaseTwo.ManuscriptAB.2210848711._hygCtx._hyg.6 : CharP K (OfNat.ofNat 2)],
+  PhaseTwo.Manuscript.Evaluation K :=
+  _
+
+theorem PhaseTwo.Manuscript.geometric_torus :
+  forall {K A B : Type 0} [inst._@.PhaseTwo.ManuscriptLevi.3521114161._hygCtx._hyg.6 : Field K]
+    [inst._@.PhaseTwo.ManuscriptLevi.3521114161._hygCtx._hyg.9 : CommRing A]
+    [inst._@.PhaseTwo.ManuscriptLevi.3521114161._hygCtx._hyg.12 : Algebra K A]
+    [inst._@.PhaseTwo.ManuscriptLevi.3521114161._hygCtx._hyg.16 : CommRing B]
+    [inst._@.PhaseTwo.ManuscriptLevi.3521114161._hygCtx._hyg.19 : Algebra K B] {G : CharTwo.AffineGroup K A}
+    {L : CharTwo.AffineGroup K B} {ι : CharTwo.AffineGroup.Hom L G}
+    [inst._@.PhaseTwo.ManuscriptLevi.3521114161._hygCtx._hyg.56 : CharP K (OfNat.ofNat 2)]
+    [inst._@.PhaseTwo.ManuscriptLevi.3521114161._hygCtx._hyg.60 : Algebra.FiniteType K A]
+    [inst._@.PhaseTwo.ManuscriptLevi.3521114161._hygCtx._hyg.64 : Algebra.FiniteType K B],
+  CharTwo.AffineGroup.Reductive G → Iff (PhaseTwo.ABComplement.Geometric ι)
+    (Exists
+      (fun (s : Nat) =>
+      Exists
+        (fun (T : CharTwo.AffineGroup.Torus (CharTwo.AffineGroup.extendField G (AlgebraicClosure K)) s) =>
+        PhaseTwo.ABReview.IsCentralizer (CharTwo.AffineGroup.Hom.scalarExtension ι (AlgebraicClosure K))
+          (CharTwo.AffineGroup.Hull.incl (MonoidHom.range (CharTwo.AffineGroup.Torus.τ T)))))) :=
+  _
+
+theorem PhaseTwo.Manuscript.leviTests :
+  forall {K A : Type 0} [inst._@.PhaseTwo.ManuscriptWitnesses.2806412785._hygCtx._hyg.4 : Field K]
+    [inst._@.PhaseTwo.ManuscriptWitnesses.2806412785._hygCtx._hyg.7 : CharP K (OfNat.ofNat 2)]
+    [inst._@.PhaseTwo.ManuscriptWitnesses.2806412785._hygCtx._hyg.11 : CommRing A]
+    [inst._@.PhaseTwo.ManuscriptWitnesses.2806412785._hygCtx._hyg.14 : Algebra K A]
+    [inst._@.PhaseTwo.ManuscriptWitnesses.2806412785._hygCtx._hyg.18 : Algebra.FiniteType K A]
+    {G : CharTwo.AffineGroup K A},
+  CharTwo.AffineGroup.Reductive G → PhaseTwo.Manuscript.LeviTests G :=
+  _
+
+theorem PhaseTwo.Manuscript.theoremB (K : Type 0) :
+  forall [inst._@.PhaseTwo.ManuscriptAB.3879483214._hygCtx._hyg.3 : Field K]
+    [inst._@.PhaseTwo.ManuscriptAB.3879483214._hygCtx._hyg.6 : CharP K (OfNat.ofNat 2)]
+    [inst._@.PhaseTwo.ManuscriptAB.3879483214._hygCtx._hyg.10 : IsAlgClosed K],
+  PhaseTwo.Manuscript.Weights K :=
+  _
+
+theorem PhaseTwo.Manuscript.theoremC.{u} :
+  forall {K A : Type 0} [inst._@.PhaseTwo.ManuscriptC.110981761._hygCtx._hyg.4 : Field K]
+    [inst._@.PhaseTwo.ManuscriptC.110981761._hygCtx._hyg.7 : CharP K (OfNat.ofNat 2)]
+    [inst._@.PhaseTwo.ManuscriptC.110981761._hygCtx._hyg.11 : IsAlgClosed K]
+    [inst._@.PhaseTwo.ManuscriptC.110981761._hygCtx._hyg.14 : CommRing A]
+    [inst._@.PhaseTwo.ManuscriptC.110981761._hygCtx._hyg.17 : Algebra K A]
+    [inst._@.PhaseTwo.ManuscriptC.110981761._hygCtx._hyg.21 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A}
+    (red : CharTwo.AffineGroup.Reductive G),
+  And (Nonempty (CharTwo.AffineGroup.Flag G))
+    (forall (F : CharTwo.AffineGroup.Flag G),
+    And (Nonempty (CharTwo.AffineGroup.Flag.Data F))
+      (forall (d : CharTwo.AffineGroup.Flag.Data F), PhaseTwo.Manuscript.Closures _ d)) :=
+  _
+
+theorem PhaseTwo.Manuscript.allLocal :
+  forall {K A : Type 0} [inst._@.PhaseTwo.ManuscriptWitnesses.2666439552._hygCtx._hyg.4 : Field K]
+    [inst._@.PhaseTwo.ManuscriptWitnesses.2666439552._hygCtx._hyg.7 : CharP K (OfNat.ofNat 2)]
+    [inst._@.PhaseTwo.ManuscriptWitnesses.2666439552._hygCtx._hyg.11 : CommRing A]
+    [inst._@.PhaseTwo.ManuscriptWitnesses.2666439552._hygCtx._hyg.14 : Algebra K A]
+    [inst._@.PhaseTwo.ManuscriptWitnesses.2666439552._hygCtx._hyg.18 : Algebra.FiniteType K A]
+    {G : CharTwo.AffineGroup K A} [inst._@.PhaseTwo.ManuscriptWitnesses.2666439552._hygCtx._hyg.25 : IsAlgClosed K]
+    (red : CharTwo.AffineGroup.Reductive G),
+  PhaseTwo.Manuscript.AllLocal _ :=
+  _
+
+theorem PhaseTwo.theoremC_hilbert :
+  forall {K A : Type 0} [inst._@.PhaseTwo.CHilbert.2178478415._hygCtx._hyg.4 : Field K]
+    [inst._@.PhaseTwo.CHilbert.2178478415._hygCtx._hyg.7 : CharP K (OfNat.ofNat 2)]
+    [inst._@.PhaseTwo.CHilbert.2178478415._hygCtx._hyg.11 : IsAlgClosed K]
+    [inst._@.PhaseTwo.CHilbert.2178478415._hygCtx._hyg.14 : CommRing A]
+    [inst._@.PhaseTwo.CHilbert.2178478415._hygCtx._hyg.17 : Algebra K A]
+    [inst._@.PhaseTwo.CHilbert.2178478415._hygCtx._hyg.21 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A}
+    {red : CharTwo.AffineGroup.Reductive G} {x x₀ : CharTwo.AstraSprint.Lines.Null G}
+    {c : AlgHom K (PhaseTwo.Orbit.GroupCoord _ x) K} {Lx : AlgHom K (CharTwo.AstraSprint.Orbit.Coord _) K},
+  Eq (AlgHom.comp c (PhaseTwo.Span.groupRestrict _ x))
+      (CharTwo.AffineGroup.Point.eval (Subtype.val (CharTwo.Extension.Integration.expPoint _ x₀))) →
+  Eq (AlgHom.comp Lx (PhaseTwo.Span.lieRestrict x))
+      (CharTwo.Restricted.atVector (CharTwo.AffineGroup.model G) (Subtype.val x₀)) →
+  (let m : Ideal (PhaseTwo.Orbit.GroupCoord _ x) := RingHom.ker c;
+  let n : Ideal (CharTwo.AstraSprint.Orbit.Coord _) := RingHom.ker Lx;
+  And
+    (forall (q : Nat),
+    And (LE.le (PhaseTwo.Multiplicity.localLength n q) (PhaseTwo.Multiplicity.localLength m q))
+      (Ne (PhaseTwo.Multiplicity.localLength m q) Top.top))
+    (Exists
+      (fun (d : Nat) =>
+      Exists
+        (fun (e : Nat) =>
+        Exists
+          (fun (p : Polynomial Rat) =>
+          Exists
+            (fun (r : Polynomial Rat) =>
+            And (PhaseTwo.Multiplicity.IsLengthPolynomial m p)
+              (And (PhaseTwo.Multiplicity.IsLengthPolynomial n r)
+                (And (Eq (ringKrullDim (Localization.AtPrime m)) (Nat.cast d))
+                  (And (Eq (ringKrullDim (Localization.AtPrime n)) (Nat.cast d))
+                    (And (Eq (Polynomial.natDegree p) d)
+                      (And (Eq (Polynomial.natDegree r) d)
+                        (And (LT.lt (OfNat.ofNat 0) e)
+                          (And (Eq (HMul.hMul (Nat.cast (Nat.factorial d)) (Polynomial.leadingCoeff p)) (Nat.cast e))
+                            (And (Eq (HMul.hMul (Nat.cast (Nat.factorial d)) (Polynomial.leadingCoeff r)) (Nat.cast e))
+                              (And (Eq (PhaseTwo.Multiplicity.multiplicity K m) e)
+                                (Eq (PhaseTwo.Multiplicity.multiplicity K n) e)))))))))))))))) :=
+  _
+
+theorem PhaseTwo.Manuscript.theoremD :
+  forall {K A : Type 0} [inst._@.PhaseTwo.ManuscriptD.1416469899._hygCtx._hyg.4 : Field K]
+    [inst._@.PhaseTwo.ManuscriptD.1416469899._hygCtx._hyg.7 : CharP K (OfNat.ofNat 2)]
+    [inst._@.PhaseTwo.ManuscriptD.1416469899._hygCtx._hyg.11 : CommRing A]
+    [inst._@.PhaseTwo.ManuscriptD.1416469899._hygCtx._hyg.14 : Algebra K A]
+    [inst._@.PhaseTwo.ManuscriptD.1416469899._hygCtx._hyg.18 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A}
+    [inst._@.PhaseTwo.ManuscriptD.1416469899._hygCtx._hyg.25 : IsAlgClosed K] (red : CharTwo.AffineGroup.Reductive G),
+  PhaseTwo.Manuscript.Integration _ :=
+  _
+
+theorem PhaseTwo.Manuscript.pullback :
+  forall {K A : Type 0} [inst._@.PhaseTwo.ManuscriptD.442832892._hygCtx._hyg.4 : Field K]
+    [inst._@.PhaseTwo.ManuscriptD.442832892._hygCtx._hyg.7 : CharP K (OfNat.ofNat 2)]
+    [inst._@.PhaseTwo.ManuscriptD.442832892._hygCtx._hyg.11 : CommRing A]
+    [inst._@.PhaseTwo.ManuscriptD.442832892._hygCtx._hyg.14 : Algebra K A]
+    [inst._@.PhaseTwo.ManuscriptD.442832892._hygCtx._hyg.18 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A}
+    [inst._@.PhaseTwo.ManuscriptD.442832892._hygCtx._hyg.25 : IsAlgClosed K]
+    {f :
+      CharTwo.AstraSprint.Lines.Null G → Subtype
+        (fun (g : CharTwo.AffineGroup.Point G K) => Eq (HPow.hPow g (OfNat.ofNat 2)) (OfNat.ofNat 1))}
+    (red : CharTwo.AffineGroup.Reductive G) (he : PhaseTwo.Rep.IntegrationEquivariant f)
+    (hl : PhaseTwo.Rep.IntegratesGroups f)
+    (i :
+      Subtype (fun (g : CharTwo.AffineGroup.Point G K) => Eq (HPow.hPow g (OfNat.ofNat 2)) (OfNat.ofNat 1)) →
+      CharTwo.AstraSprint.Lines.Null G) (hi : Function.RightInverse i f) (m : CharTwo.Direct.Maps G _)
+    (φ : AlgEquiv K (CharTwo.AffineGroup.FirstExt G) (CharTwo.AffineGroup.T G)),
+  CharTwo.Extension.ConstantRees.IsSplitting G _ φ → (forall (y :
+      Subtype (fun (g : CharTwo.AffineGroup.Point G K) => Eq (HPow.hPow g (OfNat.ofNat 2)) (OfNat.ofNat 1)))
+    (a : CharTwo.AffineGroup.FirstExt G),
+  Eq
+    (DFunLike.coe (CharTwo.AffineGroup.coneEval (Subtype.val (i y)) _)
+      (Subtype.val (DFunLike.coe (CharTwo.Direct.Maps.cup m) a)))
+    (DFunLike.coe (CharTwo.AffineGroup.involutionEval (Subtype.val y) _)
+      (Subtype.val (DFunLike.coe (CharTwo.Direct.Maps.tate m) (DFunLike.coe φ a))))) :=
+  _
+
+theorem PhaseTwo.DLevi.all_orbits :
+  forall {K A : Type 0} [inst._@.PhaseTwo.DLeviAll.3122642697._hygCtx._hyg.6 : Field K]
+    [inst._@.PhaseTwo.DLeviAll.3122642697._hygCtx._hyg.9 : CharP K (OfNat.ofNat 2)]
+    [inst._@.PhaseTwo.DLeviAll.3122642697._hygCtx._hyg.13 : IsAlgClosed K]
+    [inst._@.PhaseTwo.DLeviAll.3122642697._hygCtx._hyg.16 : CommRing A]
+    [inst._@.PhaseTwo.DLeviAll.3122642697._hygCtx._hyg.19 : Algebra K A]
+    [inst._@.PhaseTwo.DLeviAll.3122642697._hygCtx._hyg.23 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A}
+    {F : CharTwo.AffineGroup.Flag G} (red : CharTwo.AffineGroup.Reductive G) (d : CharTwo.AffineGroup.Flag.Data F)
+    (x : CharTwo.AstraSprint.Lines.Null G),
+  ExistsUnique
+    (fun (v : LinearEquiv (RingHom.id Int) (CharTwo.AffineGroup.Flag.P F) (CharTwo.AffineGroup.Flag.P F)) =>
+    Exists
+      (fun (n : CharTwo.AffineGroup.Point G K) =>
+      And (CharTwo.AffineGroup.Flag.Implements F n (LinearEquiv.toLinearMap v))
+        (And (PhaseTwo.Rep.OpenCell F (Subtype.val (CharTwo.Extension.Integration.expPoint _ x)) n)
+          (let H : Subgroup (CharTwo.AffineGroup.Point G K) := PhaseTwo.Rep.moving_group F n;
+          And (CharTwo.AffineGroup.Reductive (CharTwo.AffineGroup.Hull.scheme H))
+            (And (CharTwo.AstraSprint.Levi.IsLevi (CharTwo.AffineGroup.Hull.incl H))
+              (And (PhaseTwo.DLevi.NegatedRoots d v (CharTwo.AffineGroup.Hull.incl H))
+                (forall {B : Type 0} [inst._@.PhaseTwo.DLeviAll.3122642697._hygCtx._hyg.184 : CommRing B]
+                  [inst._@.PhaseTwo.DLeviAll.3122642697._hygCtx._hyg.187 : Algebra K B]
+                  [inst._@.PhaseTwo.DLeviAll.3122642697._hygCtx._hyg.191 : Algebra.FiniteType K B]
+                  {L : CharTwo.AffineGroup K B} (ι : CharTwo.AffineGroup.Hom L G)
+                  (redL : CharTwo.AffineGroup.Reductive L),
+                PhaseTwo.DLevi.NegatedRoots d v ι → And (CharTwo.AstraSprint.Levi.IsLevi ι)
+                  (And
+                    (ExistsUnique
+                      (fun (u : CharTwo.AffineGroup.Isomorphism L (CharTwo.AffineGroup.Hull.scheme H)) =>
+                      And
+                        (Eq
+                          (CharTwo.AffineGroup.Hom.comp (CharTwo.AffineGroup.Hull.incl H)
+                            (CharTwo.AffineGroup.Isomorphism.hom u)) ι)
+                        (Eq (CharTwo.AffineGroup.Hom.comp ι (CharTwo.AffineGroup.Isomorphism.inv u))
+                          (CharTwo.AffineGroup.Hull.incl H))))
+                    (forall {J : CharTwo.AffineGroup.Flag L} (a : CharTwo.AffineGroup.Flag.Data J),
+                    List.TFAE
+                      (List.cons (PhaseTwo.Rep.OpenOrbitRational _ x)
+                        (List.cons (PhaseTwo.Rep.OpenExpIso _ x)
+                          (List.cons (CharTwo.AstraSprint.TheoremD.FixesKernelAt _ x)
+                            (List.cons
+                              (And (CharTwo.PhaseTwo.AC.TypeAC a)
+                                (PhaseTwo.DerivedCover.EtaleCover (PhaseTwo.Commutator.group _)))
+                              (List.cons (PhaseTwo.DRefine.GoodAt _ d (PhaseTwo.DRefine.orbitAction _ x))
+                                (List.cons (PhaseTwo.Criteria.OrbitAbstract _ x)
+                                  (List.cons (PhaseTwo.Criteria.OrbitStable _ x)
+                                    (List.cons (PhaseTwo.Criteria.OrbitContract _ x)
+                                      (List.cons (PhaseTwo.Rep.EqualSchemeStabilizers _ x)
+                                        (List.cons
+                                          (PhaseTwo.DRefine.StableGood _ d (PhaseTwo.DRefine.orbitAction _ x)
+                                            (PhaseTwo.DRefine.inclusion K (CharTwo.AstraSprint.Orbit.Coord _)))
+                                          List.nil))))))))))))))))))) :=
+  _
+
+theorem PhaseTwo.Manuscript.refinements :
+  forall {K A : Type 0} [inst._@.PhaseTwo.ManuscriptRefinements.2283995532._hygCtx._hyg.4 : Field K]
+    [inst._@.PhaseTwo.ManuscriptRefinements.2283995532._hygCtx._hyg.7 : CharP K (OfNat.ofNat 2)]
+    [inst._@.PhaseTwo.ManuscriptRefinements.2283995532._hygCtx._hyg.11 : CommRing A]
+    [inst._@.PhaseTwo.ManuscriptRefinements.2283995532._hygCtx._hyg.14 : Algebra K A]
+    [inst._@.PhaseTwo.ManuscriptRefinements.2283995532._hygCtx._hyg.18 : Algebra.FiniteType K A]
+    {G : CharTwo.AffineGroup K A} [inst._@.PhaseTwo.ManuscriptRefinements.2283995532._hygCtx._hyg.25 : IsAlgClosed K]
+    (red : CharTwo.AffineGroup.Reductive G),
+  PhaseTwo.Manuscript.Refinements _ :=
+  _
+
+theorem PhaseTwo.Manuscript.theoremD_field :
+  forall {K A : Type 0} [inst._@.PhaseTwo.ManuscriptD.2827017137._hygCtx._hyg.4 : Field K]
+    [inst._@.PhaseTwo.ManuscriptD.2827017137._hygCtx._hyg.7 : CharP K (OfNat.ofNat 2)]
+    [inst._@.PhaseTwo.ManuscriptD.2827017137._hygCtx._hyg.11 : CommRing A]
+    [inst._@.PhaseTwo.ManuscriptD.2827017137._hygCtx._hyg.14 : Algebra K A]
+    [inst._@.PhaseTwo.ManuscriptD.2827017137._hygCtx._hyg.18 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A}
+    (red : CharTwo.AffineGroup.Reductive G),
+  Iff (PhaseTwo.DerivedCover.Absolute _)
+    (Nonempty (AlgEquiv K (CharTwo.AffineGroup.Involutions G) (CharTwo.AffineGroup.Cone G))) :=
+  _
+
+theorem PhaseTwo.Criteria.frobenius_exp :
+  forall {K A : Type 0} [inst._@.PhaseTwo.DRelative.1934208620._hygCtx._hyg.4 : Field K]
+    [inst._@.PhaseTwo.DRelative.1934208620._hygCtx._hyg.7 : CharP K (OfNat.ofNat 2)]
+    [inst._@.PhaseTwo.DRelative.1934208620._hygCtx._hyg.11 : CommRing A]
+    [inst._@.PhaseTwo.DRelative.1934208620._hygCtx._hyg.14 : Algebra K A]
+    [inst._@.PhaseTwo.DRelative.1934208620._hygCtx._hyg.18 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A}
+    [inst._@.PhaseTwo.DRelative.1934208620._hygCtx._hyg.33 : IsAlgClosed K] (red : CharTwo.AffineGroup.Reductive G)
+    (x : CharTwo.AstraSprint.Lines.Null G),
+  Eq (AlgHom.comp (CharTwo.AffineGroup.coneEval (Subtype.val x) _) (PhaseTwo.Criteria.after_exp _))
+    (AlgHom.comp (CharTwo.AffineGroup.involutionEval (Subtype.val (CharTwo.Extension.Integration.expPoint _ x)) _)
+      (CharTwo.Relative.pull K (CharTwo.AffineGroup.Involutions G))) :=
+  _
+
+theorem PhaseTwo.Criteria.frobenius_psi :
+  forall {K A : Type 0} [inst._@.PhaseTwo.DRelative.690228463._hygCtx._hyg.4 : Field K]
+    [inst._@.PhaseTwo.DRelative.690228463._hygCtx._hyg.7 : CharP K (OfNat.ofNat 2)]
+    [inst._@.PhaseTwo.DRelative.690228463._hygCtx._hyg.11 : CommRing A]
+    [inst._@.PhaseTwo.DRelative.690228463._hygCtx._hyg.14 : Algebra K A]
+    [inst._@.PhaseTwo.DRelative.690228463._hygCtx._hyg.18 : Algebra.FiniteType K A] {G : CharTwo.AffineGroup K A}
+    [inst._@.PhaseTwo.DRelative.690228463._hygCtx._hyg.33 : IsAlgClosed K] (red : CharTwo.AffineGroup.Reductive G)
+    (y : Subtype (fun (g : CharTwo.AffineGroup.Point G K) => Eq (HPow.hPow g (OfNat.ofNat 2)) (OfNat.ofNat 1))),
+  Eq (AlgHom.comp (CharTwo.AffineGroup.involutionEval (Subtype.val y) _) (PhaseTwo.Criteria.after_psi _))
+    (AlgHom.comp (CharTwo.AffineGroup.coneEval (Subtype.val (CharTwo.Extension.Integration.psiPoint _ y)) _)
+      (CharTwo.Relative.pull K (CharTwo.AffineGroup.Cone G))) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 144605 declarations with no errors

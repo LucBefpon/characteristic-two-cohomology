@@ -1,0 +1,30 @@
+{
+  "comparison": {
+    "axiom_counts": {
+      "Classical.choice": 75167,
+      "Quot.sound": 90479,
+      "propext": 92723
+    },
+    "declarations": 144605,
+    "logical_roots": 96647,
+    "package_edges": 72769,
+    "sha256": "d906bcee6157283d3dcefb31a1e0fa371ac6f8ec0b6a7173f9f59e4f591e3945",
+    "term_edges": 7535287
+  },
+  "export_bytes": 3394994052,
+  "export_constants": 144605,
+  "export_sha256": "92880f4f356571267c0f8df2b4a7b69951eaad90f0b06b3a109f978d7b8a94b0",
+  "expression_kinds": {
+    "app": 55635289,
+    "bvar": 718,
+    "const": 233111,
+    "forallE": 1795630,
+    "lam": 3263960,
+    "letE": 102927,
+    "natVal": 205,
+    "proj": 10159,
+    "sort": 256,
+    "strVal": 749
+  },
+  "levels": 4055
+}
