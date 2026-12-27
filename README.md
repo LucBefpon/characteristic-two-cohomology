@@ -4,6 +4,8 @@
 
 The [combined theorem](hexagon-v2/verified/client/PhaseTwo/ManuscriptArticle.lean#L73) treats Theorem A and Corollary 7.5 over arbitrary fields of characteristic two and Theorems B–D over algebraically closed fields of characteristic two. The [edition note](hexagon-v2/README.md) explains the scope, the additional field cases and the limits of the correspondence with the paper. To check the archived records, run `(cd hexagon-v2/verified && ./verify.sh --files-only)`.
 
+The [comparison supplement](hexagon-v2/comparisons/) extends the checked import to 7,519 project modules. Its [guide](hexagon-v2/comparisons/GUIDE.md) explains the extra hypotheses and gives direct links to the proofs.
+
 ## Earlier manuscript and development
 
 The files at the repository root, including the PDF in `paper/` and the root verification script, belong to the earlier edition. The instructions below describe that edition. The expanded supplement is self-contained in [hexagon-v2](hexagon-v2/).

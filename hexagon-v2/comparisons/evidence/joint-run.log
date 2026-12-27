@@ -1,0 +1,17 @@
+PASS input digests and build ledgers 7519
+PASS 7519 project modules in 12594 imports.
+PASS 109110 constant records, 108975 distinct names, 135 repeated records checked for identical kernel data.
+PASS 108841 distinct total safe roots, 83115 distinct theorem constants.
+PASS 134 compiler-generated auxiliaries checked for axioms and isolated from all logical dependencies.
+PASS 180350 graph nodes, 180215 reachable from logical roots, 8940829 direct edges and 84684 extra inductive and recursion links.
+PASS every reported axiom also occurs in the graph. Both checks use the same allowlist.
+Graph adds 78 name/axiom pairs across 63 names. See additional-paths.tsv.
+78 additional paths use only type, body and inductive-constructor references, without traversing recursor or quotient-package edges.
+PASS axiom union Classical.choice, Quot.sound, propext. No project axioms.
+Classical.choice reaches 85642 logical project names. The full inventory adds 63 pairs for Classical.choice.
+Quot.sound reaches 102272 logical project names. The full inventory adds 7 pairs for Quot.sound.
+propext reaches 104595 logical project names. The full inventory adds 8 pairs for propext.
+Library files differing from reference 0
+PASS external dependency inventory 5075
+PASS checked signatures and axiom reports 1254
+PASS fresh kernel replay and final object check 4424.08

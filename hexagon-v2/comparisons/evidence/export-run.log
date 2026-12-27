@@ -1,0 +1,13 @@
+Exporting all logical roots
+Export time 3177.7
+Proof stream 78ff583a59e01d92979203b0506cc2fe80119bd2185da1bdf1372cca2527faba 4045254639
+PASS roots, declarations and expression graph 108841 180215 72606217
+Starting nanoda_bin
+PASS nanoda_bin 2460.79
+Starting leanchecker
+PASS leanchecker 6178.02
+Starting leanchecker-paranoid
+PASS leanchecker-paranoid 6230.0
+Starting lean4lean
+PASS lean4lean 1905.86
+PASS all four checks
