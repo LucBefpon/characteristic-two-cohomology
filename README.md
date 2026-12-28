@@ -1,6 +1,6 @@
 # The cohomology ring of the first Frobenius kernel in characteristic two
 
-**Lucas Wolff** · [December 28 revision and proof index](editions/2026-12-28/README.md)
+**Lucas Wolff** · [Read the revised paper](editions/2026-12-28/cohomology.pdf) · [LaTeX](editions/2026-12-28/cohomology.tex) · [Source ZIP](editions/2026-12-28/cohomology.zip) · [December 28 revision and proof index](editions/2026-12-28/README.md)
 
 The [edition history](editions/2026-12-28/README.md#editions-and-verification) connects the revised manuscript with the Lean proofs. The new table uses the revised page and line numbers. The original statement index retains the page and line numbers for [Hexagon 2612.04230v2](https://hexagonmath.org/2612.04230v2).
 
