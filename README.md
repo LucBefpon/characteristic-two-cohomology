@@ -1,6 +1,12 @@
 # The cohomology ring of the first Frobenius kernel in characteristic two
 
-**Lucas Wolff** · [Expanded Lean supplement for Hexagon 2612.04230v2](hexagon-v2/README.md) · [Statement index](hexagon-v2/Index.md) · [Verification guide](hexagon-v2/verified/VERIFICATION.md)
+**Lucas Wolff** · [December 28 revision and proof index](editions/2026-12-28/README.md)
+
+The [edition history](editions/2026-12-28/README.md#editions-and-verification) connects the revised manuscript with the Lean proofs. The new table uses the revised page and line numbers. The original statement index retains the page and line numbers for [Hexagon 2612.04230v2](https://hexagonmath.org/2612.04230v2).
+
+## Expanded Lean supplement
+
+[Supplement](hexagon-v2/README.md) · [Original statement index](hexagon-v2/Index.md) · [Verification guide](hexagon-v2/verified/VERIFICATION.md)
 
 The [combined theorem](hexagon-v2/verified/client/PhaseTwo/ManuscriptArticle.lean#L73) treats Theorem A and Corollary 7.5 over arbitrary fields of characteristic two and Theorems B–D over algebraically closed fields of characteristic two. The [edition note](hexagon-v2/README.md) explains the scope, the additional field cases and the limits of the correspondence with the paper. To check the archived records, run `(cd hexagon-v2/verified && ./verify.sh --files-only)`.
 
